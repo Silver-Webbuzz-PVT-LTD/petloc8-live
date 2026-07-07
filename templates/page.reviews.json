@@ -1,0 +1,231 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "image_banner_f69bxf": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_t4MqGw": {
+          "type": "heading",
+          "settings": {
+            "heading": "What Our Customers Say",
+            "heading_size": "h1"
+          }
+        },
+        "text_xgzWRg": {
+          "type": "text",
+          "settings": {
+            "text": "",
+            "text_style": "body"
+          }
+        },
+        "buttons_nf4i7k": {
+          "type": "buttons",
+          "disabled": true,
+          "settings": {
+            "button_label_1": "Button label",
+            "button_link_1": "",
+            "button_style_secondary_1": false,
+            "button_label_2": "Button label",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_t4MqGw",
+        "text_xgzWRg",
+        "buttons_nf4i7k"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/Main-image.webp",
+        "image_mobile": "shopify://shop_images/Main-image.webp",
+        "image_overlay_opacity": 0,
+        "image_height": "medium",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": true,
+        "color_scheme": "scheme-1",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true
+      }
+    },
+    "petloc_reviews_z3WxJN": {
+      "type": "petloc-reviews",
+      "blocks": {
+        "review_3Wx89C": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "color": "Color: Dog Tracker",
+            "verified": true,
+            "country": "United States",
+            "date": "November 16, 2025",
+            "title": "I recommend this Dog GPS Tracker",
+            "text": "It’s easy to use, the location is accurate, and the app works well. The battery lasts long, and it’s waterproof, which is great. You need a subscription, but the tracker gives real peace of mind. Good product for keeping your dog safe.",
+            "author": "Andrii Zabolotnyi"
+          }
+        },
+        "review_agBF8c": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "color": "Color: Dog Tracker",
+            "verified": true,
+            "country": "United States",
+            "date": "November 12, 2025",
+            "title": "It works perfect",
+            "text": "Wow, it`s super good thing, easy to use.",
+            "author": "Marta Balaban"
+          }
+        },
+        "review_T8Bax8": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "color": "Color: Dog Tracker",
+            "verified": true,
+            "country": "United States",
+            "date": "November 11, 2025",
+            "title": "good",
+            "text": "bought as present for my friend's dog) so excited to see their reaction",
+            "author": "Hanna Antoniv"
+          }
+        },
+        "review_VxPjLw": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "color": "Color: Dog Tracker",
+            "verified": true,
+            "country": "United States",
+            "date": "November 9, 2025",
+            "title": "Unit is loaded with useful features.",
+            "text": "This is a well thought out product that has features that I was not aware of upon purchase. The ability to activate a strobe light on the unit will greatly benefit someone who has lost there pet into the dark hours. Audible beep is helpful but especially the real time tracking and accuracy! Great unit.",
+            "author": "Jay"
+          }
+        },
+        "review_bTEmDB": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "color": "Color: Dog Tracker",
+            "verified": true,
+            "country": "United States",
+            "date": "November 8, 2025",
+            "title": "Usefully",
+            "text": "Amazing",
+            "author": "Amazon Customer"
+          }
+        },
+        "review_iYjQhN": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "color": "Color: Dog Tracker",
+            "verified": true,
+            "country": "United States",
+            "date": "November 6, 2025",
+            "title": "great product",
+            "text": "Great product, so far work well",
+            "author": "Bo"
+          }
+        },
+        "review_3aNGCb": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "color": "Color: Dog Tracker",
+            "verified": true,
+            "country": "United States",
+            "date": "November 3, 2025",
+            "title": "Great",
+            "text": "I love that the built-in pet owner community lets family and sitters monitor my dog’s safety instantly and for free, grandparents can check location without me having to share passwords. That shared access gave us multiple pairs of eyes during a long holiday weekend.",
+            "author": "Meggy"
+          }
+        },
+        "rating_breakdown_3LhDQV": {
+          "type": "rating_breakdown",
+          "settings": {
+            "star": "5",
+            "percentage": "61"
+          }
+        },
+        "rating_breakdown_gTxB93": {
+          "type": "rating_breakdown",
+          "settings": {
+            "star": "4",
+            "percentage": "13"
+          }
+        },
+        "rating_breakdown_tbJRTi": {
+          "type": "rating_breakdown",
+          "settings": {
+            "star": "3",
+            "percentage": "9"
+          }
+        },
+        "rating_breakdown_PJeKJi": {
+          "type": "rating_breakdown",
+          "settings": {
+            "star": "2",
+            "percentage": "4"
+          }
+        },
+        "rating_breakdown_yekeAJ": {
+          "type": "rating_breakdown",
+          "settings": {
+            "star": "1",
+            "percentage": "13"
+          }
+        }
+      },
+      "block_order": [
+        "review_3Wx89C",
+        "review_agBF8c",
+        "review_T8Bax8",
+        "review_VxPjLw",
+        "review_bTEmDB",
+        "review_iYjQhN",
+        "review_3aNGCb",
+        "rating_breakdown_3LhDQV",
+        "rating_breakdown_gTxB93",
+        "rating_breakdown_tbJRTi",
+        "rating_breakdown_PJeKJi",
+        "rating_breakdown_yekeAJ"
+      ],
+      "name": "Petloc Reviews",
+      "settings": {
+        "heading": "Reviews",
+        "average_rating": "4.1",
+        "total_reviews": "277",
+        "show_button": true,
+        "button_text": "Learn More",
+        "button_link": ""
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_banner_f69bxf",
+    "petloc_reviews_z3WxJN"
+  ]
+}

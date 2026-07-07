@@ -1,0 +1,263 @@
+<section class="reviews-section mt-0" id="review_section">
+    <div class="reviews-container">
+        {% if section.settings.heading != '' %}
+            <h2 class="reviews-heading">{{ section.settings.heading }}</h2>
+        {% endif %}
+        <div class="review-text">
+            <span class="review-stars">
+                <!-- Full stars -->
+                <span class="star full">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                        <path d="M7.41632 0.391159C7.64606 -0.130387 8.35395 -0.130386 8.58369 0.39116L10.4646 4.66116C10.5582 4.87372 10.7506 5.02008 10.9726 5.04764L15.4321 5.6013C15.9768 5.66892 16.1956 6.37389 15.7929 6.76385L12.4958 9.95652C12.3317 10.1154 12.2582 10.3523 12.3018 10.5818L13.177 15.194C13.2839 15.7574 12.7112 16.1931 12.2326 15.9125L8.31396 13.6157C8.11889 13.5014 7.88111 13.5014 7.68604 13.6157L3.76744 15.9125C3.28881 16.1931 2.71612 15.7574 2.82302 15.194L3.69821 10.5818C3.74178 10.3523 3.6683 10.1154 3.50417 9.95652L0.207147 6.76385C-0.195558 6.37389 0.0231935 5.66892 0.567885 5.6013L5.02738 5.04764C5.24938 5.02008 5.44175 4.87372 5.53539 4.66116L7.41632 0.391159Z" fill="#F45720"/>
+                    </svg>
+                </span>
+                <span class="star full">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                        <path d="M7.41632 0.391159C7.64606 -0.130387 8.35395 -0.130386 8.58369 0.39116L10.4646 4.66116C10.5582 4.87372 10.7506 5.02008 10.9726 5.04764L15.4321 5.6013C15.9768 5.66892 16.1956 6.37389 15.7929 6.76385L12.4958 9.95652C12.3317 10.1154 12.2582 10.3523 12.3018 10.5818L13.177 15.194C13.2839 15.7574 12.7112 16.1931 12.2326 15.9125L8.31396 13.6157C8.11889 13.5014 7.88111 13.5014 7.68604 13.6157L3.76744 15.9125C3.28881 16.1931 2.71612 15.7574 2.82302 15.194L3.69821 10.5818C3.74178 10.3523 3.6683 10.1154 3.50417 9.95652L0.207147 6.76385C-0.195558 6.37389 0.0231935 5.66892 0.567885 5.6013L5.02738 5.04764C5.24938 5.02008 5.44175 4.87372 5.53539 4.66116L7.41632 0.391159Z" fill="#F45720"/>
+                    </svg>
+                </span>
+                <span class="star full">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                        <path d="M7.41632 0.391159C7.64606 -0.130387 8.35395 -0.130386 8.58369 0.39116L10.4646 4.66116C10.5582 4.87372 10.7506 5.02008 10.9726 5.04764L15.4321 5.6013C15.9768 5.66892 16.1956 6.37389 15.7929 6.76385L12.4958 9.95652C12.3317 10.1154 12.2582 10.3523 12.3018 10.5818L13.177 15.194C13.2839 15.7574 12.7112 16.1931 12.2326 15.9125L8.31396 13.6157C8.11889 13.5014 7.88111 13.5014 7.68604 13.6157L3.76744 15.9125C3.28881 16.1931 2.71612 15.7574 2.82302 15.194L3.69821 10.5818C3.74178 10.3523 3.6683 10.1154 3.50417 9.95652L0.207147 6.76385C-0.195558 6.37389 0.0231935 5.66892 0.567885 5.6013L5.02738 5.04764C5.24938 5.02008 5.44175 4.87372 5.53539 4.66116L7.41632 0.391159Z" fill="#F45720"/>
+                    </svg>
+                </span>
+                <span class="star full">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                        <path d="M7.41632 0.391159C7.64606 -0.130387 8.35395 -0.130386 8.58369 0.39116L10.4646 4.66116C10.5582 4.87372 10.7506 5.02008 10.9726 5.04764L15.4321 5.6013C15.9768 5.66892 16.1956 6.37389 15.7929 6.76385L12.4958 9.95652C12.3317 10.1154 12.2582 10.3523 12.3018 10.5818L13.177 15.194C13.2839 15.7574 12.7112 16.1931 12.2326 15.9125L8.31396 13.6157C8.11889 13.5014 7.88111 13.5014 7.68604 13.6157L3.76744 15.9125C3.28881 16.1931 2.71612 15.7574 2.82302 15.194L3.69821 10.5818C3.74178 10.3523 3.6683 10.1154 3.50417 9.95652L0.207147 6.76385C-0.195558 6.37389 0.0231935 5.66892 0.567885 5.6013L5.02738 5.04764C5.24938 5.02008 5.44175 4.87372 5.53539 4.66116L7.41632 0.391159Z" fill="#F45720"/>
+                    </svg>
+                </span>
+
+                <!-- Half star -->
+                <span class="star half">
+                    {% comment %} <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+                        <defs>
+                            <lineargradient id="halfGrad" x1="0" y1="0" x2="1"
+                                y2="0">
+                                <stop offset="50%" stop-color="#F45720" />
+                                <stop offset="50%" stop-color="#d9d9d9" />
+                            </lineargradient>
+                        </defs>
+                        <path
+                            d="M7.41632 0.391159C7.64606 -0.130387 8.35395 -0.130386 8.58369 0.39116L10.4646 4.66116C10.5582 4.87372 10.7506 5.02008 10.9726 5.04764L15.4321 5.6013C15.9768 5.66892 16.1956 6.37389 15.7929 6.76385L12.4958 9.95652C12.3317 10.1154 12.2582 10.3523 12.3018 10.5818L13.177 15.194C13.2839 15.7574 12.7112 16.1931 12.2326 15.9125L8.31396 13.6157C8.11889 13.5014 7.88111 13.5014 7.68604 13.6157L3.76744 15.9125C3.28881 16.1931 2.71612 15.7574 2.82302 15.194L3.69821 10.5818C3.74178 10.3523 3.6683 10.1154 3.50417 9.95652L0.207147 6.76385C-0.195558 6.37389 0.0231935 5.66892 0.567885 5.6013L5.02738 5.04764C5.24938 5.02008 5.44175 4.87372 5.53539 4.66116L7.41632 0.391159Z"
+                            fill="url(#halfGrad)" />
+                    </svg> {% endcomment %}
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                        <path d="M7.41632 0.391159C7.64606 -0.130387 8.35395 -0.130386 8.58369 0.39116L10.4646 4.66116C10.5582 4.87372 10.7506 5.02008 10.9726 5.04764L15.4321 5.6013C15.9768 5.66892 16.1956 6.37389 15.7929 6.76385L12.4958 9.95652C12.3317 10.1154 12.2582 10.3523 12.3018 10.5818L13.177 15.194C13.2839 15.7574 12.7112 16.1931 12.2326 15.9125L8.31396 13.6157C8.11889 13.5014 7.88111 13.5014 7.68604 13.6157L3.76744 15.9125C3.28881 16.1931 2.71612 15.7574 2.82302 15.194L3.69821 10.5818C3.74178 10.3523 3.6683 10.1154 3.50417 9.95652L0.207147 6.76385C-0.195558 6.37389 0.0231935 5.66892 0.567885 5.6013L5.02738 5.04764C5.24938 5.02008 5.44175 4.87372 5.53539 4.66116L7.41632 0.391159Z" fill="#F45720"/>
+                        <mask id="mask0_7757_1046" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="8" y="0" width="8" height="16">
+                            <rect x="8" width="8" height="16" fill="#C4C4C4"/>
+                        </mask>
+                        <g mask="url(#mask0_7757_1046)">
+                            <path d="M7.41632 0.426803C7.64606 -0.0947425 8.35395 -0.0947413 8.58369 0.426805L10.4646 4.6968C10.5582 4.90937 10.7506 5.05572 10.9726 5.08328L15.4321 5.63694C15.9768 5.70457 16.1956 6.40954 15.7929 6.79949L12.4958 9.99216C12.3317 10.1511 12.2582 10.3879 12.3018 10.6175L13.177 15.2297C13.2839 15.793 12.7112 16.2287 12.2326 15.9482L8.31396 13.6513C8.11889 13.537 7.88111 13.537 7.68604 13.6513L3.76744 15.9482C3.28881 16.2287 2.71612 15.793 2.82302 15.2297L3.69821 10.6175C3.74178 10.3879 3.6683 10.1511 3.50417 9.99216L0.207147 6.79949C-0.195558 6.40954 0.0231935 5.70457 0.567885 5.63694L5.02739 5.08328C5.24938 5.05572 5.44175 4.90937 5.53539 4.6968L7.41632 0.426803Z" fill="white"/>
+                        </g>
+                        <path d="M8 0.5C8.02479 0.5 8.04874 0.507026 8.06836 0.519531C8.08618 0.530991 8.10797 0.551894 8.12598 0.592773L10.0068 4.8623C10.1681 5.22836 10.5065 5.4937 10.9111 5.54395L15.3701 6.09766C15.42 6.10385 15.4674 6.13624 15.4902 6.20996C15.5133 6.28432 15.4957 6.35523 15.4453 6.4043L12.1484 9.59766C11.8602 9.87678 11.7366 10.2845 11.8105 10.6748L12.6855 15.2871C12.7017 15.3724 12.6689 15.4359 12.6221 15.4717C12.5982 15.4899 12.5739 15.4983 12.5547 15.5C12.5382 15.5014 12.5156 15.4991 12.4854 15.4814L8.56641 13.1846C8.2153 12.9789 7.7847 12.9789 7.43359 13.1846L3.51465 15.4814C3.48443 15.4991 3.46184 15.5014 3.44531 15.5C3.42609 15.4983 3.40183 15.4899 3.37793 15.4717C3.3311 15.4359 3.29826 15.3724 3.31445 15.2871L4.18945 10.6748C4.26343 10.2845 4.13981 9.87678 3.85156 9.59766L0.554688 6.4043C0.504254 6.35523 0.486719 6.28432 0.509766 6.20996C0.532641 6.13624 0.579966 6.10385 0.629883 6.09766L5.08887 5.54395C5.49354 5.4937 5.83192 5.22836 5.99316 4.8623L7.87402 0.592773C7.89203 0.551894 7.91382 0.530991 7.93164 0.519531C7.95126 0.507026 7.97521 0.5 8 0.5Z" stroke="#F45720"/>
+                    </svg>
+                </span>
+            </span>
+            {% if section.settings.review_message != '' %}
+                <span class="review-message">{{ section.settings.review_message }}</span>
+            {% endif %}
+        </div>
+
+        <div class="review-slider-wrap">
+            <div class="reviews-slider">
+                {% for block in section.blocks %}
+                    <div class="review-slide">
+                        <div class="review-card">
+
+                            <!-- Review image (top image) -->
+                            {% if block.settings.testimonial_image != blank %}
+                                <div class="review-image">
+                                    <img src="{{ block.settings.testimonial_image | img_url: 'master' }}" alt="Review image">
+                                </div>
+                            {% endif %}
+                            <!-- Review text -->
+                            {% if block.settings.testimonial_text != '' %}
+                                <div class="review-text">
+                                    {{ block.settings.testimonial_text }}
+                                </div>
+                            {% endif %}
+                            <!-- Reviewer info -->
+                            <div class="review-info">
+                                {% if block.settings.testimonial_user_image != blank %}
+                                    <img class="" src="{{ block.settings.testimonial_user_image | img_url: 'master' }}" alt="Reviewer">
+                                {% endif %}
+                                {% if block.settings.testimonial_user_name != '' %}
+                                    <p class="review-role-name">{{ block.settings.testimonial_user_name }}</p>
+                                {% endif %}
+                            </div>
+
+                        </div>
+                    </div>
+                {% endfor %}
+
+                {% comment %}
+                <div class="review-slide">
+                    <div class="review-card">
+
+                        <!-- Review image (top image) -->
+                        <div class="review-image">
+                            <img src="{{ 'Review_Charlie_1.webp' | file_url }}" alt="Review image">
+                        </div>
+
+                        <!-- Review text -->
+                        <div class="review-text">
+                            <p>Even when I’m at work, I can check Charlie’s location in seconds. Such a simple app, but it really works.</p>
+                        </div>
+
+                        <!-- Reviewer info -->
+                        <div class="review-info">
+                            <img class="" src="{{ 'user-image-2.webp' | file_url }}"
+                                alt="Reviewer">
+                            <p class="review-role-name">Raj P.</p>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="review-slide">
+                    <div class="review-card">
+
+                        <!-- Review image (top image) -->
+                        <div class="review-image">
+                            <img src="{{ 'Review_Cat_1.webp' | file_url }}" alt="Review image">
+                        </div>
+
+                        <!-- Review text -->
+                        <div class="review-text">
+                            <p>Petloc8 saved my cat! She bolted out the door, and thanks to the Petloc8 community, I got her back in 30 minutes!</p>
+                        </div>
+
+                        <!-- Reviewer info -->
+                        <div class="review-info">
+                            <img class="" src="{{ 'user-image-3.webp' | file_url }}"
+                                alt="Reviewer">
+                            <p class="review-role-name">Lisa M.</p>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="review-slide">
+                    <div class="review-card">
+
+                        <!-- Review image (top image) -->
+                        <div class="review-image">
+                            <img src="{{ 'Review_german_1.webp' | file_url }}" alt="Review image">
+                        </div>
+
+                        <!-- Review text -->
+                        <div class="review-text">
+                            <p>This is a great value for its effectiveness. Got this for a camping trip with friends so if we turned away from pup for a minute we do not have to worry ...</p>
+                        </div>
+
+                        <!-- Reviewer info -->
+                        <div class="review-info">
+                            <img class="" src="{{ 'user-image-4.webp' | file_url }}"
+                                alt="Reviewer">
+                            <p class="review-role-name">Tom S.</p>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="review-slide">
+                    <div class="review-card">
+
+                        <!-- Review image (top image) -->
+                        <div class="review-image">
+                            <img src="{{ 'Review_Kolly_1.webp' | file_url }}" alt="Review image">
+                        </div>
+
+                        <!-- Review text -->
+                        <div class="review-text">
+                            <p>Bella loves water, and I love that her tracker is completely waterproof. No stress at all!</p>
+                        </div>
+
+                        <!-- Reviewer info -->
+                        <div class="review-info">
+                            <img class="" src="{{ 'user-image-1.webp' | file_url }}"
+                                alt="Reviewer">
+                            <p class="review-role-name">Lisa M.</p>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="review-slide">
+                    <div class="review-card">
+
+                        <!-- Review image (top image) -->
+                        <div class="review-image">
+                            <img src="{{ 'Review_white_dog_1.webp' | file_url }}" alt="Review image">
+                        </div>
+
+                        <!-- Review text -->
+                        <div class="review-text">
+                            <p>Even when I’m at work, I can check Charlie’s location in seconds. Such a simple app, but it really works.</p>
+                        </div>
+
+                        <!-- Reviewer info -->
+                        <div class="review-info">
+                            <img class="" src="{{ 'user-image-2.webp' | file_url }}"
+                                alt="Reviewer">
+                            <p class="review-role-name">Raj P.</p>
+                        </div>
+
+                    </div>
+                </div>
+                {% endcomment %}
+            </div>
+        </div>
+    </div>
+</section>
+
+{% schema %}
+{
+   "name":"Reviews",
+   "settings":[
+      {
+         "type":"textarea",
+         "id":"heading",
+         "label":"Heading"
+      },
+      {
+         "type":"textarea",
+         "id":"review_message",
+         "label":"Review Message"
+      }
+   ],
+   "blocks":[
+      {
+         "name":"Testimonials",
+         "type":"testimonials",
+         "settings":[
+            {
+               "type":"image_picker",
+               "id":"testimonial_image",
+               "label":"Testimonial Image"
+            },
+            {
+               "type":"richtext",
+               "id":"testimonial_text",
+               "label":"Testimonial Text"
+            },
+            {
+               "type":"image_picker",
+               "id":"testimonial_user_image",
+               "label":"Testimonial User Image"
+            },
+            {
+               "type":"textarea",
+               "id":"testimonial_user_name",
+               "label":"Testimonial User Name"
+            }
+         ]
+      }
+   ],
+   "presets":[
+      {
+         "name":"Reviews"
+      }
+   ]
+}
+{% endschema %}

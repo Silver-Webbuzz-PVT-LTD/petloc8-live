@@ -1,0 +1,280 @@
+.subscription_model {
+  z-index: 9999999999;
+}
+.subscription_model .error-message {
+  color: red;
+  font-size: 14px;
+  margin-top: 3px;
+  line-height: 20px;
+}
+#popupWidgetIcon {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  z-index: 9999;
+  cursor: pointer;
+}
+#initialPopModal,
+#confirmationPopModal,
+#finalPopModal {
+  display: none;
+}
+.subscription_model .popupOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #21293d80;
+  backdrop-filter: blur(10px);
+  z-index: 10000;
+}
+.subscription_model .closeButton {
+  position: absolute;
+  right: 0px;
+  top: -40px;
+  display: flex;
+  cursor: pointer;
+}
+.subscription_model .closeButton svg {
+  background: #2d3650;
+  border-radius: 50%;
+}
+.subscription_model .popupWidget {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  max-width: 1210px;
+  background-color: #f8f8f8;
+  padding: 50px;
+  border-radius: 50px;
+  display: flex;
+  gap: 30px;
+  position: relative;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.subscription_model:not(#initialPopModal) .popupWidget {
+  max-width: 750px;
+}
+.subscription_model#finalPopModal .popupWidget {
+  max-width: 850px;
+}
+.subscription_model .popContent {
+  display: flex;
+  flex-direction: column;
+}
+.subscription_model .popLeft {
+  width: 55%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  overflow: hidden;
+}
+.subscription_model .discountHeading h2 {
+  font-family: Circular Std;
+  font-weight: 700;
+  font-size: 46px;
+  letter-spacing: 0;
+  color: #21293d;
+  text-transform: uppercase;
+  line-height: 110%;
+  margin: 0 0 15px !important;
+}
+.subscription_model .discountHeading span {
+  color: #009a17;
+}
+.subscription_model .discountCaption p {
+  font-family: Circular Std;
+  font-weight: 450;
+  font-size: 20px;
+  line-height: 150%;
+  letter-spacing: 0%;
+  margin: 0;
+  color: #21293d;
+}
+.subscription_model .emailFields {
+  padding: 25px 0;
+}
+.subscription_model .emailFields input[type="email"] {
+  width: 100%;
+  border-radius: 10px;
+  padding: 15px 25px;
+  border: 1px solid #21293db2;
+  background: transparent;
+  height: 60px;
+  font-family: "Circular Std";
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 100%;
+  color: #21293d;
+  outline: none !important;
+  box-shadow: none !important;
+}
+.subscription_model .emailFields input[type="email"]::placeholder {
+  color: #21293db2;
+}
+.subscribeBtn input[type="submit"] {
+  width: auto;
+  background: #009a17;
+  color: #fff;
+  padding: 15px 50px;
+  border-radius: 30px;
+  border: none;
+  height: 60px;
+  text-transform: uppercase;
+  outline: none !important;
+  box-shadow: none !important;
+  cursor: pointer;
+  font-family: Circular Std;
+  font-weight: 700;
+  font-size: 22px;
+  line-height: 34.46px;
+  transition: 0.3s linear;
+}
+.subscribeBtn input[type="submit"]:hover {
+  background: #21293d;
+}
+.subscription_model .popTerms {
+  padding-top: 25px;
+  color: #21293db2;
+  font-family: Circular Std;
+  font-weight: 300;
+  font-size: 14px;
+  line-height: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+}
+.subscription_model .popTerms input {
+  margin: 0;
+  width: 20px;
+  height: 20px;
+  min-width: 20px;
+}
+.subscription_model .popSideimage {
+  width: 45%;
+  display: flex;
+  justify-content: flex-end;
+}
+.subscription_model .popSideimage img {
+  width: 100%;
+  object-fit: contain;
+}
+.mob_img {
+  display: none;
+}
+.subscription_model:not(#initialPopModal) .popupWidget .popLeft {
+  width: calc(100% - 140px - 30px);
+}
+.subscription_model:not(#initialPopModal) .popupWidget .popSideimage {
+  width: 140px;
+}
+/* Responsive */
+@media (max-height: 800px) {
+  .subscription_model .popSideimage img {
+    width: 80%;
+  }
+}
+@media (max-width: 1250px) {
+  .subscription_model .popupWidget {
+    max-width: calc(100% - 60px);
+  }
+}
+@media (max-width: 1024px) {
+  .subscription_model .discountHeading h2 {
+    font-size: 48px;
+  }
+  .subscription_model .discountCaption p {
+    font-size: 16px;
+  }
+  .subscription_model .emailFields {
+    padding: 15px 0;
+  }
+  .subscription_model .emailFields input[type="email"],
+  .subscribeBtn input[type="submit"] {
+    height: 50px;
+  }
+  .subscribeBtn input[type="submit"] {
+    padding: 9px 50px;
+    font-size: 20px;
+  }
+}
+@media (max-width: 900px) {
+  .subscription_model#finalPopModal .popupWidget {
+    max-width: calc(100% - 60px);
+  }
+}
+@media (max-width: 767px) {
+  .subscription_model .popupWidget {
+    max-width: 400px;
+    flex-direction: column-reverse;
+  }
+  .subscription_model:not(#initialPopModal) .popupWidget {
+    max-width: calc(100% - 60px);
+    flex-direction: column;
+    gap: 5px;
+  }
+  .subscription_model .popLeft,
+  .subscription_model .popSideimage,
+  .subscription_model:not(#initialPopModal) .popupWidget .popLeft,
+  .subscription_model:not(#initialPopModal) .popupWidget .popSideimage,
+  .subscription_model .popSideimage img {
+    width: 100%;
+  }
+  .subscription_model:not(#initialPopModal) .popSideimage img {
+    height: 50px;
+    object-fit: contain;
+    object-position: right;
+  }
+  .desk_img {
+    display: none;
+  }
+  .mob_img {
+    display: block;
+  }
+  .subscription_model .discountHeading h2 {
+    font-size: 28px;
+    line-height: 120%;
+    margin: 0 0 8px !important;
+  }
+  .subscription_model .discountCaption p {
+    font-size: 14px;
+  }
+  .subscription_model .popupWidget {
+    padding: 30px 20px;
+    border-radius: 30px;
+    gap: 20px;
+  }
+  .subscription_model .emailFields {
+    padding: 25px 0;
+  }
+  .subscribeBtn input[type="submit"] {
+    width: 100%;
+    text-align: center;
+  }
+  .subscribeBtn input[type="submit"] {
+    font-size: 16px;
+  }
+}
+@media (max-width: 430px) {
+  .subscription_model .popupWidget {
+    max-width: calc(100% - 40px);
+  }
+}
+@media (max-width: 767px), (max-height: 750px) {
+  .subscription_model .emailFields {
+    padding: 15px 0;
+  }
+  #initialPopModal.subscription_model .popSideimage {
+    justify-content: center;
+  }
+  #initialPopModal.subscription_model .popSideimage img {
+    width: 70%;
+  }
+  #initialPopModal.subscription_model .popTerms {
+    padding-top: 15px;
+  }
+}

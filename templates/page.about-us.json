@@ -1,0 +1,306 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "image_banner_f69bxf": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_t4MqGw": {
+          "type": "heading",
+          "settings": {
+            "heading": "About Us",
+            "heading_size": "h1"
+          }
+        },
+        "text_xgzWRg": {
+          "type": "text",
+          "settings": {
+            "text": "",
+            "text_style": "body"
+          }
+        },
+        "buttons_nf4i7k": {
+          "type": "buttons",
+          "disabled": true,
+          "settings": {
+            "button_label_1": "Button label",
+            "button_link_1": "",
+            "button_style_secondary_1": false,
+            "button_label_2": "Button label",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_t4MqGw",
+        "text_xgzWRg",
+        "buttons_nf4i7k"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/about-us.webp",
+        "image_mobile": "shopify://shop_images/about-banner-mobile.webp",
+        "image_overlay_opacity": 0,
+        "image_height": "medium",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": true,
+        "color_scheme": "scheme-1",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true
+      }
+    },
+    "image_with_text_xin8tq": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_WVD9Xt": {
+          "type": "heading",
+          "settings": {
+            "heading": "Safe Together",
+            "heading_size": "h1"
+          }
+        },
+        "text_GcQBtq": {
+          "type": "text",
+          "settings": {
+            "text": "<p>At Petloc8, as pet parents ourselves (with some furry escape artists in the mix), we wanted to create a safe space where every pet parent feels connected and secure. <br/><br/>Knowing where your pet is - whether they’re on a walk, with a sitter, or at daycare - brings peace of mind, and that’s something they and we deserve.<br/><br/>With 15 years’ experience in developing GPS trackers, we’ve built advanced technologies like precise location tracking, smart alerts, and Wi-Fi geofences to ensure your pet is always just a tap away.<br/><br/>From one pet parent to another, this tracker has changed our lives - it’s become part of our everyday routine, and we hope it becomes part of yours too.<br/><br/><strong>Welcome to the Petloc8 family!</strong></p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_WVD9Xt",
+        "text_GcQBtq"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/abount-01.webp",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "rich_text_yMzUdJ": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_YewyPG": {
+          "type": "heading",
+          "settings": {
+            "heading": "Global Coverage & Reliable Connection",
+            "heading_size": "h1"
+          }
+        },
+        "text_METe3i": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Petloc8 trackers work worldwide using 4G, 3G, and 2G networks - automatically connecting to the strongest signal available.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_YewyPG",
+        "text_METe3i"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "image_banner_UQ3QYn": {
+      "type": "image-banner",
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/Map.png",
+        "image_overlay_opacity": 0,
+        "image_height": "medium",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": true,
+        "color_scheme": "",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true
+      }
+    },
+    "lifetime_warranty_3XgXck": {
+      "type": "lifetime-warranty",
+      "name": "Lifetime Warranty",
+      "settings": {
+        "heading": "Trusted Global Connectivity",
+        "text": "Petloc8 is part of the global GSMA ecosystem, supporting reliable mobile connectivity standards used by telecom and IoT companies worldwide.",
+        "image": "shopify://shop_images/GSMA_image_1.webp",
+        "image_text": "",
+        "link": "",
+        "button": "",
+        "buy_tracker_link": "",
+        "buy_tracker_btn": ""
+      }
+    },
+    "community_app_EbrtY7": {
+      "type": "community-app",
+      "blocks": {
+        "feature_GDfqm6": {
+          "type": "feature",
+          "settings": {
+            "icon_image": "shopify://shop_images/lost-pet-icon_fa6a6b40-f6c7-406e-bef6-fc95f17970dc.svg",
+            "feature_title": "Lost Pet",
+            "feature_text": "Notify your community when your pet is missing to speed up the reunion."
+          }
+        },
+        "feature_r6Wdtx": {
+          "type": "feature",
+          "settings": {
+            "icon_image": "shopify://shop_images/shared-icon.svg",
+            "feature_title": "Shared Location",
+            "feature_text": "Share your pet's location with family and friends."
+          }
+        },
+        "feature_U9BeL3": {
+          "type": "feature",
+          "settings": {
+            "icon_image": "shopify://shop_images/treats-icon.svg",
+            "feature_title": "Treats",
+            "feature_text": "Browse and book pet care services that fit your needs and schedule."
+          }
+        }
+      },
+      "block_order": [
+        "feature_GDfqm6",
+        "feature_r6Wdtx",
+        "feature_U9BeL3"
+      ],
+      "name": "Community App Section",
+      "settings": {
+        "heading": "Join Our Community",
+        "app_image": "shopify://shop_images/communitiy.png",
+        "appstore_badge": "shopify://shop_images/App_store_badge.svg",
+        "appstore_link": "https://apps.apple.com/us/app/petloc8/id6736832204",
+        "playstore_badge": "shopify://shop_images/Google_play_badge.svg",
+        "playstore_link": "https://play.google.com/store/apps/details?id=com.trackimo.app2.petloc8&hl=en"
+      }
+    },
+    "peace_hero_about_us_GFzB44": {
+      "type": "peace-hero-about-us",
+      "name": "Peace Hero Banner About us",
+      "settings": {
+        "bg_image": "shopify://shop_images/about0banner.webp",
+        "overlay_color": "#000000",
+        "overlay_opacity": 40,
+        "heading": "Real Stories. Real Care.",
+        "description": "From one pet parent to another, this tracker has changed our lives - it’s become part of our everyday routine, and we hope it becomes part of yours too.",
+        "bottom_heading": "Welcome to the Petloc8 family!",
+        "button_label": "Become a Partner",
+        "button_link": "shopify://pages/contact-us"
+      }
+    },
+    "faq_mXUYEx": {
+      "type": "faq",
+      "blocks": {
+        "faq_BPdyjH": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": true,
+            "question": "Where can I buy Petloc8?",
+            "answer": "<p>You can purchase Petloc8 directly from our website, where we ship orders from the US, or through various online marketplaces such as Amazon for international orders and shipping.</p>"
+          }
+        },
+        "faq_c7UCF4": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "Do I need to buy a subscription?",
+            "answer": "<p>Most Petloc8 features-location tracking, PetRings, geofencing, and more -are only functional with a subscription plan. Apart from the Treats, you will not be able to access any features without purchasing and renewing your subscription plan.</p>"
+          }
+        },
+        "faq_mUk6HX": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "Do I need to buy a SIM card for my Petloc8?",
+            "answer": "<p>No, you do not need to buy a SIM card. Petloc8 comes with a built-in international SIM card that works with GSM cellular data. It is ready to use once activated—simply choose a subscription plan in the app to get started.</p>"
+          }
+        },
+        "faq_7HUUqP": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "Is my pet safe with Petloc8?",
+            "answer": "<p>Yes, your pet is safe with Petloc8. The device is designed to give you peace of mind by providing real-time GPS tracking, allowing you to view your pet’s location anytime on your mobile device or PC. With reliable coverage and smart alerts, you can find your pet instantly, wherever they are.</p>"
+          }
+        },
+        "faq_iixndW": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "How to join Petloc8 Community?",
+            "answer": "<p>Joining the Petloc8 Community is easy. Once you create an account and log into the app, you’re automatically part of our global network of pet owners. From there, you can view and join available communities and access features like Lost Pet Alerts to connect with nearby users.</p>"
+          }
+        },
+        "faq_GpKNaa": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "Do you give out my information?",
+            "answer": "<p>We do not give out any information about your email, phone number, or tracking data. The only time we need to do this if it is to comply with a legal subpoena.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "faq_BPdyjH",
+        "faq_c7UCF4",
+        "faq_mUk6HX",
+        "faq_7HUUqP",
+        "faq_iixndW",
+        "faq_GpKNaa"
+      ],
+      "name": "FAQ",
+      "settings": {
+        "heading": "Frequently Asked <br> Questions"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_banner_f69bxf",
+    "image_with_text_xin8tq",
+    "rich_text_yMzUdJ",
+    "image_banner_UQ3QYn",
+    "lifetime_warranty_3XgXck",
+    "community_app_EbrtY7",
+    "peace_hero_about_us_GFzB44",
+    "faq_mXUYEx"
+  ]
+}

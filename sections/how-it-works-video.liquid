@@ -1,0 +1,198 @@
+<section class="petloc-section whitebg-bottomredius-space">
+
+  <div class="petloc-card">
+    <div class="petloc-card-wrap page-width banner__content banner__content--middle-center">
+
+      <div class="petloc-video-wrapper">
+
+        {% if section.settings.video_title != blank %}
+          <h1 class="petloc-video-title">
+            {{ section.settings.video_title }}
+          </h1>
+        {% endif %}
+
+        {% if section.settings.cover_image != blank %}
+          <div class="petloc-video-cover-wrap">
+            <img 
+              class="petloc-video-cover"
+              src="{{ section.settings.cover_image | image_url: width: 2000 }}" 
+              alt="Video cover"
+            >
+            <button
+              class="petloc-video-play"
+              data-video-url="{{ section.settings.video_url }}"
+            >
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                <g clip-path="url(#clip0_8268_191)">
+                  <path d="M4.2552 0.440985C2.45208 -0.593307 0.990234 0.253997 0.990234 2.33198V17.6666C0.990234 19.7466 2.45208 20.5928 4.2552 19.5595L17.6584 11.8729C19.4621 10.8382 19.4621 9.16191 17.6584 8.1275L4.2552 0.440985Z" fill="white"/>
+                </g>
+                <defs>
+                  <clipPath id="clip0_8268_191">
+                    <rect width="20" height="20" fill="white"/>
+                  </clipPath>
+                </defs>
+              </svg> <span>Play Video</span>
+            </button>
+          </div>
+        {% endif %}
+
+      </div>
+
+    </div>
+  </div>
+
+</section>
+
+{% stylesheet %}
+
+/* VIDEO WRAPPER */
+.petloc-video-wrapper {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  text-align: center;
+}
+
+/* VIDEO TITLE */
+.petloc-video-title {
+  margin-bottom: 15px;
+  font-size: 24px;
+  color: #000;
+}
+
+/* COVER IMAGE WRAP */
+.petloc-video-cover-wrap {
+  position: relative;
+  width: 100%;
+  padding-top: 56.25%; /* 16:9 aspect ratio */
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+/* COVER IMAGE */
+.petloc-video-cover {
+  position: absolute;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  object-fit: cover;
+  transition: opacity 0.3s ease;
+}
+
+/* PLAY BUTTON */
+.petloc-video-play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(0,0,0,0.6);
+  border: none;
+  border-radius: 50px;
+  padding: 12px 25px;
+  color: #fff;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  z-index: 2;
+}
+
+/* RESPONSIVE IFRAME */
+.petloc-video-wrapper iframe {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top:0;
+  left:0;
+  border-radius: 20px;
+}
+
+@media(max-width:1024px){
+  .petloc-video-title {
+    font-size: 20px;
+  }
+  .petloc-video-play {
+    font-size: 14px;
+    padding: 10px 20px;
+  }
+}
+
+{% endstylesheet %}
+
+{% javascript %}
+document.addEventListener('click', function(e) {
+
+  const playBtn = e.target.closest('.petloc-video-play');
+  if (playBtn) {
+
+    let videoUrl = playBtn.dataset.videoUrl;
+
+    // Detect YouTube URL and convert to embed
+    if(videoUrl.includes('youtu')) {
+      const videoId = videoUrl.split('v=')[1]?.split('&')[0] 
+                      || videoUrl.split('/').pop().split('?')[0];
+      videoUrl = `https://www.youtube.com/embed/${videoId}?autoplay=1`;
+    }
+
+    // Get the wrapper
+    const wrapper = playBtn.closest('.petloc-video-cover-wrap');
+
+    // Fade out cover image smoothly
+    const coverImg = wrapper.querySelector('.petloc-video-cover');
+    coverImg.style.opacity = 0;
+
+    // Remove play button
+    playBtn.remove();
+
+    // Insert iframe
+    const iframe = document.createElement('iframe');
+    iframe.src = videoUrl;
+    iframe.frameBorder = 0;
+    iframe.allow = "autoplay; encrypted-media";
+    iframe.allowFullscreen = true;
+    iframe.style.position = 'absolute';
+    iframe.style.top = 0;
+    iframe.style.left = 0;
+    iframe.style.width = '100%';
+    iframe.style.height = '100%';
+    iframe.style.borderRadius = '20px';
+
+    wrapper.appendChild(iframe);
+  }
+});
+{% endjavascript %}
+
+
+{% schema %}
+{
+  "name": "How It Works Video",
+  "settings": [
+    {
+    "type": "text",
+    "id": "video_title",
+    "label": "Video Title",
+    "default": "How it Works"
+  },
+    {
+      "type": "image_picker",
+      "id": "cover_image",
+      "label": "Cover image"
+    },
+    {
+      "type": "video_url",
+      "id": "video_url",
+      "label": "Video URL",
+      "accept": ["youtube", "vimeo"]
+    }
+  ],
+  "presets": [
+    {
+      "name": "How it works Video"
+    }
+  ]
+}
+{% endschema %}
+
+

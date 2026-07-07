@@ -1,0 +1,141 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "overview_zDMyw8": {
+      "type": "overview",
+      "name": "Overview",
+      "settings": {
+        "main_title": "Privacy Policy",
+        "section_subtitle": "Overview",
+        "date_amendment": "Date of Last Amendment: 16 May 2023",
+        "overview_text": "<p>This Privacy Policy applies to users of the Petloc8™ products and applications. Petloc8 Inc, a Delaware, USA company, is the developer and the owner of all the commercial rights to the applications and products sold under the Petloc8™ and Petloc8™ Brands.Petloc8 Inc (“We”, “Our”, “Petloc8” or “The Company”) have updated our privacy policy to include additional information required under applicable Data protection regulations – including the European <br/><br/> Union’s General Data Protection Regulation(GDPR) such as the following:</p><ul><li><strong>Why we process personal data</strong></li><li><strong>Legal grounds for processing personal data</strong></li><li><strong>European union user rights under the GDPR and how to exercise them</strong></li><li><strong>Contact information for Petloc8 data controllers</strong></li><li><strong>Contact information for the Petloc8 data protection officer in the European union<br/></strong></li></ul><p>Categories of Personal Data Processed by Petloc8<br/><br/></p><p><strong>Personal data that is processed when you create a Petloc8 account:</strong><br/>When you create a Petloc8 account, we ask you to provide your email address and name. You can choose to provide only your first name or a nickname instead of your full name if you wish.</p>"
+      }
+    },
+    "main": {
+      "type": "privacy-policy",
+      "blocks": {
+        "section_item_q8aybp": {
+          "type": "section_item",
+          "settings": {
+            "heading": "Purposes and Legal Ground 1",
+            "content": "<p>1.1. Petloc8 processes your email address because you use your email address and your password to sign in to your account. The legal ground for processing your email address for this purpose is based on Petloc8’s legitimate interest in protecting the security of your account.<br/><br/>1.2. Petloc8 also processes your email address for the purpose of sending you important information about your Petloc8 products, apps or account, such as important safety information or material changes to this Privacy Policy. The name you provide is associated with your account profile, and is displayed when you submit comments or other material on a Petloc8 website or app. The legal ground for processing your email address and name for these purposes is Petloc8’s legitimate interest in providing you important safety or other information about your Petloc8 products, apps or account or material changes to this Privacy Policy, and in providing you an opportunity to engage with other Petloc8 users<br/><br/>1.3. Petloc8 also processes your email address to associate it with your Petloc8 account when you interact with our customer support representatives. The legal ground for this processing is our legitimate interest in providing quality customer support.<br/><br/>1.4. If you provide your opt-in consent to receiving marketing information from Petloc8, Petloc8 will also process your email address for the purpose of sending you marketing information about Petloc8 products and apps. The legal ground for processing your email address for this purpose is your consent. You may withdraw your consent at any time by changing your preferences in your Petloc8 account or through the unsubscribe link at the bottom of our marketing emails. The marketing emails you receive from Petloc8 are based on the preferences you provide in your Petloc8 account, the locale indicated by your Internet Protocol (IP) address, the types of Petloc8 devices you have added to your Petloc8 account, and any subscriptions included in your Petloc8 account. The legal ground for processing this data for this purpose is Petloc8’s legitimate interest in reducing the number of marketing emails sent to each particular customer by selecting which customers receive a particular marketing email rather than sending every marketing email to every customer who has consented to receiving marketing emails.<br/><br/><strong>Personal data that is processed when you sign in to your Petloc8 account with Social Media Credentials if you choose:<br/><br/></strong>· You may choose to sign in to your Petloc8 account using your social media sign in credentials (e.g., your Facebook sign in credentials). If you choose to do this, the first time you do so you will be asked whether you agree that the social media provider may provide certain information to Petloc8, such as your name, email address, profile photo, posts, comments and other information associated with your social media account.· <br/><br/>All of this information is made available to Petloc8 by the social media provider due to the way the social sign-on configuration works. However, the only information Petloc8 retains and processes is your email address. If you do not want your information to be shared with Petloc8 by the social media provider, then you can simply sign in to your Petloc8 account using your Petloc8 account credentials instead of your social media account credentials.</p>"
+          }
+        },
+        "section_item_DXmDMf": {
+          "type": "section_item",
+          "settings": {
+            "heading": "Purposes and Legal Ground 2",
+            "content": "<p><strong>Petloc8 associates the email address provided by your social media account with your Petloc8 profile.</strong><br/><br/>This allows you to sign in using your email address in the future, should you choose to stop signing in via social media credentials. <br/>The legal basis for processing this information is Petloc8’s legitimate interest in offering you an alternative sign-in method and ensuring the security of your account.<br/><br/><strong>Personal data processed when you sync your Petloc8 device.<br/><br/></strong>When you sync your device, we log certain transmission data such as the IP address used during syncing, the sync date and time, crash or diagnostic logs, the device’s geographic location, device information, details about the network used for syncing (e.g., Wi-Fi or cellular), and the device’s battery level.</p>"
+          }
+        },
+        "section_item_jnhipR": {
+          "type": "section_item",
+          "settings": {
+            "heading": "Purposes and Legal Ground 3",
+            "content": "<p>We process this information to help identify and resolve errors or syncing issues. The legal ground for processing this information for this purpose is Petloc8’s legitimate interest in resolving errors or syncing issues and providing quality product support.<br/><br/><strong>Personal data that is processed when you communicate with Petloc8:<br/><br/></strong>When you interact with our customer support representatives via email, telephone, online or in person, we collect personal data, such as your name, mailing address, phone number, email address and contact preferences; and information about the Petloc8 products you own, such as their device ID and date of purchase. We also may create event logs that are useful in diagnosing product or app performance-related issues, and capture information relating to the support or service issue. To improve customer service, subject to applicable laws, we may also record and review conversations with customer support representatives, and analyze any feedback provided to us through voluntary customer surveys. With your consent, our customer support representatives may sign in to your Petloc8 account, if appropriate, to help troubleshoot and resolve your issue.</p>"
+          }
+        },
+        "section_item_E7THBV": {
+          "type": "section_item",
+          "settings": {
+            "heading": "Purposes and Legal Ground 4",
+            "content": "<p>We use this information to provide you with customer and product support and to monitor the quality and types of customer and product support we provide to our customers. The legal ground for processing this information for these purposes is Petloc8’s legitimate interests in providing quality product support. The legal ground for signing in to your Petloc8 account, if appropriate, to help troubleshoot and resolve your issue is consent, which you may withdraw.<br/><br/><strong>Personal data that is processed when you use your Petloc8 device or app:<br/><br/></strong>If you use a Petloc8 device or app and provide your consent, then Petloc8 will collect and upload from your device data such as location, speed, direction, and time and date of recording. If you provide your consent when asked, then Petloc8 may also share this aggregated data with or sell this data to third parties to enhance the quality of the traffic, parking and other features enabled by content providers.</p>"
+          }
+        },
+        "section_item_kdmeBt": {
+          "type": "section_item",
+          "settings": {
+            "heading": "Purposes and Legal Ground 5",
+            "content": "<p>This data is aggregated with data from other consenting users and is used to enhance the quality of our products and apps and the traffic, parking and other features enabled by Petloc8 or third parties. The legal ground for processing this data for this purpose is consent, which you may withdraw at any time within the settings of your Petloc8 device or app.<br/><br/>Personal data that is processed when you purchase a product on a Petloc8 website: If you purchase a product on a Petloc8 website, then Petloc8 will collect your name, mailing address and telephone number. We do not view or store your payment card information a third party, Shopify processes customer payment card details. <br/>Their privacy policy can be seen here https://www.shopify.com/legal/privacy.<br/><br/>If you buy a device connectivity for Petloc8 device, it is being billed by Brain Tree, a PayPal company, you can find their privacy policy here: https://www.braintreepayments.com/legal/braintree-privacy-policy</p>"
+          }
+        },
+        "section_item_kppqRF": {
+          "type": "section_item",
+          "settings": {
+            "heading": "Purposes and Legal Ground 6",
+            "content": "<p>We collect your name, mailing address and telephone number so we can process your order and fulfill your purchase. The legal ground for processing your name, mailing address and telephone number for these purposes is performance of a contract. We also process your personal data as part of our fraud detection processes. The legal ground for processing your personal data for that purpose is our legitimate interest in protecting Petloc8 and our customers from attempts to engage in fraudulent transactions.<br/><br/><strong>Categories of Recipients of Personal Data<br/><br/>Your Petloc8-friends invitees:<br/><br/></strong>Petloc8-friends is a feature available on Petloc8 devices that enables you to send a link to people of your choice that allows them to see the real-time location of your device. Because anyone with access to the link will be able to see the real-time location of your Petloc8 device, you should use caution in determining to whom you want to send the link and be sure that you trust them to not send the link to others whom you do not want to be able to view the location of your Petloc8 device.<br/><br/><strong>Other service providers:<br/><br/></strong>Petloc8 uses cloud services from third parties to assist in sending emails. Those services track the activities associated with these emails, such as whether they were opened, whether links in the emails were clicked on, and whether purchases were made following clicks on those links. Petloc8 uses this data to analyze the level of engagement with its emails. Petloc8 uses third-party service providers to ship purchased products to customers and to help us better understand our customers needs.<br/><br/><strong>Other disclosures:<br/><br/></strong>We may disclose personal data about you to others: (a) if we have your valid consent to do so; (b) to comply with a valid subpoena, legal order, court order, legal process, or other legal obligation; (c) to enforce any of our terms and conditions or policies; or (d) as necessary to pursue available legal remedies or defend legal claims. We may also transfer your personal data to an affiliate, a subsidiary or a third party in the event of any reorganization, merger, sale, joint venture, assignment, transfer or other disposition of all or any portion of Petloc8’s business, assets or stock, including, without limitation, in connection with any bankruptcy or similar proceeding, provided that any such entity that we transfer personal data to will not be permitted to process your personal data other than as described in this Privacy Policy without providing you notice and, if required by applicable laws, obtaining your consent.<br/><br/><strong>Transfers of Personal Data<br/><br/></strong>Petloc8 is a global business. To offer our products, apps and services, we may need to transfer your personal data to other Petloc8 companies in other countries. When you create a Petloc8 account, add personal data in your account profile, or upload data to your Petloc8 account, your personal data will be collected and stored on Petloc8 servers in the United States or in Europe, as configured per your Petloc8 device. Personal data regarding individuals who reside in a country in the European Economic Area or in Switzerland is controlled by Petloc8’s European Affiliate and processed on its behalf by Petloc8 Inc.<br/><br/>Any transfers of personal data from Petloc8 companies in the European Economic Area (“EEA”) or Switzerland to Petloc8 Inc. in the United States are done pursuant to European Commission approved Model Contractual Clauses. <br/>All Petloc8 companies are required to follow the privacy practices set forth in this Privacy Statement.<br/><br/>Cookies and Similar Technologies</p>"
+          }
+        },
+        "section_item_XtEDyK": {
+          "type": "section_item",
+          "settings": {
+            "heading": "Websites",
+            "content": "<p>To help analyze how you and other visitors navigate Petloc8 websites, and compile aggregate statistics about site usage and response rates, we, with assistance from third-party analytics service providers, collect certain information when you visit our site. This information includes IP address, geographic location of the device, browser type, browser language, date and time of your request, time(s) of your visit(s), page views and page elements (e.g., links) that you click. We may use cookies, pixel tags, web beacons, clear GIFs or other similar tools on our site or in our email messages to assist us in collecting and analyzing such information. We use this information to provide better, more relevant content on our site, to measure the effectiveness of advertisements, to identify and fix problems, and to improve your overall experience on our site. We may also engage one or more third-party service providers to provide online advertisements on our behalf. They may use a pixel tag or other similar technology to collect information about your visits to sites, and they may use that information to send you targeted advertisements. For more information regarding this practice and to opt-out of such collection and use of this information by our third-party service providers, please see Networkadvertising.org.<br/><br/>If you do not want information collected through the use of these technologies, there is a simple procedure in most browsers that allows you to automatically decline many of these technologies, or to be given the choice of declining or accepting them.<br/><br/>If you reside in the European Union or other jurisdiction that requires us to obtain your consent to use cookies on our sites, then you will have an opportunity to manage your cookie preferences on the sites; except that certain cookies are required to enable core site functionality, and you cannot choose to disable those cookies.</p>"
+          }
+        },
+        "section_item_YQgpFj": {
+          "type": "section_item",
+          "settings": {
+            "heading": "Petloc8 Mobile apps",
+            "content": "<p>We also collect data from users about their usage of Petloc8 mobile apps. The types of analytical information that are collected include the date and time the app accesses our servers, app version, the location of the device, language setting, what information and files have been downloaded to the app, user behavior (e.g., features used, frequency of use), device state information, device model, hardware and operating system information, and information relating to how the app functions. Petloc8 uses this data to improve the quality and functionality of our mobile apps, to develop and market products and features that best serve you and other users; and to help identify and fix app stability issues and other usability problems as quickly as possible.<br/><br/>The legal ground for processing this analytical information is our legitimate interest in understanding how our customers interact with our products, apps and websites so we can enhance the user experience and functionality of our products, apps and websites.<br/>Here are examples of third-party providers of analytics and similar services we currently use:<br/><br/><strong>ANALYTICS SERVICES:<br/><br/></strong>Google: Google Analytics is used to track site statistics and user demographics, interests and behavior on websites. We also use Google Search Console to help understand how our website visitors find our website and to improve our search engine optimization. Find out more information about how this analytics information may be used, how to control the use of your information, and how to opt-out of having your data used by Google Analytics.<br/><br/><strong>Application Performance Monitoring:<br/><br/></strong>Petloc8 uses various software tools to analyze and monitor the performance of our complex ecosystem. To provide such services, our app receives basic request information, including IP address, necessary to detect and diagnose anomalous errors and response times.<br/><br/><strong>Social Networks:<br/><br/></strong>Third-party social networks that provide interactive plug-ins or social networking features (e.g., to allow you to connect to Facebook or Google to find friends to add as connections or to “Like” a page) on Petloc8 websites or mobile apps, may use cookies or other methods (e.g., web beacons) to gather information regarding your use of our websites and apps. The use of such information by a third party depends on the privacy policy available on that social network’s website, which we encourage you to carefully review. Such third parties may use these cookies or other Petloc8ng methods for their own purposes by relating information about your use of our site with any of your Personal Information that they may have. We may also obtain analytics information from social networks that help us measure the effectiveness of our content and advertisements on social networks (e.g., impressions and clicks).<br/><br/><strong>Children<br/><br/></strong>The Petloc8 device is not intended to be purchased by anyone under the age of 13 years old. When a parent and or legal guardian purchases a device for use by a child and to locate a child the parent is acknowledging that any personal information transmitted to Petloc8 is solely the parents and not that of a child under the age of 13. We do not knowingly collect personal information from children under 13 years of age. We do not collect personally identifying information on our app or trackers such as name or address from anyone under or over 13 years of age. If we learn that we have collected personal information from a child under age 13, we will delete that information as quickly as possible. If you believe that we might have any information from a child under age 13, please contact us through support</p>"
+          }
+        },
+        "section_item_9d9cz3": {
+          "type": "section_item",
+          "settings": {
+            "heading": "Privacy Policy Updates",
+            "content": "<p>We may update this Privacy Policy from time to time as we add new products and apps, as we improve our current offerings and as technologies and laws change. You can determine when this Privacy Policy was last revised by referring to the “Last updated” legend at the top of this page. Any changes will become effective upon our posting of the revised Privacy Policy.<br/><br/>We will provide notice to you if these changes are material and, where required by applicable law, we will obtain your consent. This notice will be provided by email or by posting notice of the changes on the Petloc8 websites and apps that link to this Privacy Policy.</p>"
+          }
+        },
+        "section_item_iYa6kt": {
+          "type": "section_item",
+          "settings": {
+            "heading": "Retention of Personal Data",
+            "content": "<p>We will retain your personal data as long as your Petloc8 account is considered to be active. In addition, see below under “Your Rights” for a description of your right of erasure.<br/><br/><strong>Data Controller and Data Protection Officer<br/><br/></strong>Petloc8 Inc, 680 Central Ave, Cedarhurst, New York 11516, USA, as data controller is responsible for processing personal data that is collected from the Petloc8 App and websites<br/>If you reside outside of the European Economic Area and Switzerland, then the personal data collected by Petloc8 is controlled by Petloc8, Inc., which you can also contact by email at support.</p>"
+          }
+        },
+        "section_item_NNL9t9": {
+          "type": "section_item",
+          "settings": {
+            "heading": "Consent to Electronic Communications [HZ1]",
+            "content": "<p>10.1. Consent to Electronic Communications. By using the Service or providing Personal Information (as defined in the Privacy Policy) to us, you agree that we may communicate with you electronically regarding security, privacy, administrative issues relating to your use of the Service as well as marketing information about Petloc8 products, promotions and apps. If we learn of a security system’s breach, we may attempt to notify you electronically by posting a notice on the Service or sending an email to you, if we have your email address. You may have a legal right to receive this notice in writing. To receive free written notice of a security breach (or to withdraw your consent from receiving electronic notice), please write to us at Support.<br/><br/>10.2. By providing your mobile phone number, you consent to receive SMS messages from Petloc8 related to device support Message frequency may vary. Standard message and data rates may apply depending on your carrier. You may opt out of receiving SMS messages at any time by replying with \"STOP\" to any SMS message you receive from us. After opting it out, you will receive a confirmation message, and we will cease sending SMS messages to your number. If you need assistance or have questions about our SMS service, reply with \"HELP\" to any SMS message you receive, or contact our customer support team at support@petloc8.com. Your phone number will be handled in accordance with our Privacy Policy. We do not share SMS opt-in consent with any third parties for solicitation purposes.<br/>No mobile information will be shared with third parties/affiliates for marketing/promotional purposes. All the above categories exclude text messaging originator opt-in data and consent; this information will not be shared with any third parties.<br/><br/>10.3. THE COMPANY cannot control certain factors relating to message delivery. You acknowledge that, depending on your mobile carrier’s service, it may not be possible to transmit a text message to you successfully. We have no liability for transmission delays or message failures.</p>"
+          }
+        },
+        "section_item_mXTndj": {
+          "type": "section_item",
+          "settings": {
+            "heading": "Data Protection Representative",
+            "content": "<p><strong>Data Protection Representative in the EU:<br/><br/></strong>Ametros Ltd<br/>Unit 3D, North Point House<br/>North Point Business Park<br/>New Mallow Road<br/>Cork<br/>Ireland<br/>Tel: 0330 223 2246<br/>Email: gdpr@ametrosgroup.com<br/><br/><strong>Data Protection Representative in the UK:<br/><br/></strong>Ametros Group Ltd<br/>Lakeside Offices<br/>Thorn Business Park<br/>Hereford<br/>England<br/>HR2 6JT<br/>Tel: 0330 223 2246<br/>Email: gdpr@ametrosgroup.com</p>"
+          }
+        },
+        "section_item_NkG94Y": {
+          "type": "section_item",
+          "settings": {
+            "heading": "Your Rights",
+            "content": "<p>Petloc8's Data Protection can also be reached by email at support@petloc8.com.<br/>If you reside in the European Union, you have the right under the General Data Protection Regulation to request from Petloc8 access to and rectification or erasure of your personal data, data portability, restriction of processing of your personal data, the right to object to processing of your personal data, and the right to lodge a complaint with a supervisory authority. If you reside outside of the European Union, you may have similar rights under your local laws.<br/>To request access to or rectification, portability or erasure of your personal data, or to delete your Petloc8 account, write your request to support and make sure to include all the details about your Petloc8 account such as the log-in email and the device ID(s) of your Petloc8 devices.<br/><br/>If you live in the European Union and you wish to exercise your right to restriction of processing or your right to object to processing, contact Petloc8’s support.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "section_item_q8aybp",
+        "section_item_DXmDMf",
+        "section_item_jnhipR",
+        "section_item_E7THBV",
+        "section_item_kdmeBt",
+        "section_item_kppqRF",
+        "section_item_XtEDyK",
+        "section_item_YQgpFj",
+        "section_item_9d9cz3",
+        "section_item_iYa6kt",
+        "section_item_NNL9t9",
+        "section_item_mXTndj",
+        "section_item_NkG94Y"
+      ],
+      "settings": {
+        "toc_title": "Table of Content"
+      }
+    }
+  },
+  "order": [
+    "overview_zDMyw8",
+    "main"
+  ]
+}

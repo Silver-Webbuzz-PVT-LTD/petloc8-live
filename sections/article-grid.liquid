@@ -1,0 +1,228 @@
+<section class="blog-grid-section whitebg-with-equalspace">
+  <div class="page-width">
+
+    {% if section.settings.heading_text != blank %}
+      <div class="blog-grid-heading">
+        <h2>{{ section.settings.heading_text }}</h2>
+      </div>
+    {% endif %}
+
+    <!-- Filters -->
+    {% if template.name contains 'blog' %}
+      <div class="blog-filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+
+        {% assign tags = section.settings.blog_tags | split: "," %}
+        {% for tag in tags %}
+          <button class="filter-btn" data-filter="{{ tag | handle }}">
+            {{ tag }}
+          </button>
+        {% endfor %}
+      </div>
+    {% endif %}
+
+    <!-- Articles -->
+    <div class="blog-grid">
+      {% for article in blogs[section.settings.blog].articles limit: 20 %}
+      <div class="blog-card" data-tags="{{ article.tags | join: ',' | handleize }}">
+        <a href="{{ article.url }}" class="blog-card-inner">
+
+          <div class="blog-image">
+            <img src="{{ article.image | image_url: width: 600 }}" alt="{{ article.title }}">
+            <div class="blog-meta">
+              <span class="blog-tag">{{ article.tags.first }}</span>
+            </div>
+          </div>
+
+          {% comment %} <span class="blog-date">
+            {{ article.published_at | date: "%b %d, %Y" }}
+          </span> {% endcomment %}
+          <span class="blog-date">
+  {% if article.metafields.custom.date != blank %}
+    {{ article.metafields.custom.date }}
+  {% else %}
+    {{ article.published_at | date: "%b %d, %Y" }}
+  {% endif %}
+</span>
+          <h3 class="blog-title">{{ article.title }}</h3>
+
+          <span class="read-more-label">Read More</span>
+        </a>
+      </div>
+      {% endfor %}
+    </div>
+
+    <!-- Buttons -->
+    <div class="blog-showmore">
+
+      <!-- SHOW MORE -->
+      <button id="showMoreBtn" class="custom-border-btn">
+        <span class="btn-text">Show More</span> 
+        <svg class="btn-icon" width="40" height="40" viewBox="0 0 40 40" fill="none">
+          <rect width="40" height="40" rx="20" fill="#1C243C"></rect>
+          <path fill-rule="evenodd" clip-rule="evenodd" d="M28 20C28 20.2303 27.9162 20.4557 27.7617 20.625L22.1924 26.7295C21.8631 27.0902 21.3184 27.0903 20.9893 26.7295C20.6728 26.3822 20.6729 25.8279 20.9893 25.4805L25.1709 20.8955L12.8398 20.8955C12.3551 20.8954 12 20.4721 12 20C12.0001 19.5279 12.3552 19.1046 12.8398 19.1045L25.1719 19.1045L20.9893 14.5196C20.6729 14.1721 20.6727 13.6178 20.9893 13.2705C21.3184 12.9097 21.8631 12.9099 22.1924 13.2705L27.7617 19.375C27.9163 19.5443 28 19.7697 28 20Z" fill="#F2F1EF"></path>
+        </svg>
+      </button>
+
+      <!-- SHOW LESS -->
+      <button id="showLessBtn" class="custom-border-btn" style="display:none;">
+        <span class="btn-text">Show Less</span> 
+        <svg class="btn-icon" width="40" height="40" viewBox="0 0 40 40" fill="none">
+          <rect width="40" height="40" rx="20" fill="#1C243C"></rect>
+          <path fill-rule="evenodd" clip-rule="evenodd" d="M28 20C28 20.2303 27.9162 20.4557 27.7617 20.625L22.1924 26.7295C21.8631 27.0902 21.3184 27.0903 20.9893 26.7295C20.6728 26.3822 20.6729 25.8279 20.9893 25.4805L25.1709 20.8955L12.8398 20.8955C12.3551 20.8954 12 20.4721 12 20C12.0001 19.5279 12.3552 19.1046 12.8398 19.1045L25.1719 19.1045L20.9893 14.5196C20.6729 14.1721 20.6727 13.6178 20.9893 13.2705C21.3184 12.9097 21.8631 12.9099 22.1924 13.2705L27.7617 19.375C27.9163 19.5443 28 19.7697 28 20Z" fill="#F2F1EF"></path>
+        </svg>
+      </button>
+
+    </div>
+
+  </div>
+</section>
+
+<style id="s91kd2">
+.custom-border-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.btn-icon.rotate {
+  transform: rotate(180deg);
+}
+</style>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  const cards = document.querySelectorAll(".blog-card");
+  const showBtn = document.getElementById("showMoreBtn");
+  const showLessBtn = document.getElementById("showLessBtn");
+
+  if (!cards.length || !showBtn) return;
+
+  const filterBtns = document.querySelectorAll(".filter-btn");
+
+  const initialVisible = {{ section.settings.initial_visible }};
+  let visible = initialVisible;
+
+  function updateVisibility(filter = "all") {
+
+    let visibleCount = 0;
+
+    cards.forEach(card => {
+
+      const tags = card.dataset.tags.split(",");
+      const match = filter === "all" || tags.includes(filter);
+
+      if (match && visibleCount < visible) {
+        card.style.display = "block";
+        visibleCount++;
+      } else {
+        card.style.display = "none";
+      }
+
+    });
+
+    const totalMatching = Array.from(cards).filter(card =>
+      filter === "all" || card.dataset.tags.split(",").includes(filter)
+    ).length;
+
+    // SHOW MORE
+    showBtn.style.display =
+      (totalMatching > visible)
+        ? "inline-flex"
+        : "none";
+
+    // SHOW LESS
+    // Hidden by default
+    // Only show after clicking Show More
+    showLessBtn.style.display =
+      (visible > initialVisible && visible >= totalMatching)
+        ? "inline-flex"
+        : "none";
+  }
+
+  // FILTER BUTTONS
+  filterBtns.forEach(btn => {
+
+    btn.addEventListener("click", () => {
+
+      filterBtns.forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+
+      visible = initialVisible;
+
+      updateVisibility(btn.dataset.filter);
+
+    });
+
+  });
+
+  // SHOW MORE
+  showBtn.addEventListener("click", () => {
+
+    visible += initialVisible;
+
+    const activeFilter =
+      document.querySelector(".filter-btn.active")?.dataset.filter || "all";
+
+    updateVisibility(activeFilter);
+
+  });
+
+  // SHOW LESS
+  showLessBtn.addEventListener("click", () => {
+
+    visible = initialVisible;
+
+    const activeFilter =
+      document.querySelector(".filter-btn.active")?.dataset.filter || "all";
+
+    updateVisibility(activeFilter);
+
+    document.querySelector(".blog-grid-section").scrollIntoView({
+      behavior: "smooth"
+    });
+
+  });
+
+  // INITIAL LOAD
+  updateVisibility();
+
+});
+</script>
+
+{% schema %}
+{
+   "name":"Article Grid",
+   "settings":[
+      {
+         "type":"text",
+         "id":"heading_text",
+         "label":"Heading"
+      },
+      {
+         "type":"blog",
+         "id":"blog",
+         "label":"Select Blog"
+      },
+      {
+         "type":"textarea",
+         "id":"blog_tags",
+         "label":"Blog Filter Tags",
+         "default":"Cats Care,Lost Cat,Dog Training,Obedience,Dog SOS,Dog-Friendly Vacation,Dog Adoption,Dog Psychology,Dog Health"
+      },
+      {
+         "type":"number",
+         "id":"initial_visible",
+         "label":"Number of articles to show initially",
+         "default":6
+      }
+   ],
+   "presets":[
+      {
+         "name":"Article Grid"
+      }
+   ]
+}
+{% endschema %}

@@ -1,0 +1,133 @@
+<section class="qralternative-section">
+  <div class="whitebg-with-equalspace qralternative-wrap">
+    <div class="page-width">
+      <div class="qralternative-grid">
+
+        <!-- Card 1 -->
+        <div class="qralternative-card gray">
+          <h3>{{ section.settings.card1_title }}</h3>
+
+          <div class="qralternative-card-content">
+            <h5>{{ section.settings.card1_subtitle_1 }}</h5>
+            <p>{{ section.settings.card1_text_1 }}</p>
+            {% if section.settings.card1_image_1 != blank %}
+              <div class="img-box">
+                <img src="{{ section.settings.card1_image_1 | image_url }}" alt="">
+              </div>
+            {% else %}
+              <div class="img-box"></div>
+            {% endif %}
+          </div>
+
+          <div class="qralternative-card-content">
+            <h5>{{ section.settings.card1_subtitle_2 }}</h5>
+            <p>{{ section.settings.card1_text_2 }}</p>
+            {% if section.settings.card1_image_2 != blank %}
+              <div class="img-box">
+                <img src="{{ section.settings.card1_image_2 | image_url }}" alt="">
+              </div>
+            {% else %}
+              <div class="img-box"></div>
+            {% endif %}
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="qralternative-card blue">
+          <h3>{{ section.settings.card2_title }}</h3>
+
+          <div class="qralternative-card-content">
+            <h5>{{ section.settings.card2_subtitle }}</h5>
+            <p>{{ section.settings.card2_text }}</p>
+
+            {% if section.settings.card2_image != blank %}
+              <div class="img-box">
+                <img src="{{ section.settings.card2_image | image_url }}" alt="">
+              </div>
+            {% else %}
+              <div class="img-box"></div>
+            {% endif %}
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "QR Alternative Section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "card1_title",
+      "label": "Card 1 Title",
+      "default": "Where to find this information:"
+    },
+    {
+      "type": "text",
+      "id": "card1_subtitle_1",
+      "label": "Card 1 Subtitle 1",
+      "default": "On the physical device:"
+    },
+    {
+      "type": "textarea",
+      "id": "card1_text_1",
+      "label": "Card 1 Text 1",
+      "default": "Find your Petloc8 Device ID and the last four digits of the IMEI number on the sticker located on the back of your device."
+    },
+    {
+      "type": "image_picker",
+      "id": "card1_image_1",
+      "label": "Card 1 Image 1"
+    },
+    {
+      "type": "text",
+      "id": "card1_subtitle_2",
+      "label": "Card 1 Subtitle 2",
+      "default": "On the packaging:"
+    },
+    {
+      "type": "textarea",
+      "id": "card1_text_2",
+      "label": "Card 1 Text 2",
+      "default": "You can also find these numbers on the original Petloc8 device box label."
+    },
+    {
+      "type": "image_picker",
+      "id": "card1_image_2",
+      "label": "Card 1 Image 2"
+    },
+
+    {
+      "type": "text",
+      "id": "card2_title",
+      "label": "Card 2 Title",
+      "default": "Where to enter it:"
+    },
+    {
+      "type": "text",
+      "id": "card2_subtitle",
+      "label": "Card 2 Subtitle",
+      "default": "In the Petloc8 app on your mobile phone:"
+    },
+    {
+      "type": "textarea",
+      "id": "card2_text",
+      "label": "Card 2 Text",
+      "default": "Enter your Petloc8 Device ID and the last 4 digits of the IMEI number into the designated fields in the app, as shown below."
+    },
+    {
+      "type": "image_picker",
+      "id": "card2_image",
+      "label": "Card 2 Image"
+    }
+  ],
+  "presets": [
+    {
+      "name": "QR Alternative Section"
+    }
+  ]
+}
+{% endschema %}

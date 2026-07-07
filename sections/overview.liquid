@@ -1,0 +1,54 @@
+<section class="privacy-overview whitebg-bottomredius-space">
+ <div class="page-width">
+  <h1 class="legalmain-title">{{ section.settings.main_title }}</h1> 
+  <div class="overview-wrapper">    
+    <div class="overview-title-col">
+      
+      <h3 class="section-subtitle">{{ section.settings.section_subtitle }}</h3>
+    </div>
+    <div class="overview-content-col">
+      <p class="date-amendment">{{ section.settings.date_amendment }}</p>
+      <div class="overview-text">
+        {{ section.settings.overview_text }}
+      </div>
+    </div>
+  </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Privacy Policy Overview",
+  "settings": [
+    {
+      "type": "text",
+      "id": "main_title",
+      "label": "Main Title",
+      "default": "Privacy Policy"
+    },
+    {
+      "type": "text",
+      "id": "section_subtitle",
+      "label": "Section Subtitle",
+      "default": "Overview"
+    },
+    {
+      "type": "text",
+      "id": "date_amendment",
+      "label": "Date of Last Amendment",
+      "default": "Date of Last Amendment: 16 May 2023"
+    },
+    {
+      "type": "richtext",
+      "id": "overview_text",
+      "label": "Overview Text",
+      "default": "<p>This Privacy Policy applies to users of the Petloc8™ products and applications. Petloc8 Inc, a Delaware, USA company, is the developer and the owner of all the commercial rights to the applications and products sold under the Petloc8™ and Petloc8™ Brands. Petloc8 Inc (“We”, “Our”, “Petloc8” or “The Company”) have updated our privacy policy to include additional information required under applicable Data protection regulations – including the European Union’s General Data Protection Regulation(GDPR) such as the following:</p><ul><li><strong>Why we process personal data</strong></li><li><strong>Legal grounds for processing personal data</strong></li><li><strong>European union user rights under the GDPR and how to exercise them</strong></li><li><strong>Contact information for Petloc8 data controllers</strong></li><li><strong>Contact information for the Petloc8 data protection officer in the European union</strong></li></ul><p>Categories of Personal Data Processed by Petloc8</p><p><strong>Personal data that is processed when you create a Petloc8 account:</strong><br />When you create a Petloc8 account, we ask you to provide your email address and name. You can choose to provide only your first name or a nickname instead of your full name if you wish.</p>"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Privacy Policy Overview"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,121 @@
+ <style>
+  .petloc-about-top-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px; /* optional */
+}
+.petloc-about-top-image {
+  margin-bottom: 40px;
+}
+
+.petloc-about-top-image-inner {
+  max-width: 1200px;   /* control width here */
+  margin: 0 auto;      /* center horizontally */
+  border-radius: 20px;
+  overflow: hidden;    /* important for rounded corners */
+}
+
+.petloc-about-top-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+  </style>
+
+ <section id="about" class="petloc-about-section mt-0 petloc-tab-content whitebg-with-equalspace">
+  {% if section.settings.top_image != blank %}
+     <div class="petloc-about-top-image page-width">
+    <div class="petloc-about-top-image-inner">
+      <img 
+        src="{{ section.settings.top_image | image_url: width: 1400 }}" 
+        alt="{{ section.settings.heading | escape }}"
+        loading="lazy"
+      >
+    </div>
+  </div>
+  {% endif %}
+  <div class="petloc-about-card ">
+    <div class="petloc-about-card-wrap page-width">
+      <h2 class="petloc-about-heading">
+        {{ section.settings.heading }}
+      </h2>
+      <div class="petloc-about-grid">
+        <div class="petloc-about-left">
+          <div class="petloc-about-content-row">
+            <div class="petloc-about-text">
+              {{ section.settings.description }}
+            </div>
+          </div>
+        </div>
+
+        <div class="petloc-about-right">
+          <ul class="petloc-about-list">
+            {% for block in section.blocks %}
+              <li class="petloc-about-item">
+                {% if block.settings.icon != blank %}
+                  <img 
+                    src="{{ block.settings.icon | image_url: width: 24 }}" 
+                    alt=""
+                  >
+                {% endif %}
+                <span>{{ block.settings.text }}</span>
+              </li>
+            {% endfor %}
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+{% schema %}
+{
+  "name": "About Product",
+  "tag": "section",
+  "class": "shopify-section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "About product"
+    },
+    {
+      "type": "richtext",
+      "id": "description",
+      "label": "Description"
+    },
+    {
+        "type": "image_picker",
+        "id": "top_image",
+        "label": "Top Image"
+      }
+  ],
+  "blocks": [
+    {
+      "type": "feature",
+      "name": "Feature item",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "icon",
+          "label": "Icon"
+        },
+        {
+          "type": "text",
+          "id": "text",
+          "label": "Text"
+        }
+        
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "About Product"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,71 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "overview_zDMyw8": {
+      "type": "overview",
+      "name": "Overview",
+      "settings": {
+        "main_title": "Shipping Policy",
+        "section_subtitle": "Our Promise",
+        "date_amendment": "",
+        "overview_text": "<p>We will always go the extra mile to ensure that you are completely satisfied with the purchase. If you are not satisfied with your purchase and would like to request an exchange or return, please read below.<br/><br/>Our Goal is to ensure that customers are completely satisfied with their purchases. If you are not satisfied with your purchase and would like to request an exchange or return, please note the following.</p>"
+      }
+    },
+    "main": {
+      "type": "privacy-policy",
+      "blocks": {
+        "section_item_q8aybp": {
+          "type": "section_item",
+          "settings": {
+            "heading": "Domestic USA",
+            "content": "<p>Orders are shipped from our warehouse in California.<br/><br/><strong>Shipping rates:<br/><br/></strong></p><ul><li>Orders USD 99 and up - free shipping.</li><li>Orders below USD 99 - flat rate of USD 5.</li><li>Delivery time is 2 - 6 business days.</li></ul>"
+          }
+        },
+        "section_item_DXmDMf": {
+          "type": "section_item",
+          "disabled": true,
+          "settings": {
+            "heading": "Domestic UK",
+            "content": "<p>Orders are shipped from our warehouse in the UK. All prices include VAT and import duties.<br/><br/><strong>Shipping rates:<br/><br/></strong></p><ul><li>Orders GBP 89 and up - free shipping.</li><li>Orders below GBP 89 - flat rate of GBP 7.</li><li>Delivery time is 2 - 3 business days.</li></ul>"
+          }
+        },
+        "section_item_jnhipR": {
+          "type": "section_item",
+          "disabled": true,
+          "settings": {
+            "heading": "European Union Countries",
+            "content": "<p>Orders are shipped from our warehouse in Poland. All prices include VAT and import duties.<br/><br/><strong>Shipping rates:<br/><br/></strong></p><ul><li>Orders EUR 100 and up - free shipping.</li><li>Orders below EUR 100 - flat rate of EUR 7.</li><li>Delivery time is 3 - 5 business days.</li></ul>"
+          }
+        },
+        "section_item_E7THBV": {
+          "type": "section_item",
+          "settings": {
+            "heading": "Shipping & Customs Fees for International Customers",
+            "content": "<p>When ordering, the recipient agrees to become the importer on record and is obligated to comply with all US and foreign laws and regulations required for the country of import.<br/><br/>All orders shipped internationally can be subject to import taxes, custom duties, and fees levied by the destination country. As the importer of any goods, the importer is required to pay any duties, taxes, fees, or expenses of the import. Additional charges for customs clearance are the responsibility of the importer and Myloc8 Inc, is not liable for or assuming any responsibility to these fees. Note these fees may not be included in any final total as these fees are accessed by the third-party and are not known to Myloc8 Inc.<br/><br/>Customs policies vary widely from country to country; you should contact your local customs office for more information. When customs clearance procedures are required, it can cause delays beyond our original delivery estimates.<br/><br/><strong>Note: </strong><em>Some countries require identification or declaration from the importer. The importer is responsible for providing all necessary documentation to the appropriate authorities.</em><br/><br/>** Please note that delivery time is subject to the ability of our couriers to fulfill their delivery schedule. Petloc8 Inc is not liable for packages that weren't delivered on time because of mishaps or unavoidable delays by our couriers.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "section_item_q8aybp",
+        "section_item_DXmDMf",
+        "section_item_jnhipR",
+        "section_item_E7THBV"
+      ],
+      "settings": {
+        "toc_title": "Table of Content"
+      }
+    }
+  },
+  "order": [
+    "overview_zDMyw8",
+    "main"
+  ]
+}

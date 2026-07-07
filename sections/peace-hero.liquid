@@ -1,0 +1,66 @@
+{% schema %}
+{
+  "name": "Peace Hero Banner",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "bg_image",
+      "label": "Background Image"
+    },
+    {
+      "type": "color",
+      "id": "overlay_color",
+      "label": "Overlay Color",
+      "default": "#000000"
+    },
+    {
+      "type": "range",
+      "id": "overlay_opacity",
+      "label": "Overlay Opacity",
+      "min": 0,
+      "max": 90,
+      "step": 5,
+      "unit": "%",
+      "default": 40
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Peace of Mind, Every Time."
+    },
+    {
+      "type": "textarea",
+      "id": "description",
+      "label": "Description",
+      "default": "At Petloc8, all features are available to you — no restrictions. You pay only for the time you use, ensuring your pet’s security is always fully supported."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Peace Hero Banner"
+    }
+  ]
+}
+{% endschema %}
+
+<section class="peace-hero">
+  <div class="whitebg-with-equalspace">
+  <div class="page-width">
+    <div class="peace-hero__wrapper"
+         style="background-image: url({{ section.settings.bg_image | image_url: width: 2000 }});">
+
+      <div class="peace-hero__overlay"
+           style="background: {{ section.settings.overlay_color }};
+                  opacity: {{ section.settings.overlay_opacity | divided_by: 100.0 }};">
+      </div>
+
+      <div class="peace-hero__content">
+        <h2>{{ section.settings.heading }}</h2>
+        <p>{{ section.settings.description }}</p>
+      </div>
+
+    </div>
+  </div>
+  </div>
+</section>

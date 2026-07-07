@@ -1,0 +1,608 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "faq-banner",
+      "settings": {
+        "heading": "Frequently Asked Questions",
+        "placeholder": "Search keywords, topics, questions",
+        "bg_image": "shopify://shop_images/faq-banner.webp",
+        "mobile_bg_image": "shopify://shop_images/faq-mobhero-banner.webp",
+        "title_color": "#1c243c"
+      }
+    },
+    "image_banner_qXCEQe": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_tRj9ex": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "heading": "Image banner",
+            "heading_size": "h1"
+          }
+        },
+        "text_ifMGYx": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "Give customers details about the banner image(s) or content on the template.",
+            "text_style": "body"
+          }
+        },
+        "buttons_Qq9Vaf": {
+          "type": "buttons",
+          "disabled": true,
+          "settings": {
+            "button_label_1": "Button label",
+            "button_link_1": "",
+            "button_style_secondary_1": false,
+            "button_label_2": "Button label",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_tRj9ex",
+        "text_ifMGYx",
+        "buttons_Qq9Vaf"
+      ],
+      "disabled": true,
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/faq-banner.webp",
+        "image_mobile": "shopify://shop_images/faq-mobhero.png",
+        "image_overlay_opacity": 0,
+        "image_height": "medium",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": true,
+        "color_scheme": "",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true
+      }
+    },
+    "faq_b7nyJk": {
+      "type": "faq",
+      "blocks": {
+        "faq_PBJrwn": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": true,
+            "question": "How do I charge my Petloc8 ?",
+            "answer": "<p>To charge your Petloc8 device, use the 2-pin magnetic charging cable included in the box. Attach the magnetic end to the gold pins on the back of the tracker—if it doesn’t snap on easily, try flipping the cable. Then plug it into a USB port or power adapter. For optimal battery performance, charge the device for about 4–5 hours; the light will stop blinking and turn solid once it is fully charged.</p>"
+          }
+        },
+        "faq_XqJAVE": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "Do I need to buy a SIM card for my Petloc8?",
+            "answer": "<p>No, you do not need to buy a SIM card. Petloc8 comes with a built-in international SIM card that works with GSM cellular data. It is ready to use once activated—simply choose a subscription plan in the app to get started.</p>"
+          }
+        },
+        "faq_n7VBxW": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "Is Petloc8 waterproof?",
+            "answer": "<p>Petloc8 is water-resistant with an IP67 rating, meaning it can handle rain, splashes, and sweat. However, we do not recommend submerging the device in water, especially for extended periods, as this may cause damage.</p>"
+          }
+        },
+        "faq_C9FFEF": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "Is my pet safe with Petloc8?",
+            "answer": "<p>Yes, your pet is safe with Petloc8. The device is designed to give you peace of mind by providing real-time GPS tracking, allowing you to view your pet’s location anytime on your mobile device or PC. With reliable coverage and smart alerts, you can find your pet instantly, wherever they are.</p>"
+          }
+        },
+        "faq_UGinCF": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "How accurate is the Petloc8?",
+            "answer": "<p>Petloc8 is accurate within 5-10 meters, however other factors can affect the accruacy; remote locations, bad weather, dense trees or forest. Please take into account that the deivce needs to be able to trasmit data back to the cloud and requires a unobstructed field of view for the best results.</p>"
+          }
+        },
+        "faq_XyRhTV": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "What do the lights on my Petloc8 mean?",
+            "answer": "<p>After pressing the power button for 3 seconds; all lights, followed by solid green – Petloc8 is starting up.<br/>Pulsing red – Petloc8 is activating.<br/>After pressing the power button for 3 seconds; solid red – Petloc8 is powering off.<br/>Quick flashing green – Petloc8 is in real-time tracking mode.<br/>Flashing red – Petloc8’s battery level is low.<br/>After a single press of the power button; green – Petloc8 is on and connected to a network.<br/>After a single press of the power button; red – Petloc8 is on and not connected to a network.<br/>Flashing with a blue light – Petloc8 is in Battery saver mode.<br/>While your Petloc8 is charging:<br/><br/>Steady red – Petloc8 is charging and is not yet full.<br/>Steady green – Petloc8 has reached full charge.<br/>All lights sequentially – Firmware update is in progress.<br/>All lights on and steady – Firmware has been updated.</p>"
+          }
+        },
+        "faq_wp7knx": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "Why do I need the Petloc8 App?",
+            "answer": "<p>You need the Petloc8 app as the control center for your device. It allows you to activate the tracker, purchase a subscription, and manage settings. Through the app (or by logging in on a PC via <a href=\"https://app.petloc8.com\" title=\"https://app.petloc8.com\">https://app.petloc8.com</a>/), you can view your pet’s location, receive notifications, customize tracking modes, and monitor activity.</p>"
+          }
+        },
+        "faq_cqEz3V": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "How many Petloc8 devices can I add to my Petloc8 App account?",
+            "answer": "<p>You can add as many Petloc8 devices as you want to your account. However, each device requires its own separate active subscription to function properly.</p>"
+          }
+        },
+        "faq_cTNqmw": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "How do I unlink a device from my account?",
+            "answer": "<p>If you would like to unlink a device from your account, please contact Petloc8 support at support@petloc8.com. For security and privacy reasons, devices cannot be moved between accounts without verification, so our team will assist you with the process.</p>"
+          }
+        },
+        "faq_JANXYg": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "How to join Petloc8 Community?",
+            "answer": "<p>Joining the Petloc8 Community is easy. Once you create an account and log into the app, you’re automatically part of our global network of pet owners. From there, you can view and join available communities and access features like Lost Pet Alerts to connect with nearby users.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "faq_PBJrwn",
+        "faq_XqJAVE",
+        "faq_n7VBxW",
+        "faq_C9FFEF",
+        "faq_UGinCF",
+        "faq_XyRhTV",
+        "faq_wp7knx",
+        "faq_cqEz3V",
+        "faq_cTNqmw",
+        "faq_JANXYg"
+      ],
+      "name": "FAQ",
+      "settings": {
+        "heading": "Petloc8 Device and App"
+      }
+    },
+    "faq_9eDJed": {
+      "type": "faq",
+      "blocks": {
+        "faq_NkaTyQ": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "Do I need to buy a subscription?",
+            "answer": "<p>Yes, a subscription is required to activate and use the Petloc8 device. It covers the cellular data costs needed for GPS tracking features such as real-time location updates, geofencing, and location history, ensuring you stay connected to your pet at all times.</p>"
+          }
+        },
+        "faq_CfiTRp": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "How can I buy a subscription?",
+            "answer": "<p>You can purchase a subscription when activating your device in the app, where you’ll be prompted to select and pay for a plan. If you buy from our website, you can choose your subscription at checkout and will receive an activation code by email to enter in the app. If you purchased the device from a reseller like Amazon, simply download the Petloc8 app and follow the setup prompts to select and purchase your plan. Devices bought with pre-paid time will not require payment during activation, which is ideal for gifting.</p>"
+          }
+        },
+        "faq_hMiPTx": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "Will my subscription be renewed automatically?",
+            "answer": "<p>Yes, your subscription renews automatically to prevent any interruption in tracking. It is billed at the end of each period using your saved payment method. You can cancel or turn off auto-renewal anytime through the app or by contacting support, and for long-term plans, you will receive email reminders before renewal.</p>"
+          }
+        },
+        "faq_4Mdb3m": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "Can I change my form of subscription payment?",
+            "answer": "<p>Yes, you can change your subscription payment method. You can update it directly through the Petloc8 app or contact our support team for assistance.</p>"
+          }
+        },
+        "faq_GcyrgP": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "Can I change my subscription plan?",
+            "answer": "<p>Yes, you can change your subscription plan based on your needs. You can upgrade to a longer-term plan at any time to take advantage of better value and savings, while other changes can be made before the next billing cycle begins. For any changes or assistance, please contact our support team.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "faq_NkaTyQ",
+        "faq_CfiTRp",
+        "faq_hMiPTx",
+        "faq_4Mdb3m",
+        "faq_GcyrgP"
+      ],
+      "name": "FAQ",
+      "settings": {
+        "heading": "Subscription"
+      }
+    },
+    "faq_LbaJFz": {
+      "type": "faq",
+      "blocks": {
+        "faq_BdJ4Gc": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "What to do if the Device is Powered Off?",
+            "answer": "<p>If your device is powered off, it may have been turned off manually or due to low battery. To turn it back on, press and hold the power button for 3 seconds until the lights flash or a green light blinks, indicating it is powered on. If it doesn’t turn on or shows a red light, charge the device for about 2 hours (red means charging, green means fully charged). Once powered on, the app should display “Online” within a minute.</p>"
+          }
+        },
+        "faq_jp6W8w": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "What to do if the GPS Signal has been lost?",
+            "answer": "<p>GPS signals are typically lost when a pet is indoors or under heavy cover. To reconnect, move the device outside to an open area with a clear view of the sky. If the signal doesn't return, simply restart the device and check the app for an updated location.</p>"
+          }
+        },
+        "faq_VVD88H": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "What to do if the GSM Cell Coverage not avalible?",
+            "answer": "<p>GSM coverage is lost when the cellular signal is too weak. Move the device to an area with better reception to allow it to reconnect and send data. If it stays offline, restart the tracker and confirm your subscription is active.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "faq_BdJ4Gc",
+        "faq_jp6W8w",
+        "faq_VVD88H"
+      ],
+      "name": "FAQ",
+      "settings": {
+        "heading": "Connectivity & Coverage Issues"
+      }
+    },
+    "faq_eNB4qV": {
+      "type": "faq",
+      "blocks": {
+        "faq_b99dXP": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "What are the battery life expectations?",
+            "answer": "<p>Petloc8's battery lasts up to 7 days depending on your settings: Performance Mode (3 days), Everyday Mode (5 days), or Power Save Mode (7 days). You can check your current battery level anytime in the Petloc8 app. Please note that weather conditions can also affect battery life, extreme hot or cold temperatures may cause the battery to drain faster than usual.</p>"
+          }
+        },
+        "faq_8WbBW3": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "What is Normal Tracking Mode and how does it work?",
+            "answer": "<p>Normal Tracking Mode updates your pet's location every few minutes, depending on your chosen interval, to provide consistent updates while preserving power. This mode balances reliable tracking with longer battery life for daily use</p>"
+          }
+        },
+        "faq_9pNqYk": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "What is Live Tracking Mode and how does it work?",
+            "answer": "<p>Live Tracking Mode provides real-time, second-by-second updates so you can see your pet's exact movements as they happen. This mode is perfect for active search situations or when you need immediate location accuracy. Because it uses more power, it is best used for short periods to ensure your battery stays charged.</p>"
+          }
+        },
+        "faq_mkGgHX": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "What is Battery Saver Mode and how does it work?",
+            "answer": "<p>Battery Saver Mode extends your battery life by reducing the frequency of location updates.</p>"
+          }
+        },
+        "faq_3wqKew": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "How long does Petloc8's battery last in each of the tracking modes?",
+            "answer": "<p>The battery life of the Petloc8 Standard lasts up to 14 days, while the Mini version typically lasts up to 7 days. These estimates vary based on your selected tracking frequency, with Performance Mode using the most power and Power Save Mode lasting the longest. To significantly extend battery life, we recommend setting up a Wi-Fi Zone so the device can enter a low-power state while your pet is at home.</p>"
+          }
+        },
+        "faq_BCMPYw": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "What is real-time tracking and how does it work?",
+            "answer": "<p>Real-time tracking provides location updates every 3 to 5 seconds for maximum precision when actively searching for your pet. Because this mode uses significant power, it will automatically turn off after a set period to preserve your battery life.</p>"
+          }
+        },
+        "faq_anPANU": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "How often is my dog’s location updated in each of the tracking modes?",
+            "answer": "<p>Location updates vary by mode, ranging from Power Save every 2 hours to Performance Mode every 5 minutes. For immediate pinpointing, Real-Time Tracking provides updates every 3 to 5 seconds. Please note that all update frequencies are subject to local network connectivity.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "faq_b99dXP",
+        "faq_8WbBW3",
+        "faq_9pNqYk",
+        "faq_mkGgHX",
+        "faq_3wqKew",
+        "faq_BCMPYw",
+        "faq_anPANU"
+      ],
+      "name": "FAQ",
+      "settings": {
+        "heading": "Battery Life & Tracking Modes"
+      }
+    },
+    "faq_LG98hi": {
+      "type": "faq",
+      "blocks": {
+        "faq_Gzqtbn": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "Why can indoor location be inaccurate, and how can I improve it?",
+            "answer": "<p>Indoor Location Inaccuracy occurs when the device is used indoors, where walls and roofs can block GPS signals and prevent the app from updating. To improve accuracy and save battery while inside, we recommend setting up a Wi-Fi Zone.</p>"
+          }
+        },
+        "faq_7nXJH9": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "What are the Geofence zones?",
+            "answer": "<p>Geofence Zones act as virtual boundaries that allow you to designate safe areas, such as your home or yard, directly within the app. Their primary use is to provide instant alerts, notifying you immediately via push notification if your pet enters or exits these specified locations.</p>"
+          }
+        },
+        "faq_VzBnrC": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "How many geofence zones can I setup?",
+            "answer": "<p>You can have as many Geo-Zones as you like, however you can only attach 5 Geo-zones to any one device at a time.</p>"
+          }
+        },
+        "faq_6Mh4Ui": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "What is the minimum size of a geofence zone?",
+            "answer": "<p>150 x 150 meters is the smallest Geo-zone you can create. However we have something called Wifi Zone that is intended for the Petloc8 specifically.</p>"
+          }
+        },
+        "faq_mKcbYD": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "What is Wi-fi Zone?",
+            "answer": "<p>The Recommended Zone to use for Petloc8. Wi-Fi Zones Create a zone around a Wi-Fi hotspot. You will receive notifications when the tracker is no longer in the vicinity of the Wi-Fi router. These zones are the most effective when using your device at home for the Petloc8</p>"
+          }
+        }
+      },
+      "block_order": [
+        "faq_Gzqtbn",
+        "faq_7nXJH9",
+        "faq_VzBnrC",
+        "faq_6Mh4Ui",
+        "faq_mKcbYD"
+      ],
+      "name": "FAQ",
+      "settings": {
+        "heading": "Location & Geofence Zones"
+      }
+    },
+    "faq_3qr8QC": {
+      "type": "faq",
+      "blocks": {
+        "faq_AJRt7B": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "Do you give out my information?",
+            "answer": "<p>We do not give out any information about your email, phone number, or tracking data. The only time we need to do this if it is to comply with a legal subpoena.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "faq_AJRt7B"
+      ],
+      "name": "FAQ",
+      "settings": {
+        "heading": "Security& Privacy"
+      }
+    },
+    "faq_4mBWiW": {
+      "type": "faq",
+      "blocks": {
+        "faq_W38wyG": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "Where can I buy Petloc8?",
+            "answer": "<p>You can purchase Petloc8 directly from our website, where we ship orders from the US, or through various online marketplaces such as Amazon for international orders and shipping.</p>"
+          }
+        },
+        "faq_xdfi6Y": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "How can I buy a subscription?",
+            "answer": "<p>You can buy a subscription through our website, where an activation code will be sent to your email after purchase. You can also purchase Petloc8 devices from Amazon with a bundled subscription, just follow the in-app instructions and the subscription will be automatically applied. If you only purchased the device, you can also buy a subscription directly through the app by following the in-app activation steps and completing the payment prompt to finish the activation process.</p>"
+          }
+        },
+        "faq_BKEgjL": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "Can I change my form of subscription payment?",
+            "answer": "<p>Yes. You can change your form of payment through the Petloc8 App or by contacting our support team.</p>"
+          }
+        },
+        "faq_93Qhwp": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "Do I have to pay import taxes and duties?",
+            "answer": "<p>We ship all orders from our US warehouse. If you are ordering from outside the United States, please be aware that you may need to pay import taxes or customs fees (VAT) upon delivery.</p>"
+          }
+        },
+        "faq_9PRkJj": {
+          "type": "faq",
+          "disabled": true,
+          "settings": {
+            "active_by_default": false,
+            "question": "Discount & Promotion",
+            "answer": "<p>We have various discounts a promotions on our Website as well as on Amazon.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "faq_W38wyG",
+        "faq_xdfi6Y",
+        "faq_BKEgjL",
+        "faq_93Qhwp",
+        "faq_9PRkJj"
+      ],
+      "name": "FAQ",
+      "settings": {
+        "heading": "Payment, Pricing & Promotions"
+      }
+    },
+    "faq_TVmpBR": {
+      "type": "faq",
+      "blocks": {
+        "faq_6wPTfq": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "Can I change the shipping address?",
+            "answer": "<p>Please contact Support if you wish to change your shipping address. However if the device has already been shipped you will need to wait until it is returned to us. </p>"
+          }
+        },
+        "faq_frHCB8": {
+          "type": "faq",
+          "disabled": true,
+          "settings": {
+            "active_by_default": false,
+            "question": "How can I view my order history and status?",
+            "answer": ""
+          }
+        }
+      },
+      "block_order": [
+        "faq_6wPTfq",
+        "faq_frHCB8"
+      ],
+      "name": "FAQ",
+      "settings": {
+        "heading": "Shipping & Delivery"
+      }
+    },
+    "faq_nrykVz": {
+      "type": "faq",
+      "blocks": {
+        "faq_GRCFW7": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "Returns",
+            "answer": "<p>For returns please contact our support <a href=\"https://petloc8.com/pages/contact-us\" title=\"https://petloc8.com/pages/contact-us\">https://petloc8.com/pages/contact-us</a></p>"
+          }
+        },
+        "faq_MMRPqV": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "Refunds",
+            "answer": "<p>If you forgot to cancel your device and were charged by mistake please contact our support <a href=\"https://petloc8.com/pages/contact-us\" title=\"https://petloc8.com/pages/contact-us\">https://petloc8.com/pages/contact-us</a> . Please note that if you have already filed a chargeback with your bank we will not issue a refund. </p>"
+          }
+        },
+        "faq_nnAMPf": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "Support",
+            "answer": "<p><a href=\"https://petloc8.com/pages/contact-us\" title=\"https://petloc8.com/pages/contact-us\">https://petloc8.com/pages/contact-us</a></p>"
+          }
+        }
+      },
+      "block_order": [
+        "faq_GRCFW7",
+        "faq_MMRPqV",
+        "faq_nnAMPf"
+      ],
+      "name": "FAQ",
+      "settings": {
+        "heading": "Returns, Refunds & Product Support"
+      }
+    },
+    "faq_PirYDB": {
+      "type": "faq",
+      "blocks": {
+        "faq_3ryjwA": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "My Petloc8 is not charging. What do I do?",
+            "answer": "<p>If Petloc8’s battery is completely depleted, it can take a bit longer to reach an initial charge level. Keep Petloc8 plugged in for a few minutes until you see the steady amber light. If you’re still having trouble, please contact our support team.</p>"
+          }
+        },
+        "faq_4ndWAp": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "How do I restart my Petloc8?",
+            "answer": "<p>Press and hold the button for 5 seconds to power off the device. Press and hold for another 8 seconds to power it on again.</p>"
+          }
+        },
+        "faq_ThLATt": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "My Petloc8 is not sending location updates and not responding to the 'send beep' command from the app. What could be wrong?",
+            "answer": "<p>There are several possibilities<br/><br/>- The device is off – Check if the device responds to a short button press. An LED light should flick on.<br/>- The device is on but was offline for an extended period of time – If the App indicates that your device is Shut down, activate the ‘send beep’ command. The device should start communicating shortly.<br/>- The device is in Battery saver mode – Battery saver mode is on and your dog is probably indoors and in the proximity of a known WiFi network. The device should resume location updates when your dog goes outside.<br/>- The device is on but location updates are Off – Check location updates setting, it may be Off.<br/>- The device is on but not responding to the ‘send beep’ command – Please contact our support team.</p>"
+          }
+        },
+        "faq_7chxL4": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "How do I unlink a device from my account?",
+            "answer": "<p>To protect your privacy, you will need to contact our support team to remove a device from your account. Because Petloc8 is a tracking device, we do not allow users to remove devices from one account and then add them to others.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "faq_3ryjwA",
+        "faq_4ndWAp",
+        "faq_ThLATt",
+        "faq_7chxL4"
+      ],
+      "name": "FAQ",
+      "settings": {
+        "heading": "Troubleshooting"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_banner_qXCEQe",
+    "faq_b7nyJk",
+    "faq_9eDJed",
+    "faq_LbaJFz",
+    "faq_eNB4qV",
+    "faq_LG98hi",
+    "faq_3qr8QC",
+    "faq_4mBWiW",
+    "faq_TVmpBR",
+    "faq_nrykVz",
+    "faq_PirYDB"
+  ]
+}

@@ -1,0 +1,141 @@
+
+{% if section.settings.enable_tabs %}
+<div class="petloc-tabs-wrapper">
+  <div class="petloc-tabs-container">
+    <div class="petloc-tabs-nav">
+      <button class="tab-link active" data-tab="features">Features</button>
+      <button class="tab-link" data-tab="about">About product</button>
+      <button class="tab-link" data-tab="characteristics">Characteristics</button>
+      <button class="tab-link" data-tab="reviews">Reviews</button>
+      <button class="tab-link" data-tab="product_sections">Compare models</button>
+    </div>
+  </div>
+</div>
+
+{% endif %}
+
+
+{% schema %}
+{
+  "name": "Product Scroll Tabs",
+  "tag": "section",
+  "class": "petloc-tabs-section",
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "enable_tabs",
+      "label": "Enable product tabs",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "features_label",
+      "label": "Features tab label",
+      "default": "Features"
+    },
+    {
+      "type": "text",
+      "id": "about_label",
+      "label": "About tab label",
+      "default": "About product"
+    },
+    {
+      "type": "text",
+      "id": "characteristics_label",
+      "label": "Characteristics tab label",
+      "default": "Characteristics"
+    },
+    {
+      "type": "text",
+      "id": "reviews_label",
+      "label": "Reviews tab label",
+      "default": "Reviews"
+    },
+    {
+      "type": "text",
+      "id": "comparemodels_label",
+      "label": "Comparemodels tab label",
+      "default": "Comparemodels"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Product Scroll Tabs"
+    }
+  ]
+}
+{% endschema %}
+
+
+<script>
+document.addEventListener("DOMContentLoaded", function(){
+
+  const tabs = document.querySelectorAll(".tab-link");
+
+  tabs.forEach(tab => {
+    tab.addEventListener("click", function(e){
+      e.preventDefault();
+
+      const targetId = this.dataset.tab;
+      const targetSection = document.getElementById(targetId);
+
+      if(targetSection){
+
+        // Remove active from all tabs
+        tabs.forEach(t => t.classList.remove("active"));
+        this.classList.add("active");
+
+        // Smooth scroll
+        window.scrollTo({
+          top: targetSection.offsetTop - 100, // adjust for sticky header
+          behavior: "smooth"
+        });
+
+      }
+    });
+  });
+
+});
+</script>
+<script>
+document.addEventListener("DOMContentLoaded", function(){
+
+  const sections = document.querySelectorAll(".petloc-tab-content");
+  const tabs = document.querySelectorAll(".tab-link");
+  const header = document.querySelector("header");
+  const tabsWrapper = document.querySelector(".petloc-tabs-wrapper");
+
+  window.addEventListener("scroll", function(){
+
+    const headerHeight = header ? header.offsetHeight : 0;
+    const tabsHeight = tabsWrapper ? tabsWrapper.offsetHeight : 0;
+    const scrollPosition = window.scrollY + headerHeight + tabsHeight + 50;
+
+    sections.forEach(section => {
+      if(
+        scrollPosition >= section.offsetTop &&
+        scrollPosition < section.offsetTop + section.offsetHeight
+      ){
+        const id = section.getAttribute("id");
+
+        tabs.forEach(t => t.classList.remove("active"));
+        document.querySelector(`.tab-link[data-tab="${id}"]`)?.classList.add("active");
+      }
+    });
+
+  });
+
+});
+</script>
+<script>
+document.addEventListener("DOMContentLoaded", function(){
+
+  const section = document.querySelector(".petloc-tabs-section");
+  const header = document.querySelector("header");
+
+  if(header && section){
+    section.style.top = header.offsetHeight + "px";
+  }
+
+});
+</script>

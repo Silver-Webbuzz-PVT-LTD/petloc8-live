@@ -1,0 +1,174 @@
+<section class="product-compliance whitebg-with-equalspace">
+  <div class="page-width ">
+  <h2 class="product-compliance__heading">
+    {{ section.settings.heading }}
+  </h2>
+
+  {% for block in section.blocks %}
+    <div class="product-compliance-card" {{ block.shopify_attributes }}>
+
+      <!-- Product Image -->
+      <div class="product-compliance-card__image">
+        {% if block.settings.product_image != blank %}
+          <img 
+            src="{{ block.settings.product_image | image_url: width: 600 }}" 
+            alt="{{ block.settings.product_name | escape }}"
+            loading="lazy"
+          >
+        {% endif %}
+      </div>
+
+      <!-- Product Content -->
+      <div class="product-compliance-card__content">
+        
+        {% if block.settings.product_name != blank %}
+          <h3 class="product-compliance-card__title">
+            {{ block.settings.product_name }}
+          </h3>
+        {% endif %}
+
+        {%- comment -%} =====================
+          DOCUMENT 1
+        ====================== {%- endcomment -%}
+
+        {% if block.settings.doc1_title != blank %}
+          <div class="document-item">
+
+            <div class="document-info">
+              <h4>{{ block.settings.doc1_title }}</h4>
+              <div class="document-meta">
+                {{ block.settings.doc1_type }} &nbsp;•&nbsp; {{ block.settings.doc1_size }}
+              </div>
+            </div>
+
+            {% if block.settings.doc1_url != blank %}
+              <a href="{{ block.settings.doc1_url }}" target="_blank" rel="noopener">
+                <div class="tiny_buyButtons">
+                  <button type="button">Download</button>
+
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                    <path d="M15 9.13889L10 14M10 14L5 9.13889M10 14L10 2M2 18H18" stroke="white" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+              </a>
+            {% endif %}
+
+          </div>
+        {% endif %}
+
+        {%- comment -%} =====================
+          DOCUMENT 2
+        ====================== {%- endcomment -%}
+
+        {% if block.settings.doc2_title != blank %}
+          <div class="document-item">
+
+            <div class="document-info">
+              <h4>{{ block.settings.doc2_title }}</h4>
+              <div class="document-meta">
+                {{ block.settings.doc2_type }} &nbsp;•&nbsp; {{ block.settings.doc2_size }}
+              </div>
+            </div>
+
+            {% if block.settings.doc2_url != blank %}
+              <a href="{{ block.settings.doc2_url }}" target="_blank" rel="noopener">
+                <div class="tiny_buyButtons">
+                  <button type="button">Download</button>
+
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                    <path d="M15 9.13889L10 14M10 14L5 9.13889M10 14L10 2M2 18H18" stroke="white" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+              </a>
+            {% endif %}
+
+          </div>
+        {% endif %}
+
+      </div>
+    </div>
+  {% endfor %}
+</div>
+</section>
+{% schema %}
+{
+  "name": "Compliance Documents",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Section Heading",
+      "default": "Product Compliance Documents"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "product_card",
+      "name": "Product Card",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "product_image",
+          "label": "Product Image"
+        },
+        {
+          "type": "text",
+          "id": "product_name",
+          "label": "Product Name"
+        },
+
+        {
+          "type": "text",
+          "id": "doc1_title",
+          "label": "Document 1 Title"
+        },
+        {
+          "type": "text",
+          "id": "doc1_type",
+          "label": "Document 1 Type",
+          "default": "PDF"
+        },
+        {
+          "type": "text",
+          "id": "doc1_size",
+          "label": "Document 1 Size",
+          "default": "150 kb"
+        },
+        {
+          "type": "url",
+          "id": "doc1_url",
+          "label": "Document 1 URL"
+        },
+
+        {
+          "type": "text",
+          "id": "doc2_title",
+          "label": "Document 2 Title"
+        },
+        {
+          "type": "text",
+          "id": "doc2_type",
+          "label": "Document 2 Type",
+          "default": "PDF"
+        },
+        {
+          "type": "text",
+          "id": "doc2_size",
+          "label": "Document 2 Size",
+          "default": "400 kb"
+        },
+        {
+          "type": "url",
+          "id": "doc2_url",
+          "label": "Document 2 URL"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Compliance Documents"
+    }
+  ]
+}
+{% endschema %}

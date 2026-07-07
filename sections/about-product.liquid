@@ -1,0 +1,153 @@
+<section class="petloc-section">
+
+      <div class="petloc-card whitebg-with-equalspace">
+    <div class="petloc-card-wrap page-width">
+
+    <div class="petloc-video-wrapper">
+
+      {% if section.settings.cover_image != blank %}
+        <img 
+          src="{{ section.settings.cover_image | image_url: width: 2000 }}" 
+          alt="Video cover"
+        >
+      {% endif %}
+
+      <button
+        class="petloc-video-play"
+        data-video-url="{{ section.settings.video_url }}"
+      >
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+          <g clip-path="url(#clip0_8268_191)">
+            <path d="M4.2552 0.440985C2.45208 -0.593307 0.990234 0.253997 0.990234 2.33198V17.6666C0.990234 19.7466 2.45208 20.5928 4.2552 19.5595L17.6584 11.8729C19.4621 10.8382 19.4621 9.16191 17.6584 8.1275L4.2552 0.440985Z" fill="white"/>
+          </g>
+          <defs>
+            <clipPath id="clip0_8268_191">
+              <rect width="20" height="20" fill="white"/>
+            </clipPath>
+          </defs>
+        </svg> <span>Play Video</span>
+      </button>
+
+    </div>
+
+  </div>
+  </div>
+
+</section>
+
+
+{% stylesheet %}
+/* SAME STANDARD SECTION SPACING */
+
+/* SAME WHITE ROUNDED CARD STYLE */
+
+/* VIDEO */
+.petloc-video-wrapper{
+  position:relative;
+  border-radius:20px;
+  overflow:hidden;
+}
+
+
+/* RESPONSIVE */
+@media(max-width:1024px){
+
+}
+.video-popup{
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,0.8);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  z-index:9999;
+}
+
+.video-popup__inner{
+  position:relative;
+  width:90%;
+  max-width:900px;
+}
+
+.video-popup iframe{
+  width:100%;
+  height:500px;
+}
+
+.video-popup__close{
+  position:absolute;
+  top:-40px;
+  right:0;
+  color:#fff;
+  font-size:28px;
+  cursor:pointer;
+}
+
+
+{% endstylesheet %}
+{% javascript %}
+document.addEventListener('click', function(e) {
+
+  const playBtn = e.target.closest('.petloc-video-play');
+  if (playBtn) {
+
+    let videoUrl = playBtn.dataset.videoUrl;
+
+    if(videoUrl.includes('youtu')){
+      const videoId = videoUrl.split('v=')[1]?.split('&')[0] 
+                      || videoUrl.split('/').pop().split('?')[0];
+
+      videoUrl = `https://www.youtube.com/embed/${videoId}?autoplay=1`;
+    }
+
+    const popup = document.createElement('div');
+    popup.classList.add('video-popup');
+
+    popup.innerHTML = `
+      <div class="video-popup__inner">
+        <span class="video-popup__close">✕</span>
+        <iframe src="${videoUrl}"
+          frameborder="0"
+          allow="autoplay; encrypted-media"
+          allowfullscreen>
+        </iframe>
+      </div>
+    `;
+
+    document.body.appendChild(popup);
+  }
+
+  if (e.target.classList.contains('video-popup__close')) {
+    e.target.closest('.video-popup').remove();
+  }
+
+});
+
+{% endjavascript %}
+
+
+{% schema %}
+{
+  "name": "Video Banner",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "cover_image",
+      "label": "Cover image"
+    },
+    {
+      "type": "video_url",
+      "id": "video_url",
+      "label": "Video URL",
+      "accept": ["youtube", "vimeo"]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Video Banner"
+    }
+  ]
+}
+{% endschema %}
+
+

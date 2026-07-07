@@ -1,0 +1,47 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "article_hero_rHUTd8": {
+      "type": "article-hero",
+      "name": "Article Hero",
+      "settings": {
+        "logo": "shopify://shop_images/blog-logo.png"
+      }
+    },
+    "main": {
+      "type": "main-article-custom",
+      "settings": {
+        "heading": "Table of Content",
+        "social_heading": "Share",
+        "facebook_link": "https://www.facebook.com/profile.php?id=61566328392177",
+        "instagram_link": "https://www.instagram.com/petloc8.official?igsh=bDZicWl5cXJqM2Qy",
+        "youtube_link": "#",
+        "tiktok_link": "#",
+        "flinkedin_link": "https://www.linkedin.com/posts/petloc8world_petloc8-productlaunch-petsafety-activity-7295132333697875970-3_9I?utm_source=share&utm_medium=member_desktop&rcm=ACoAADVVwEMBM2G92GJL03uZwxUPyKJ0Qazsjuk"
+      }
+    },
+    "article_grid_8WfKVX": {
+      "type": "article-grid",
+      "name": "Article Grid",
+      "settings": {
+        "heading_text": "Related articles to explore",
+        "blog": "blog-2",
+        "blog_tags": "Cats Care,Lost Cat,Dog Training,Obedience,Dog SOS,Dog-Friendly Vacation,Dog Adoption,Dog Psychology,Dog Health",
+        "initial_visible": 3
+      }
+    }
+  },
+  "order": [
+    "article_hero_rHUTd8",
+    "main",
+    "article_grid_8WfKVX"
+  ]
+}

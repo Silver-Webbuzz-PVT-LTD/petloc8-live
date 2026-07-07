@@ -1,0 +1,120 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "support-info",
+      "blocks": {
+        "support_item_MrXiBH": {
+          "type": "support_item",
+          "settings": {
+            "image": "shopify://shop_images/support-img1.webp",
+            "title": "Popular Questions",
+            "link": "#"
+          }
+        },
+        "support_item_6apniN": {
+          "type": "support_item",
+          "settings": {
+            "image": "shopify://shop_images/support-img2.webp",
+            "title": "Order & Shipping",
+            "link": "#"
+          }
+        },
+        "support_item_39cpHi": {
+          "type": "support_item",
+          "settings": {
+            "image": "shopify://shop_images/support-img3.webp",
+            "title": "Troubleshooting",
+            "link": "shopify://pages/troubleshooting"
+          }
+        },
+        "support_item_fzTkF7": {
+          "type": "support_item",
+          "settings": {
+            "image": "shopify://shop_images/support-img4.webp",
+            "title": "The Petloc8 App",
+            "link": "#"
+          }
+        }
+      },
+      "block_order": [
+        "support_item_MrXiBH",
+        "support_item_6apniN",
+        "support_item_39cpHi",
+        "support_item_fzTkF7"
+      ],
+      "settings": {
+        "heading": "Petloc8 Support",
+        "subheading": "Everything you need to know, all in one place."
+      }
+    },
+    "faq_wjczb7": {
+      "type": "faq",
+      "blocks": {
+        "faq_cMqAnh": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": true,
+            "question": "Do I need to buy a subscription?",
+            "answer": "<p>Most Petloc8 features-location tracking, PetRings, geofencing, and more -are only functional with a subscription plan. Apart from the Treats, you will not be able to access any features without purchasing and renewing your subscription plan.</p>"
+          }
+        },
+        "faq_RaYJBi": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "How do I charge my Petloc8 ?",
+            "answer": "<p>Most Petloc8 features-location tracking, PetRings, geofencing, and more -are only functional with a subscription plan. Apart from the Treats, you will not be able to access any features without purchasing and renewing your subscription plan.</p>"
+          }
+        },
+        "faq_LxPReJ": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "Why do I need the Petloc8 App?",
+            "answer": "<p>The Petloc8 App is where you can view your dog’s location. It also<br/>allows you to activate the Petloc8 device, manage your subscriptions and<br/>billing, manage your PetRings, and use the Treats feature.</p>"
+          }
+        },
+        "faq_7Cz4Hw": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "Do I need to buy a SIM card for my Petloc8?",
+            "answer": "<p>No. The Petloc8 device contains an embedded SIM card and the subscription plans cover all communication and data features.</p>"
+          }
+        },
+        "faq_bUXbgX": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "How many Petloc8 devices can I add to my Petloc8 App account?",
+            "answer": "<p>You can link as many Petloc8 devices to your account as you want. Each device requires a separate subscription plan.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "faq_cMqAnh",
+        "faq_RaYJBi",
+        "faq_LxPReJ",
+        "faq_7Cz4Hw",
+        "faq_bUXbgX"
+      ],
+      "name": "FAQ",
+      "settings": {
+        "heading": "Frequently Asked Questions"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "faq_wjczb7"
+  ]
+}

@@ -1,0 +1,168 @@
+<style>
+    .peace-hero {
+  padding: 80px 0;
+}
+
+/* Wrapper */
+.peace-hero__wrapper {
+  position: relative;
+  border-radius: 30px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end; /* Moves content to right */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Gradient overlay from right */
+.peace-hero__overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    to left,
+    rgba(255,255,255,0.95) 35%,
+    rgba(255,255,255,0.7) 55%,
+    rgba(255,255,255,0.2) 75%,
+    rgba(255,255,255,0) 100%
+  );
+}
+
+/* Content */
+.peace-hero__content {
+  position: relative;
+  z-index: 2;
+
+  max-width: 600px;
+  margin-right: 80px; /* Control spacing from right edge */
+  color: #ffffff;
+  text-align: right;
+}
+
+/* Heading */
+{% comment %} .peace-hero__content h2 {
+  font-size: 48px;
+  font-weight: 600;
+  margin-bottom: 20px;
+} {% endcomment %}
+
+/* Description */
+{% comment %} .peace-hero__content p {
+  font-size: 18px;
+  line-height: 1.6;
+  opacity: 0.95;
+} {% endcomment %}
+.peace-hero__bottom {
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+
+    </style>
+{% schema %}
+{
+  "name": "Peace Hero Banner",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "bg_image",
+      "label": "Background Image"
+    },
+    {
+      "type": "color",
+      "id": "overlay_color",
+      "label": "Overlay Color",
+      "default": "#000000"
+    },
+    {
+      "type": "range",
+      "id": "overlay_opacity",
+      "label": "Overlay Opacity",
+      "min": 0,
+      "max": 90,
+      "step": 5,
+      "unit": "%",
+      "default": 40
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Peace of Mind, Every Time."
+    },
+    {
+      "type": "textarea",
+      "id": "description",
+      "label": "Description",
+      "default": "At Petloc8, all features are available to you — no restrictions. You pay only for the time you use, ensuring your pet’s security is always fully supported."
+    },
+    {
+      "type": "text",
+      "id": "bottom_heading",
+      "label": "Bottom Bold Heading",
+      "default": "Welcome to the Petloc8 family!"
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "Button Label",
+      "default": "Become a Partner"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "Button Link"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Peace Hero Banner About us"
+    }
+  ]
+}
+{% endschema %}
+
+<section class="peace-hero">
+  <div class="whitebg-with-equalspace">
+  <div class="page-width">
+    <div class="peace-hero__wrapper"
+         style="background-image: url({{ section.settings.bg_image | image_url: width: 2000 }});">
+
+      <div class="peace-hero__overlay"
+           style="background: {{ section.settings.overlay_color }};
+                  opacity: {{ section.settings.overlay_opacity | divided_by: 100.0 }};">
+      </div>
+
+      <div class="peace-hero__content">
+        <h2>{{ section.settings.heading }}</h2>
+        <p>{{ section.settings.description }}</p>
+
+         {% if section.settings.bottom_heading != blank %}
+            <h4 class="peace-hero__bottom">
+              {{ section.settings.bottom_heading }}
+            </h4>
+          {% endif %}
+
+          {% if section.settings.button_label != blank %}
+             <a href="{{ section.settings.button_link }}">
+                <div class="tiny_buyButtons">
+                     <button>{{ section.settings.button_label }}</button>
+                      <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="40" height="40" rx="20" fill="#1C243C"></rect>
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M28 20C28 20.2303 27.9162 20.4557 27.7617 20.625L22.1924 26.7295C21.8631 27.0902 21.3184 27.0903 20.9893 26.7295C20.6728 26.3822 20.6729 25.8279 20.9893 25.4805L25.1709 20.8955L12.8398 20.8955C12.3551 20.8954 12 20.4721 12 20C12.0001 19.5279 12.3552 19.1046 12.8398 19.1045L25.1719 19.1045L20.9893 14.5196C20.6729 14.1721 20.6727 13.6178 20.9893 13.2705C21.3184 12.9097 21.8631 12.9099 22.1924 13.2705L27.7617 19.375C27.9163 19.5443 28 19.7697 28 20Z" fill="#F2F1EF"></path>
+                  </svg>
+            </div>
+                 
+
+                </a>
+
+          {% endif %}
+          
+      </div>
+
+    </div>
+  </div>
+  </div>
+</section>

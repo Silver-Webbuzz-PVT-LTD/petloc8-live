@@ -1,0 +1,257 @@
+<section class="legal-layout whitebg-with-equalspace">
+  <div class="page-width">
+    <div class="legal-wrapper">
+
+      <!-- LEFT SIDEBAR -->
+      <aside class="legal-sidebar">
+        <div class="toc-card">
+          <h5 class="toc-title">{{ section.settings.toc_title }}</h5>
+          <ul class="toc-list">
+            {% for block in section.blocks %}
+              {% if block.type == 'section_item' %}
+                <li>
+                  <a href="#section-{{ block.id }}"
+                     class="toc-link {% if forloop.first %}active{% endif %}">
+                    {% unless template == 'page.lifetime-warranty' %}
+                      {{ forloop.index }}.&nbsp;&nbsp;
+                    {% endunless %}
+                    {{ block.settings.heading }}
+                  </a>
+                </li>
+              {% endif %}
+            {% endfor %}
+          </ul>
+        </div>
+      </aside>
+
+      <!-- RIGHT CONTENT -->
+      <div class="legal-content">
+        {% for block in section.blocks %}
+          {% if block.type == 'section_item' %}
+            <div id="section-{{ block.id }}" class="legal-section">
+              <h5 class="legal-heading">
+                {% unless template == 'page.lifetime-warranty' %}
+                  {{ forloop.index }}.&nbsp;
+                {% endunless %}
+                {{ block.settings.heading }}
+              </h5>
+              {% comment %} <div class="legal-text">
+                {{ block.settings.content }}
+              </div> {% endcomment %}
+              {% assign content_text = block.settings.content | strip_html %}
+
+<div class="legal-text
+  {% if template.suffix == 'shipping-policy' and content_text contains 'Note' %}
+    shipping-txt
+  {% endif %}
+  {% if template.suffix == 'lifetime-warranty' 
+   and content_text contains 'Note' %}
+    lifetime-warranty
+
+{% elsif template.suffix == 'lifetime-warranty' 
+   and content_text contains 'Not qualified if:' %}
+    lifetime-warranty-toplist
+{% endif %}
+">
+  {{ block.settings.content }}
+</div>
+            </div>
+          {% endif %}
+        {% endfor %}
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<style>
+{% comment %} .toc-list a {
+  display: block;
+  padding: 8px 0;
+  text-decoration: none;
+  color: #333;
+  transition: 0.3s ease;
+}
+
+.toc-list a.active {
+  font-weight: 600;
+  color: #000;
+} {% endcomment %}
+
+.legal-section {
+  scroll-margin-top: 120px; /* adjust until perfect */
+}
+
+.toc-list a.active {
+  color: var(--Green, #1A8917);
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 130%; 
+}
+.legal-wrapper {
+  position: relative; /* REQUIRED for absolute to work correctly */
+  display: flex;
+  gap: 40px;
+}
+
+.legal-wrapper.sticky-sidebar{justify-content:flex-end;}
+.legal-wrapper.sticky-sidebar .legal-sidebar{left:calc((100% - 1180px) / 2);}
+
+
+@media(max-width:1199px){
+.legal-wrapper.sticky-sidebar .legal-sidebar{left:calc((100% - 960px) / 2);}
+}
+
+@media(max-width:989px){
+.legal-wrapper.sticky-sidebar .legal-sidebar {
+    position:unset !important;
+}
+}
+</style>
+
+<script>
+{% comment %} document.addEventListener("DOMContentLoaded", function () {
+
+  const links = document.querySelectorAll(".toc-link");
+
+  links.forEach(link => {
+    link.addEventListener("click", function () {
+
+      // Remove active from all
+      links.forEach(l => l.classList.remove("active"));
+
+      // Add active to clicked
+      this.classList.add("active");
+
+    });
+  });
+
+}); {% endcomment %}
+document.addEventListener("DOMContentLoaded", function () {
+
+  const links = document.querySelectorAll(".toc-link");
+  const header = document.querySelector("header");
+
+  links.forEach(link => {
+    link.addEventListener("click", function (e) {
+
+      e.preventDefault(); // stop default anchor jump
+
+      // Remove active from all
+      links.forEach(l => l.classList.remove("active"));
+
+      // Add active to clicked
+      this.classList.add("active");
+
+      // 👉 SCROLL FIX START
+      const targetId = this.getAttribute("href");
+      const target = document.querySelector(targetId);
+
+      if (!target) return;
+
+      const headerHeight = header ? header.offsetHeight : 0;
+      const offset = headerHeight + 80; // adjust spacing if needed
+
+      const targetPosition = target.getBoundingClientRect().top + window.scrollY;
+
+      window.scrollTo({
+        top: targetPosition - offset,
+        behavior: "smooth"
+      });
+      // 👉 SCROLL FIX END
+
+    });
+  });
+
+});
+document.addEventListener("DOMContentLoaded", function () {
+
+  const sidebar = document.querySelector(".legal-sidebar");
+  const wrapper = document.querySelector(".legal-wrapper");
+  const header = document.querySelector("header");
+
+  if (!sidebar || !wrapper) return;
+
+  function handleSticky() {
+
+    const headerHeight = header ? header.offsetHeight : 0;
+
+    const wrapperRect = wrapper.getBoundingClientRect();
+    const scrollTop = window.scrollY;
+
+    const wrapperTop = scrollTop + wrapperRect.top;
+    const wrapperBottom = wrapperTop + wrapper.offsetHeight;
+
+    const sidebarHeight = sidebar.offsetHeight;
+
+    // START STICKY
+    if (scrollTop + headerHeight >= wrapperTop) {
+
+      // ADD CLASS when sticky starts
+      wrapper.classList.add("sticky-sidebar");
+
+      // STOP at bottom of wrapper
+      if (scrollTop + sidebarHeight + headerHeight >= wrapperBottom) {
+
+        sidebar.style.position = "absolute";
+        sidebar.style.top = (wrapper.offsetHeight - sidebarHeight) + "px";
+
+      } else {
+
+        sidebar.style.position = "fixed";
+        sidebar.style.top = (headerHeight + 50) + "px";
+      }
+
+    } else {
+
+      sidebar.style.position = "relative";
+      sidebar.style.top = "0";
+
+      // REMOVE CLASS when not sticky
+      wrapper.classList.remove("sticky-sidebar");
+    }
+  }
+
+  window.addEventListener("scroll", handleSticky);
+  window.addEventListener("resize", handleSticky);
+
+});
+</script>
+{% schema %}
+{
+  "name": "Legal Content Layout",
+  "settings": [
+    {
+      "type": "text",
+      "id": "toc_title",
+      "label": "Table of Content Title",
+      "default": "Table of Content"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "section_item",
+      "name": "Legal Section",
+      "settings": [
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Section Heading",
+          "default": "Purposes and Legal Ground"
+        },
+        {
+          "type": "richtext",
+          "id": "content",
+          "label": "Section Content"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Legal Content Layout"
+    }
+  ]
+}
+{% endschema %}

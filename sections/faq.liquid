@@ -1,0 +1,85 @@
+<section class="faq-section">
+    <div class="page-width">
+        <div class="faq-wrapper">
+
+            <!-- LEFT: Heading -->
+            {% if section.settings.heading != '' %}
+                <div class="faq-left">
+                    <h2>{{ section.settings.heading }}</h2>
+                </div>
+            {% endif %}
+
+            <!-- RIGHT: FAQ Items -->
+            <div class="faq-right">
+                {% for block in section.blocks %}
+                    <div class="faq-item {% if block.settings.active_by_default %}active{% endif %}">
+                        <div class="faq-question">
+                            {% if block.settings.question != '' %}
+                                <h5>{{ block.settings.question }}</h5>
+                            {% endif %}
+                            <span class="faq-icon">
+                                {% comment %} <img src="{{ 'faq-open-icon.svg' | file_url }}" class="icon-plus" alt="Open"> {% endcomment %}
+                                 <img src="{% if page.handle == 'troubleshooting' %}{{ 'trubleshooting-faq-open-icon.svg' | file_url }}{% else %}{{ 'faq-open-icon.svg' | file_url }}{% endif %}" class="icon-plus" alt="Open">
+                                <img src="{{ 'faq-close-icon.svg' | file_url }}" class="icon-minus" alt="Close">
+                            </span>
+                        </div>
+                        {% if block.settings.answer != '' %}
+                            <div class="faq-answer">
+                                {{ block.settings.answer }}
+                            </div>
+                        {% endif %}
+                    </div>
+                {% endfor %}
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<style>
+.faq-section a {
+    color: #1A8917;
+}
+</style>
+
+{% schema %}
+{
+   "name":"FAQ",
+   "settings":[
+      {
+         "type":"textarea",
+         "id":"heading",
+         "label":"Haading"
+      }
+   ],
+   "blocks":[
+      {
+         "name":"FAQ",
+         "type":"faq",
+         "settings":[
+            {
+            "type": "checkbox",
+            "id": "active_by_default",
+            "label": "Set as Active",
+            "default": false
+            },
+            {
+               "type":"textarea",
+               "id":"question",
+               "label":"Question"
+            },
+            {
+               "type":"richtext",
+               "id":"answer",
+               "label":"Answer"
+            }
+         ]
+      }
+   ],
+   "presets":[
+      {
+         "name":"FAQ"
+      }
+   ]
+}
+{% endschema %}

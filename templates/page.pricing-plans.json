@@ -1,0 +1,205 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 52,
+        "padding_bottom": 28
+      }
+    },
+    "rich_text_6xFjB6": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_crbMJ8": {
+          "type": "heading",
+          "settings": {
+            "heading": "Pricing Plans",
+            "heading_size": "h1"
+          }
+        },
+        "text_KnXj9a": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Why do I need a subscription? We hear that a lot. The answer? It lets your tracker's built-in SIM card share location everywhere in the world.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_crbMJ8",
+        "text_KnXj9a"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 100,
+        "padding_bottom": 52
+      }
+    },
+    "tracker_plan_comparison_tqNFHX": {
+      "type": "tracker-plan-comparison",
+      "blocks": {
+        "product_card_Hq6hyt": {
+          "type": "product_card",
+          "settings": {
+            "product": "petloc8-gps-tracker",
+            "product_image": "shopify://shop_images/pricing-plan-petloc8.webp",
+            "features": "Real-Time Location Tracking\nGlobal SIM Connectivity (Worldwide Coverage)\nFamily Sharing (Let Friends & Family Track Your Pet)\nSafe Zones & Instant Escape Alerts\nActivity Monitoring\n365-Day Location History",
+            "renewal_text": "12 months $95.40 one off | 24 months commitment $5.40/month",
+            "cta_text": "Buy your tracker with subscription"
+          }
+        },
+        "product_card_PXMBTz": {
+          "type": "product_card",
+          "settings": {
+            "product": "petloc8-gps-tracker-mini",
+            "product_image": "shopify://shop_images/pricing-plan-petloc8-mini.webp",
+            "features": "Real-Time Location Tracking\nGlobal SIM Connectivity (Worldwide Coverage)\nFamily Sharing (Let Friends & Family Track Your Pet)\nSafe Zones & Instant Escape Alerts\nActivity Monitoring\n365-Day Location History",
+            "renewal_text": "12 months $95.40 one off | 24 months commitment $5.40/month",
+            "cta_text": "Buy your tracker with subscription"
+          }
+        }
+      },
+      "block_order": [
+        "product_card_Hq6hyt",
+        "product_card_PXMBTz"
+      ],
+      "name": "Tracker Plan Comparison",
+      "settings": {}
+    },
+    "peace_hero_zAxfPx": {
+      "type": "peace-hero",
+      "name": "Peace Hero Banner",
+      "settings": {
+        "bg_image": "shopify://shop_images/banner-product.webp",
+        "overlay_color": "rgba(0,0,0,0)",
+        "overlay_opacity": 40,
+        "heading": "Peace of Mind, Every Time.",
+        "description": "At Petloc8, all features are available to you — no restrictions. You pay only for the time you use, ensuring your pet’s security is always fully supported. There are no long-term commitments or hidden fees, just simple and transparent protection you can rely on."
+      }
+    },
+    "tiny_trails_product_KAKnPK": {
+      "type": "tiny-trails-product",
+      "blocks": {
+        "campairison_yMxWEy": {
+          "type": "campairison",
+          "settings": {
+            "productIn_comapair_1": "",
+            "product_image_compair_1": "shopify://shop_images/Petloc8.png",
+            "product_compair_title_1": "Petloc8",
+            "productIn_comapair_2": "",
+            "product_image_compair_2": "shopify://shop_images/Petloc8.png",
+            "product_compair_title_2": "Petloc8 Mini",
+            "featured_icon_1": "shopify://shop_images/pet-size.svg",
+            "featured_title_1": "Pet size",
+            "featured_subheading_1": "above 25 kg / 55 Ibs",
+            "featured_caption_1": "Big and medium dogs",
+            "featured_subheading_2": "above 4 kg / 8.8 Ibs",
+            "featured_caption_2": "Small dogs and cats",
+            "featured_icon_2": "shopify://shop_images/Topic_icons_2eabde2f-6fb8-4155-b7fc-f445e9bb1604.svg",
+            "featured_title_2": "Battery life",
+            "featured_subheading_3": "up to 14 days",
+            "featured_caption_3": "Depending on mode of operation and cellular network conditions",
+            "featured_subheading_4": "up to 7 days",
+            "featured_caption_4": "Depending on mode of operation and cellular network conditions",
+            "featured_icon_3": "shopify://shop_images/size.svg",
+            "featured_title_3": "Size",
+            "featured_subheading_5": "57 x 30 x 14.8 (mm) <br> 2.24 × 1.18 × 0.58 (in)",
+            "featured_caption_5": "",
+            "featured_subheading_6": "49 x 26 x 14.5 (mm) <br> 1.93 × 1.02 × 0.57 (in)",
+            "featured_caption_6": "",
+            "featured_icon_4": "shopify://shop_images/Tracker_weight.svg",
+            "featured_title_4": "Tracker weight",
+            "featured_subheading_7": "32 g / 1.1 oz",
+            "featured_caption_7": "Including silicone attachment",
+            "featured_subheading_8": "25 g / 0.8 oz",
+            "featured_caption_8": "Including silicone attachment"
+          }
+        }
+      },
+      "block_order": [
+        "campairison_yMxWEy"
+      ],
+      "name": "Tiny Trails Product",
+      "settings": {
+        "tiny_titles": "Compare Models"
+      }
+    },
+    "faq_dtjtr9": {
+      "type": "faq",
+      "blocks": {
+        "faq_zYMWK8": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": true,
+            "question": "Do I need to buy a subscription?",
+            "answer": "<p>Yes, a subscription is required to activate and use the Petloc8 device. It covers the cellular data costs needed for GPS tracking features such as real-time location updates, geofencing, and location history, ensuring you stay connected to your pet at all times.</p>"
+          }
+        },
+        "faq_afkDcC": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "How can I buy a subscription?",
+            "answer": "<p>You can purchase a subscription when activating your device in the app, where you’ll be prompted to select and pay for a plan. If you buy from our website, you can choose your subscription at checkout and will receive an activation code by email to enter in the app. If you purchased the device from a reseller like Amazon, simply download the Petloc8 app and follow the setup prompts to select and purchase your plan. Devices bought with pre-paid time will not require payment during activation, which is ideal for gifting.</p>"
+          }
+        },
+        "faq_mpg8qW": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "Will my subscription be renewed automatically?",
+            "answer": "<p>Yes, your subscription renews automatically to prevent any interruption in tracking. It is billed at the end of each period using your saved payment method. You can cancel or turn off auto-renewal anytime through the app or by contacting support, and for long-term plans, you will receive email reminders before renewal.</p>"
+          }
+        },
+        "faq_WmEYGq": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "Can I change my form of subscription payment?",
+            "answer": "<p>Yes, you can change your subscription payment method. You can update it directly through the Petloc8 app or contact our support team for assistance.</p>"
+          }
+        },
+        "faq_kQFrzF": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "Can I change my subscription plan?",
+            "answer": "<p>Yes, you can change your subscription plan based on your needs. You can upgrade to a longer-term plan at any time to take advantage of better value and savings, while other changes can be made before the next billing cycle begins. For any changes or assistance, please contact our support team.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "faq_zYMWK8",
+        "faq_afkDcC",
+        "faq_mpg8qW",
+        "faq_WmEYGq",
+        "faq_kQFrzF"
+      ],
+      "name": "FAQ",
+      "settings": {
+        "heading": "Frequently Asked <br> Questions"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_6xFjB6",
+    "tracker_plan_comparison_tqNFHX",
+    "peace_hero_zAxfPx",
+    "tiny_trails_product_KAKnPK",
+    "faq_dtjtr9"
+  ]
+}

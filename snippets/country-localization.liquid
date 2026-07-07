@@ -1,0 +1,264 @@
+{%- comment -%}
+  Renders the country picker for the localization form
+
+  Accepts:
+    - localPosition: pass in the position in which the form is coming up to create specific IDs
+{%- endcomment -%}
+<style>
+  #country-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+#country-label svg {
+  width: 18px;
+  height: 18px;
+  display: block;
+}
+
+.country-label-text {
+  color: var(--Dark-Blue, #1C243C);
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 450;
+  line-height: 120%; 
+}
+.country-flag {
+  display: inline-block;
+  width: 28px;              /* slightly larger flag */
+  height: 28px;
+  border-radius: 50%;       /* perfect circle */
+  overflow: hidden;         /* ensures flag stays inside circle */
+  background-color: #fff;   /* white background behind flag */
+  box-shadow: 0 1px 3px rgba(0,0,0,0.15); /* subtle shadow */
+  margin-right: 10px;       /* space between flag and text */
+  vertical-align: middle;
+  flex-shrink: 0;           /* prevents shrinking in flex containers */
+}
+
+.country-flag::before {
+  content: '';              /* optional: keeps aspect ratio if using pseudo */
+}
+
+.country-label-text {
+  display: inline-block;
+  vertical-align: middle;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #111;              /* adjust to match your theme */
+}
+
+/* Ensures flag-icon classes scale properly */
+.country-flag.fi {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;        /* scale flag nicely in circle */
+}
+</style>
+{%- liquid
+  assign currencies = localization.available_countries | map: 'currency' | map: 'iso_code' | uniq
+  assign popular_countries = localization.available_countries | where: 'popular?' | sort: 'name'
+
+  assign show_country_filter = false
+  if localization.available_countries.size > 9
+    assign show_country_filter = true
+  endif
+
+  assign show_popular_countries = false
+  if localization.available_countries.size > 9 and popular_countries.size > 1
+    assign show_popular_countries = true
+  endif
+
+  assign show_currencies = false
+  if currencies.size > 1
+    assign show_currencies = true
+  endif
+%}
+
+<div class="disclosure">
+  
+   {% comment %} <button
+  type="button"
+  id="country-label"
+  class="disclosure__button localization-form__select"
+>
+  <span class="">
+    {{- 'country-icon.svg' | inline_asset_content -}}
+  </span>
+  <span class="country-label-text">
+    {{ localization.country.name }},
+    {{ localization.language.iso_code | upcase }},
+    {{ localization.country.currency.iso_code }}
+  </span>
+</button> {% endcomment %}
+
+ <button
+  type="button"
+  id="country-label"
+  class="disclosure__button localization-form__select"
+>
+  {% if localization.country.iso_code == 'US' %}
+    <!-- Static image for US -->
+    <span class="country-flag fi fi-us">
+      {{- 'country-icon.svg' | inline_asset_content -}}
+    </span>
+  {% else %}
+    <!-- Dynamic flag for other countries -->
+    <span class="country-flag fi fi-{{ localization.country.iso_code | downcase }}"></span>
+  {% endif %}
+
+  {% if localPosition != 'HeaderCountry' %}
+
+  <span class="country-label-text">
+    {{ localization.country.name }},
+    {{ localization.language.iso_code | split: '-' | first | upcase }},
+    {{ localization.country.currency.iso_code }}
+  </span>
+
+{% endif %}
+</button>
+
+
+  <div class="disclosure__list-wrapper country-selector" hidden>
+    <div class="country-filter{% unless show_country_filter %} country-filter--no-padding{% endunless %}">
+      {% if show_country_filter %}
+        <div class="field">
+          <input
+            class="country-filter__input field__input"
+            id="country-filter-input"
+            type="search"
+            name="country_filter"
+            value=""
+            placeholder="{{ 'localization.search' | t }}"
+            role="combobox"
+            aria-owns="country-results"
+            aria-controls="country-results"
+            aria-haspopup="listbox"
+            aria-autocomplete="list"
+            autocorrect="off"
+            autocomplete="off"
+            autocapitalize="off"
+            spellcheck="false"
+          >
+          <label class="field__label" for="country-filter-input">{{ 'localization.search' | t }}</label>
+          <button
+            type="reset"
+            class="country-filter__reset-button field__button hidden"
+            aria-label="{{ 'general.search.reset' | t }}"
+          >
+            {{- 'icon-reset.svg' | inline_asset_content -}}
+          </button>
+          <div class="country-filter__search-icon field__button motion-reduce">
+            {{- 'icon-search.svg' | inline_asset_content -}}
+          </div>
+        </div>
+      {% endif %}
+      <button
+        class="country-selector__close-button button--small link"
+        type="button"
+        aria-label="{{ 'accessibility.close' | t }}"
+      >
+        {{- 'icon-close.svg' | inline_asset_content -}}
+      </button>
+    </div>
+    <div id="sr-country-search-results" class="visually-hidden" aria-live="polite"></div>
+    <div
+      class="disclosure__list country-selector__list{% if show_currencies %} country-selector__list--with-multiple-currencies{% endif %}"
+      id="{{ localPosition }}-country-results"
+    >
+      {% if show_popular_countries %}
+        <ul
+          role="list"
+          class="list-unstyled popular-countries"
+          aria-label="{{ 'localization.popular_countries_regions' | t }}"
+        >
+          {%- for country in popular_countries -%}
+            <li class="disclosure__item" tabindex="-1">
+              <a
+  class="link link--text disclosure__link caption-large focus-inset"
+  href="#"
+  data-value="{{ country.iso_code }}"
+>
+  <span class="fi fi-{{ country.iso_code | downcase }} country-flag"></span>
+
+  <span
+    {% if country.iso_code != localization.country.iso_code %}
+      class="visibility-hidden"
+    {% endif %}
+  >
+    {{- 'icon-checkmark.svg' | inline_asset_content -}}
+  </span>
+
+  <span class="country">{{ country.name }}</span>
+
+  <span class="localization-form__currency motion-reduce{% unless show_currencies %} hidden{% endunless %}">
+    {{ country.currency.iso_code }}
+    {{ country.currency.symbol }}
+  </span>
+</a>
+
+            </li>
+          {%- endfor -%}
+        </ul>
+      {% endif %}
+      <ul role="list" class="list-unstyled countries">
+        {%- for country in localization.available_countries -%}
+           <li class="disclosure__item" tabindex="-1">
+            <a
+  class="link link--text disclosure__link caption-large focus-inset"
+  href="#"
+  data-value="{{ country.iso_code }}"
+>
+  <span class="fi fi-{{ country.iso_code | downcase }} country-flag"></span>
+
+  <span
+    {% if country.iso_code != localization.country.iso_code %}
+      class="visibility-hidden"
+    {% endif %}
+  >
+    {{- 'icon-checkmark.svg' | inline_asset_content -}}
+  </span>
+
+  <span class="country">{{ country.name }},</span>
+  
+  <span class="localization-form__currency motion-reduce{% unless show_currencies %} hidden{% endunless %}">
+    {{ country.iso_code | upcase }},
+    {{ country.currency.iso_code }}
+  </span>
+</a>
+
+          </li> 
+          {% comment %} <li class="disclosure__item" tabindex="-1">
+  <button
+    type="button"
+    class="link link--text disclosure__link caption-large focus-inset"
+    data-value="{{ country.iso_code }}"
+  >
+    <span class="fi fi-{{ country.iso_code | downcase }} country-flag"></span>
+
+    <span
+      {% if country.iso_code != localization.country.iso_code %}
+        class="visibility-hidden"
+      {% endif %}
+    >
+      {{- 'icon-checkmark.svg' | inline_asset_content -}}
+    </span>
+
+    <span class="country">{{ country.name }},</span>
+
+    <span class="localization-form__currency motion-reduce{% unless show_currencies %} hidden{% endunless %}">
+      {{ localization.language.iso_code | upcase }},
+      {{ country.currency.iso_code }}
+    </span>
+  </button>
+</li> {% endcomment %}
+
+        {%- endfor -%}
+      </ul>
+    </div>
+  </div>
+  <div class="country-selector__overlay"></div>
+</div>
+<input type="hidden" name="country_code" value="{{ localization.country.iso_code }}">

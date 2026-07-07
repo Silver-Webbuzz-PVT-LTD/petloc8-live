@@ -1,0 +1,268 @@
+<article class="blog-post-section legal-layout whitebg-with-equalspace">
+<div class="page-width">
+   
+<div class="article-container legal-wrapper">
+
+        <!-- TABLE OF CONTENT -->
+        <aside class="article-toc legal-sidebar">
+          <div class="toc-card">
+          {% if section.settings.heading != '' %}
+            <h5 class="toc-title">{{ section.settings.heading }}</h5>
+          {% endif %}
+            <ul id="toc-list" class="toc-list"></ul>
+          </div>
+            <div class="share">
+              {% if section.settings.social_heading != '' %}
+                <p>{{ section.settings.social_heading }}</p>
+              {% endif %}
+                <div class="share-icons">
+
+                    <a
+                        href="{{ section.settings.facebook_link }}"
+                        target="_blank">
+                        <span class="svg-wrapper">
+                            {{- 'facebook-icon.svg' | inline_asset_content -}}
+                        </span>
+                    </a>
+
+                    <a
+                        href="{{ section.settings.instagram_link }}"
+                        target="_blank">
+                        <span class="svg-wrapper">
+                            {{- 'instagram-icon.svg' | inline_asset_content -}}
+                        </span>
+                    </a>
+
+                    <a
+                        href="{{ section.settings.youtube_link }}"
+                        target="_blank">
+                        <span class="svg-wrapper">
+                            {{- 'youtube-icon.svg' | inline_asset_content -}}
+                        </span>
+                    </a>
+
+                    <a
+                        href="{{ section.settings.tiktok_link }}"
+                        target="_blank">
+                        <span class="svg-wrapper">
+                            {{- 'tiktok-icon.svg' | inline_asset_content -}}
+                        </span>
+                    </a>
+
+                    <a
+                        href="{{ section.settings.flinkedin_link }}"
+                        target="_blank">
+                        <span class="svg-wrapper">
+                            {{- 'linkedin-icn.svg' | inline_asset_content -}}
+                        </span>
+                    </a>
+
+                </div>
+
+            </div>
+          
+
+        </aside>
+
+        <!-- ARTICLE CONTENT -->
+        <div class="article-content legal-content" id="articleContent">
+            {{ article.content }}
+        </div>
+
+    </div>
+
+  </div>
+  </article>
+
+  <style>
+    #toc-list li a.active {
+    color: #1A8917;
+  }
+
+  .legal-wrapper {
+    position: relative;
+    display: flex;
+    gap: 60px;
+}
+[id^="heading-"] {
+  scroll-margin-top: 120px;
+}
+
+.legal-wrapper.sticky-sidebar{justify-content:flex-end;}
+.legal-wrapper.sticky-sidebar .legal-sidebar{left:calc((100% - 1180px) / 2);}
+
+
+@media(max-width:1199px){
+.legal-wrapper.sticky-sidebar .legal-sidebar{left:calc((100% - 960px) / 2);}
+}
+
+@media(max-width:989px){
+.legal-wrapper.sticky-sidebar .legal-sidebar {
+    position:unset !important;
+}
+}
+  </style>
+<script>
+
+document.addEventListener("DOMContentLoaded", function(){
+
+    const content = document.querySelector("#articleContent");
+    const toc = document.querySelector("#toc-list");
+
+    const headings = content.querySelectorAll("h2");
+
+    headings.forEach((heading, index) => {
+
+        let id = "heading-" + index;
+        heading.setAttribute("id", id);
+
+        let li = document.createElement("li");
+        let a = document.createElement("a");
+
+        a.href = "#" + id;
+        a.innerText = heading.innerText;
+
+        {% comment %} // 👇 Custom scroll behavior
+        a.addEventListener("click", function(e){
+            e.preventDefault();
+
+            const target = document.getElementById(id);
+
+            content.scrollTo({
+                top: target.offsetTop,
+                behavior: "smooth"
+            });
+
+            // Active class handling
+            document.querySelectorAll("#toc-list a").forEach(link => link.classList.remove("active"));
+            this.classList.add("active");
+        }); {% endcomment %}
+
+        li.appendChild(a);
+        toc.appendChild(li);
+
+    });
+
+    // ✅ Set first item active by default
+    const firstLink = toc.querySelector("a");
+    if(firstLink) firstLink.classList.add("active");
+
+});
+
+document.addEventListener("DOMContentLoaded", function () {
+
+  const sidebar = document.querySelector(".legal-sidebar");
+  const wrapper = document.querySelector(".legal-wrapper");
+  const header = document.querySelector("header");
+
+  if (!sidebar || !wrapper) return;
+
+  function handleSticky() {
+
+    const headerHeight = header ? header.offsetHeight : 0;
+
+    const wrapperRect = wrapper.getBoundingClientRect();
+    const scrollTop = window.scrollY;
+
+    const wrapperTop = scrollTop + wrapperRect.top;
+    const wrapperBottom = wrapperTop + wrapper.offsetHeight;
+
+    const sidebarHeight = sidebar.offsetHeight;
+
+    // START STICKY
+    if (scrollTop + headerHeight >= wrapperTop) {
+
+      // ADD CLASS when sticky starts
+      wrapper.classList.add("sticky-sidebar");
+
+      // STOP at bottom of wrapper
+      if (scrollTop + sidebarHeight + headerHeight >= wrapperBottom) {
+
+        sidebar.style.position = "absolute";
+        sidebar.style.top = (wrapper.offsetHeight - sidebarHeight) + "px";
+
+      } else {
+
+        sidebar.style.position = "fixed";
+        sidebar.style.top = (headerHeight + 50) + "px";
+      }
+
+    } else {
+
+      sidebar.style.position = "relative";
+      sidebar.style.top = "0";
+
+      // REMOVE CLASS when not sticky
+      wrapper.classList.remove("sticky-sidebar");
+    }
+  }
+
+  window.addEventListener("scroll", handleSticky);
+  window.addEventListener("resize", handleSticky);
+
+});
+
+document.addEventListener("DOMContentLoaded", function () {
+    const links = document.querySelectorAll("#toc-list li a");
+
+    if (links.length > 0) {
+        // Set first active by default
+        links[0].classList.add("active");
+    }
+
+    links.forEach(link => {
+        link.addEventListener("click", function () {
+            links.forEach(l => l.classList.remove("active"));
+            this.classList.add("active");
+        });
+    });
+});
+</script>
+
+{% schema %}
+{
+   "name":"Main Article Custom",
+   "settings":[
+      {
+         "type":"textarea",
+         "id":"heading",
+         "label":"Heading"
+      },
+      {
+         "type":"textarea",
+         "id":"social_heading",
+         "label":"Social Heading"
+      },
+      {
+         "type":"url",
+         "id":"facebook_link",
+         "label":"Facebook Link"
+      },
+      {
+         "type":"url",
+         "id":"instagram_link",
+         "label":"Instagram Link"
+      },
+      {
+         "type":"url",
+         "id":"youtube_link",
+         "label":"Youtube Link"
+      },
+      {
+         "type":"url",
+         "id":"tiktok_link",
+         "label":"Tiktok Link"
+      },
+      {
+         "type":"url",
+         "id":"flinkedin_link",
+         "label":"Linkedin Link"
+      }
+    ],
+   "presets":[
+      {
+         "name":"Main Article Custom"
+      }
+   ]
+}
+{% endschema %}

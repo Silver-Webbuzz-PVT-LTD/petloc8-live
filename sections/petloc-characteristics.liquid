@@ -1,0 +1,118 @@
+<section id="characteristics" class="petloc-characteristics-section petloc-tab-content">
+
+    <div class="petloc-characteristics-card whitebg-with-equalspace">
+    <div class="petloc-characteristics-card-wrap page-width">
+
+    <div class="petloc-characteristics-grid">
+
+      <!-- LEFT COLUMN -->
+      <div class="petloc-characteristics-left">
+        <h2 class="petloc-characteristics-heading">
+          {{ section.settings.left_heading }}
+        </h2>
+
+        <div class="petloc-characteristics-table">
+          {% for block in section.blocks %}
+            {% if block.type == 'spec' %}
+              <div class="spec-row">
+                <div class="spec-label">
+                  {{ block.settings.label }}
+                </div>
+                <div class="spec-value">
+                  {{ block.settings.value }}
+                </div>
+              </div>
+            {% endif %}
+          {% endfor %}
+        </div>
+      </div>
+
+
+      <!-- RIGHT COLUMN -->
+      <div class="petloc-characteristics-right">
+        <h2 class="petloc-characteristics-heading">
+          {{ section.settings.right_heading }}
+        </h2>
+
+        <div class="petloc-characteristics-table">
+          {% for block in section.blocks %}
+            {% if block.type == 'feature' %}
+              <div class="spec-row">
+                <div class="spec-label">
+                  {{ block.settings.label }}
+                </div>
+                <div class="spec-value">
+                  {{ block.settings.value }}
+                </div>
+              </div>
+            {% endif %}
+          {% endfor %}
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+  </div>
+
+</section>
+
+
+{% schema %}
+{
+  "name": "Characteristics Section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "left_heading",
+      "label": "Left Heading",
+      "default": "Characteristics"
+    },
+    {
+      "type": "text",
+      "id": "right_heading",
+      "label": "Right Heading",
+      "default": "Application features"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "spec",
+      "name": "Specification Row",
+      "settings": [
+        {
+          "type": "text",
+          "id": "label",
+          "label": "Label"
+        },
+        {
+          "type": "text",
+          "id": "value",
+          "label": "Value"
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Feature Row",
+      "settings": [
+        {
+          "type": "text",
+          "id": "label",
+          "label": "Label"
+        },
+        {
+          "type": "text",
+          "id": "value",
+          "label": "Value"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Characteristics Section"
+    }
+  ]
+}
+{% endschema %}

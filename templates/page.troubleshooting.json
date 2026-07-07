@@ -1,0 +1,255 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "faq_banner_8H4MbH": {
+      "type": "faq-banner",
+      "name": "FAQ Banner",
+      "settings": {
+        "heading": "Troubleshooting",
+        "placeholder": "Search keywords, topics, questions",
+        "bg_image": "shopify://shop_images/troubleshooting-banner.webp",
+        "title_color": "#ffffff"
+      }
+    },
+    "faq_KGELPh": {
+      "type": "faq",
+      "blocks": {
+        "faq_K4VLLi": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": true,
+            "question": "My tracker shows “Offline” in the Tractive app",
+            "answer": "<p>Most Petloc8 features—location tracking, PetRings, geofencing, and more—are only functional with a subscription plan. Apart from the Treats, you will not be able to access any features without purchasing and renewing your subscription plan...    <a href=\"#\" title=\"#\">read more</a></p>"
+          }
+        },
+        "faq_7GRtTU": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "What to do if your tracker has no GPS",
+            "answer": ""
+          }
+        },
+        "faq_gEUm8A": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "My Tractive tracker is not accurate",
+            "answer": ""
+          }
+        },
+        "faq_ENF9by": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "Do I need to buy a SIM card for my Petloc8?",
+            "answer": ""
+          }
+        },
+        "faq_R6p7eP": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "Tracker not updating location or says \"No GPS\" in the Petloc8 app",
+            "answer": ""
+          }
+        },
+        "faq_mf68aL": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "LIVE Tracking is grayed out or disabled for my Tractive tracker",
+            "answer": ""
+          }
+        },
+        "faq_pYtQYk": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "How to fix false Virtual Fence notifications",
+            "answer": ""
+          }
+        },
+        "faq_tHwjhN": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "The app is not displaying the correct address",
+            "answer": ""
+          }
+        }
+      },
+      "block_order": [
+        "faq_K4VLLi",
+        "faq_7GRtTU",
+        "faq_gEUm8A",
+        "faq_ENF9by",
+        "faq_R6p7eP",
+        "faq_mf68aL",
+        "faq_pYtQYk",
+        "faq_tHwjhN"
+      ],
+      "name": "FAQ",
+      "settings": {
+        "heading": "GPS & Network Connectivity"
+      }
+    },
+    "faq_6M9ygi": {
+      "type": "faq",
+      "blocks": {
+        "faq_PaD6XN": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "How to replace your DOG 6 protective charging port cover",
+            "answer": ""
+          }
+        },
+        "faq_mhRRW9": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "Enable Low Power Mode on my Tractive tracker to save battery",
+            "answer": ""
+          }
+        },
+        "faq_6xwnfm": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "I’m having issues with the Power Saving Zone feature",
+            "answer": ""
+          }
+        },
+        "faq_kwigt7": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "What to do if your Tractive DOG 6 won’t charge",
+            "answer": ""
+          }
+        },
+        "faq_iTNWqg": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "I can't set up a Power Saving Zone with my Tractive tracker",
+            "answer": ""
+          }
+        },
+        "faq_9RXKp4": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "My Tractive tracker isn’t charging",
+            "answer": ""
+          }
+        }
+      },
+      "block_order": [
+        "faq_PaD6XN",
+        "faq_mhRRW9",
+        "faq_6xwnfm",
+        "faq_kwigt7",
+        "faq_iTNWqg",
+        "faq_9RXKp4"
+      ],
+      "name": "FAQ",
+      "settings": {
+        "heading": "Battery & Charging"
+      }
+    },
+    "faq_Kbc9GN": {
+      "type": "faq",
+      "blocks": {
+        "faq_MdU6tg": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "How to replace your DOG 6 protective charging port cover",
+            "answer": ""
+          }
+        },
+        "faq_hQgERn": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "Enable Low Power Mode on my Tractive tracker to save battery",
+            "answer": ""
+          }
+        },
+        "faq_GiB4QU": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "I’m having issues with the Power Saving Zone feature",
+            "answer": ""
+          }
+        },
+        "faq_VCVPJY": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "What to do if your Tractive DOG 6 won’t charge",
+            "answer": ""
+          }
+        },
+        "faq_CwaREg": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "I can't set up a Power Saving Zone with my Tractive tracker",
+            "answer": ""
+          }
+        },
+        "faq_HAkd6a": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "My Tractive tracker isn’t charging",
+            "answer": ""
+          }
+        }
+      },
+      "block_order": [
+        "faq_MdU6tg",
+        "faq_hQgERn",
+        "faq_GiB4QU",
+        "faq_VCVPJY",
+        "faq_CwaREg",
+        "faq_HAkd6a"
+      ],
+      "name": "FAQ",
+      "settings": {
+        "heading": "Other Troubleshooting"
+      }
+    },
+    "info_e6MRmF": {
+      "type": "info",
+      "name": "Info",
+      "settings": {
+        "heading_text": "You didn't find what you were looking for?",
+        "button_text": "Contact Us",
+        "button_link": "shopify://pages/contact-us",
+        "heading_color": "#1c243c",
+        "button_bg_color": "#1a8917",
+        "button_text_color": "#ffffff"
+      }
+    }
+  },
+  "order": [
+    "faq_banner_8H4MbH",
+    "faq_KGELPh",
+    "faq_6M9ygi",
+    "faq_Kbc9GN",
+    "info_e6MRmF"
+  ]
+}

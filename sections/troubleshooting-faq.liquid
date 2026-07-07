@@ -1,0 +1,174 @@
+<section class="faq-troubleshooting-wrapper whitebg-bottomredius-space">
+  <div class="faq-container">
+
+    <!-- Heading -->
+    {% if section.settings.heading != blank %}
+    <div class="faq-header">
+      <h2>{{ section.settings.heading }}</h2>
+      {% if section.settings.subheading != blank %}
+        <p>{{ section.settings.subheading }}</p>
+      {% endif %}
+    </div>
+    {% endif %}
+
+    <div class="faq-list">
+      {% for block in section.blocks %}
+      <div class="faq-item">
+        <button class="faq-question">
+          <span>{{ block.settings.question }}</span>
+          <svg class="faq-icon" width="20" height="20" viewBox="0 0 20 20">
+            <path d="M10 15V5M5 10H15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+        <div class="faq-answer">
+          <p>{{ block.settings.answer }}</p>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+
+  </div>
+</section>
+<style>
+.faq-troubleshooting-wrapper .faq-container{
+  max-width:900px;
+  margin:auto;
+}
+
+/* HEADER */
+.faq-troubleshooting-wrapper .faq-header h2{
+  font-size:38px;
+  font-weight:700;
+  color:#1C243C;
+  text-align:center;
+  margin-bottom:8px;
+}
+
+.faq-troubleshooting-wrapper .faq-header p{
+  font-size:18px;
+  color:#546678;
+  text-align:center;
+  margin-bottom:30px;
+}
+
+/* FAQ ITEMS */
+.faq-troubleshooting-wrapper .faq-list .faq-item{
+  border-bottom:1px solid #ddd;
+}
+
+.faq-troubleshooting-wrapper .faq-question{
+  width:100%;
+  padding:18px 16px;
+  background:none;
+  border:none;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  font-size:20px;
+  font-weight:500;
+  color:#1C243C;
+  cursor:pointer;
+}
+
+.faq-troubleshooting-wrapper .faq-question .faq-icon{
+  transition:0.3s;
+}
+
+.faq-troubleshooting-wrapper .faq-item.active .faq-icon{
+  transform:rotate(45deg);
+}
+
+/* ANSWER PANEL */
+.faq-troubleshooting-wrapper .faq-answer{
+  max-height:0;
+  overflow:hidden;
+  transition:max-height .4s ease;
+  padding:0 16px;
+}
+
+.faq-troubleshooting-wrapper .faq-item.active .faq-answer{
+  max-height:400px; /* enough for answer */
+  padding-top:10px;
+}
+
+.faq-troubleshooting-wrapper .faq-answer p{
+  font-size:16px;
+  color:#444;
+  line-height:1.6;
+  margin-bottom:16px;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+  .faq-troubleshooting-wrapper .faq-question{
+    font-size:18px;
+    padding:16px 14px;
+  }
+  .faq-troubleshooting-wrapper .faq-header h2{
+    font-size:30px;
+  }
+}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  const items = document.querySelectorAll('.faq-troubleshooting-wrapper .faq-item');
+  items.forEach(item => {
+    const btn = item.querySelector('.faq-question');
+    btn.addEventListener('click', () => {
+      item.classList.toggle('active');
+    });
+  });
+});
+</script>
+
+{% schema %}
+{
+  "name": "Troubleshooting FAQ",
+  "settings": [
+    {
+      "id": "heading",
+      "type": "text",
+      "label": "Heading",
+      "default": "Frequently Asked Questions"
+    },
+    {
+      "id": "subheading",
+      "type": "text",
+      "label": "Subheading",
+      "default": "Everything you need to know"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "faq_item",
+      "name": "FAQ Item",
+      "settings": [
+        {
+          "type": "text",
+          "id": "question",
+          "label": "Question",
+          "default": "What is your return policy?"
+        },
+        {
+          "type": "textarea",
+          "id": "answer",
+          "label": "Answer",
+          "default": "You can return items within 30 days if they are unused and in original packaging."
+        }
+      ]
+    }
+  ],
+  "max_blocks": 20,
+  "presets": [
+    {
+      "name": "Troubleshooting FAQ",
+      "category": "Help & FAQ",
+      "blocks": [
+        { "type": "faq_item" },
+        { "type": "faq_item" },
+        { "type": "faq_item" }
+      ]
+    }
+  ]
+}
+{% endschema %}

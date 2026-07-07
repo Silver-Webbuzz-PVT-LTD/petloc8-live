@@ -1,0 +1,121 @@
+<section class="features-section mt-0">
+  <div class="page-width">
+  {% if section.settings.heading != '' %}
+    <h2 class="feature-heading mb-0">{{ section.settings.heading }}</h2>
+  {% endif %}
+
+<div class="features-container">
+<div class="features-items-wrap">
+    {% for block in section.blocks %}
+    <div class="feature-item">
+      {% if block.settings.image != blank %}
+        <img src="{{ block.settings.image | img_url: 'master' }}" class="feature-image">
+      {% endif %}
+      <div class="feature-text-wrap">
+        {% if block.settings.image_heading != '' %}
+            <h3 class="feature-item-heading">{{ block.settings.image_heading }}</h3>
+        {% endif %}
+        {% if block.settings.image_text != '' %}
+            <p class="feature-text">
+            {{ block.settings.image_text }}
+            </p>
+        {% endif %}
+      </div>
+    </div>
+    {% endfor %}
+</div>
+    {% comment %}
+    <div class="feature-item">
+      <img src="{{ 'Topic-icon-2.svg' | file_url }}" class="feature-image">
+      <div class="feature-text-wrap">
+        <h3 class="feature-item-heading">Geo-Fencing</h3>
+        <p class="feature-text">
+          Create virtual boundaries. Get instant <br> alerts if they leave their safe zones
+        </p>
+      </div>
+    </div>
+
+    <div class="feature-item">
+      <img src="{{ 'Topic-icon-3.svg' | file_url }}" class="feature-image">
+      <div class="feature-text-wrap">
+        <h3 class="feature-item-heading">Real-Time GPS Tracking</h3>
+        <p class="feature-text">
+          Pinpoint accuracy, 24/7. See their <br> location on your phone, anytime.
+        </p>
+      </div>
+    </div>
+
+    <div class="feature-item">
+      <img src="{{ 'Topic-icon-4.svg' | file_url }}" class="feature-image">
+      <div class="feature-text-wrap">
+        <h3 class="feature-item-heading">Wi-Fi Safe Zones</h3>
+        <p class="feature-text">
+          Connect to your home Wi-Fi for smart <br> alerts if your pet leaves or enters your <br> designated safe zone.
+        </p>
+      </div>
+    </div>
+
+    <div class="feature-item">
+      <img src="{{ 'Topic-icon-5.svg' | file_url }}" class="feature-image">
+      <div class="feature-text-wrap">
+        <h3 class="feature-item-heading">Unlimited Location History</h3>
+        <p class="feature-text">
+          See where they've been and retrace <br> their steps.
+        </p>
+      </div>
+    </div>
+
+    <div class="feature-item">
+      <img src="{{ 'Topic-icon-6.svg' | file_url }}" class="feature-image">
+      <div class="feature-text-wrap">
+        <h3 class="feature-item-heading">Petloc8 Community</h3>
+        <p class="feature-text">
+          Join a network of pet lovers. Get help <br> from nearby users if your pet goes <br> missing, or help others!
+        </p>
+      </div>
+    </div>
+    {% endcomment %}
+  </div>
+</div>
+</section>
+
+{% schema %}
+{
+   "name":"Features",
+   "settings":[
+      {
+         "type":"textarea",
+         "id":"heading",
+         "label":"Heading"
+      }
+   ],
+   "blocks":[
+      {
+         "name":"Icon With Text",
+         "type":"icon-with-text",
+         "settings":[
+            {
+               "type":"image_picker",
+               "id":"image",
+               "label":"Image"
+            },
+            {
+               "type":"textarea",
+               "id":"image_heading",
+               "label":"Image Heading"
+            },
+            {
+               "type":"textarea",
+               "id":"image_text",
+               "label":"Image Text"
+            }
+         ]
+      }
+   ],
+   "presets":[
+      {
+         "name":"Features"
+      }
+   ]
+}
+{% endschema %}

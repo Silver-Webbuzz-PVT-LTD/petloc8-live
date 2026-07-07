@@ -1,0 +1,264 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "image_banner_f69bxf": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_t4MqGw": {
+          "type": "heading",
+          "settings": {
+            "heading": "Partners",
+            "heading_size": "h1"
+          }
+        },
+        "text_xgzWRg": {
+          "type": "text",
+          "settings": {
+            "text": "Collaborate with Petloc8 to offer innovative tracking solutions, strengthen your brand, and lead the next generation of connected pet care.",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_t4MqGw",
+        "text_xgzWRg"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/Parteners-hero.webp",
+        "image_mobile": "shopify://shop_images/partner-banner-mobile.webp",
+        "image_overlay_opacity": 0,
+        "image_height": "medium",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": false,
+        "color_scheme": "scheme-2",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true
+      }
+    },
+    "image_with_text_xin8tq": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_WVD9Xt": {
+          "type": "heading",
+          "settings": {
+            "heading": "Become a Petloc8 partner",
+            "heading_size": "h2"
+          }
+        },
+        "text_GcQBtq": {
+          "type": "text",
+          "settings": {
+            "text": "<ul><li>Connect your business with a passionate community of pet owners.</li><li>Increase your brand’s reach through our in-app marketplace.</li><li>Enjoy exclusive co-branding and cross-promotion opportunities.</li><li>Boost your visibility in the rapidly growing pet care market.</li><li>Build lasting partnerships with a trusted leader in pet tracking.</li></ul>",
+            "text_style": "body"
+          }
+        },
+        "button_XG7UyT": {
+          "type": "button",
+          "settings": {
+            "button_label": "Contact Us",
+            "button_link": "shopify://pages/contact-us",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_WVD9Xt",
+        "text_GcQBtq",
+        "button_XG7UyT"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/partner-1.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 24
+      }
+    },
+    "image_with_text_QHQ7cf": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_mXfkLw": {
+          "type": "heading",
+          "settings": {
+            "heading": "Petloc8 Treats",
+            "heading_size": "h2"
+          }
+        },
+        "text_tBdTKV": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Join our Treats catalog and showcase your business to a community of pet lovers - for free! All we ask is that you Treat our users to exclusive discounts or special promotions.<br/><br/>By partnering with Petloc8, you join a trusted community of pet owners and businesses. You have a unique opportunity to reach even more passionate pet owners.<br/><br/>Showcase your products on our trusted marketplace and connect with a broader audience that values innovation, quality, and exceptional care for their pets.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_mXfkLw",
+        "text_tBdTKV"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/petloc8-trat.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 24
+      }
+    },
+    "about_product_info_wVRwhU": {
+      "type": "about-product-info",
+      "blocks": {
+        "feature_TNeTqV": {
+          "type": "feature",
+          "settings": {
+            "icon": "shopify://shop_images/check1.svg",
+            "text": "Create your own private family community for shared tracking and alerts."
+          }
+        },
+        "feature_dnFrit": {
+          "type": "feature",
+          "settings": {
+            "icon": "shopify://shop_images/check1.svg",
+            "text": "Join local Petloc8 communities for expanded support and assistance."
+          }
+        },
+        "feature_i4Ni8m": {
+          "type": "feature",
+          "settings": {
+            "icon": "shopify://shop_images/check1.svg",
+            "text": "Increase the chances of a safe and swift reunion if your pet ever gets lost."
+          }
+        },
+        "feature_rGg9BG": {
+          "type": "feature",
+          "settings": {
+            "icon": "shopify://shop_images/check1.svg",
+            "text": "Connect with like-minded pet lovers."
+          }
+        }
+      },
+      "block_order": [
+        "feature_TNeTqV",
+        "feature_dnFrit",
+        "feature_i4Ni8m",
+        "feature_rGg9BG"
+      ],
+      "name": "About Product",
+      "settings": {
+        "heading": "Petloc8 Communities",
+        "description": "<p>The Petloc8 app goes beyond traditional tracking with its unique Communities feature - a space where pet owners come together to protect every furry friend.  <br/><br/>It’s not just about technology, but about people - a living network of nearby pet lovers who help each other locate missing pets quickly and safely.</p>",
+        "top_image": "shopify://shop_images/Pet-community.webp"
+      }
+    },
+    "faq_mXUYEx": {
+      "type": "faq",
+      "blocks": {
+        "faq_BPdyjH": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": true,
+            "question": "Where can I buy Petloc8?",
+            "answer": "<p>You can purchase Petloc8 directly from our website, where we ship orders from the US, or through various online marketplaces such as Amazon for international orders and shipping.</p>"
+          }
+        },
+        "faq_c7UCF4": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "Do I need to buy a subscription?",
+            "answer": "<p>Yes, a subscription is required to activate and use the Petloc8 device. It covers the cellular data costs needed for GPS tracking features such as real-time location updates, geofencing, and location history, ensuring you stay connected to your pet at all times.</p>"
+          }
+        },
+        "faq_mUk6HX": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "Do I need to buy a SIM card for my Petloc8?",
+            "answer": "<p>No, you do not need to buy a SIM card. Petloc8 comes with a built-in international SIM card that works with GSM cellular data. It is ready to use once activated—simply choose a subscription plan in the app to get started.</p>"
+          }
+        },
+        "faq_7HUUqP": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "Is my pet safe with Petloc8?",
+            "answer": "<p>Yes, your pet is safe with Petloc8. The device is designed to give you peace of mind by providing real-time GPS tracking, allowing you to view your pet’s location anytime on your mobile device or PC. With reliable coverage and smart alerts, you can find your pet instantly, wherever they are.</p>"
+          }
+        },
+        "faq_iixndW": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "How to join Petloc8 Community?",
+            "answer": "<p>Joining the Petloc8 Community is easy. Once you create an account and log into the app, you’re automatically part of our global network of pet owners. From there, you can view and join available communities and access features like Lost Pet Alerts to connect with nearby users.</p>"
+          }
+        },
+        "faq_d3GkzR": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "Do you give out my information?",
+            "answer": "<p>We do not give out any information about your email, phone number, or tracking data. The only time we need to do this if it is to comply with a legal subpoena.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "faq_BPdyjH",
+        "faq_c7UCF4",
+        "faq_mUk6HX",
+        "faq_7HUUqP",
+        "faq_iixndW",
+        "faq_d3GkzR"
+      ],
+      "name": "FAQ",
+      "settings": {
+        "heading": "Frequently Asked <br> Questions"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_banner_f69bxf",
+    "image_with_text_xin8tq",
+    "image_with_text_QHQ7cf",
+    "about_product_info_wVRwhU",
+    "faq_mXUYEx"
+  ]
+}

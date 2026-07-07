@@ -1,0 +1,67 @@
+<section class="article-hero-wrapper whitebg-bottomredius-space">
+<div class="page-width">
+    <div class="article-hero">
+
+        {% if article.image %}
+        <img
+            src="{{ article.image | image_url: width: 1400 }}"
+            alt="{{ article.title }}"
+            class="hero-image">
+        {% endif %}
+
+        <div class="hero-text">
+            <h1>{{ article.title }}</h1>
+        </div>
+
+    </div>
+
+    <!-- META BAR (Logo + Author + Tag + Date) -->
+    <div class="article-meta-bar">
+
+        <div class="meta-left">
+            {% if section.settings.logo != blank %}
+                <img
+                    src="{{ section.settings.logo | image_url: width: 72 }}"
+                    alt="Blog Logo"
+                    class="blog-logo"
+                    width="36"
+                    height="36"
+                    loading="lazy">
+            {% endif %}
+            <span class="written-by">
+                Written by <br><strong>{{ article.author }}</strong>
+            </span>
+
+            {% if article.tags.size > 0 %}
+            <span class="article-tag">
+                {{ article.tags.first }}
+            </span>
+            {% endif %}
+
+        </div>
+
+        <div class="meta-right">
+            {{ article.published_at | date: "%b %d, %Y" }}
+        </div>
+
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+   "name":"Article Hero",
+   "settings":[
+      {
+         "type":"image_picker",
+         "id":"logo",
+         "label":"Logo"
+      }
+    ],
+   "presets":[
+      {
+         "name":"Article Hero"
+      }
+   ]
+}
+{% endschema %}

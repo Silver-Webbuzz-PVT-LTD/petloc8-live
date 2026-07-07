@@ -1,0 +1,40 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "blog-info",
+      "settings": {
+        "heading": "The Petloc8 Blog",
+        "search_placeholder": "Search keywords, topics, questions",
+        "image": "shopify://shop_images/blog-image.webp",
+        "category": "Technology & App Help",
+        "title": "Microchip vs GPS Tracker? How to Really Find a Lost Pet",
+        "date": "Jun 16, 2025",
+        "blog": "blog-2",
+        "selected_article": "blog-2/airtag-vs-gps-for-your-pets-whats-the-difference"
+      }
+    },
+    "article_grid_BUhcV3": {
+      "type": "article-grid",
+      "name": "Article Grid",
+      "settings": {
+        "heading_text": "",
+        "blog": "blog-2",
+        "blog_tags": "Pet Safety,GPS & Tracking,Dog Behavior,Cat Behavior,Lost & Found,Training,App & Setup",
+        "initial_visible": 6
+      }
+    }
+  },
+  "order": [
+    "main",
+    "article_grid_BUhcV3"
+  ]
+}

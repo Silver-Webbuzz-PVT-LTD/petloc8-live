@@ -1,0 +1,58 @@
+<section class="heading-button-section whitebg-bottomredius-space">
+  <div class="page-width">
+    <h3 class="heading">{{ section.settings.heading_text }}</h3>
+    <a href="{{ section.settings.button_link }}" class="common-green-btn">{{ section.settings.button_text }}
+    </a>
+  </div>
+</section>
+
+
+{% schema %}
+{
+  "name": "Info",
+  "tag": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading_text",
+      "label": "Heading Text",
+      "default": "Your Awesome Heading"
+    },
+    {
+      "type": "text",
+      "id": "button_text",
+      "label": "Button Text",
+      "default": "Click Here"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "Button Link",
+    },
+    {
+      "type": "color",
+      "id": "heading_color",
+      "label": "Heading Color",
+      "default": "#000000"
+    },
+    {
+      "type": "color",
+      "id": "button_bg_color",
+      "label": "Button Background Color",
+      "default": "#ff0000"
+    },
+    {
+      "type": "color",
+      "id": "button_text_color",
+      "label": "Button Text Color",
+      "default": "#ffffff"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Info",
+      "category": "Custom"
+    }
+  ]
+}
+{% endschema %}

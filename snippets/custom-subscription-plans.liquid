@@ -1,0 +1,85 @@
+<style>
+    .custom-plan-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.plan-card {
+  border: 1px solid #ddd;
+  border-radius: 16px;
+  padding: 20px;
+  cursor: pointer;
+  transition: all .3s ease;
+  position: relative;
+}
+
+.plan-card input {
+  position: absolute;
+  left: 16px;
+  top: 22px;
+}
+
+.plan-card.active,
+.plan-card input:checked + .plan-content {
+  border: 2px solid #2e7d32;
+}
+
+.plan-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.badge {
+  background: #2e7d32;
+  color: white;
+  padding: 4px 10px;
+  font-size: 12px;
+  border-radius: 20px;
+}
+
+.plan-price {
+  font-size: 24px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+    </style>
+{% if product.selling_plan_groups.size > 0 %}
+
+<div class="custom-plan-wrapper">
+
+  {% for group in product.selling_plan_groups %}
+    {% for plan in group.selling_plans %}
+
+      <label class="plan-card {% if forloop.first %}active{% endif %}">
+        <input
+          type="radio"
+          name="selling_plan"
+          value="{{ plan.id }}"
+          {% if forloop.first %}checked{% endif %}
+        >
+
+        <div class="plan-content">
+          <div class="plan-header">
+            <strong>{{ plan.name }}</strong>
+
+            {% if plan.name contains '12' %}
+              <span class="badge">Popular</span>
+            {% endif %}
+          </div>
+
+          <div class="plan-price">
+            {{ plan.price | money }}
+          </div>
+        </div>
+
+      </label>
+
+    {% endfor %}
+  {% endfor %}
+
+</div>
+
+{% endif %}

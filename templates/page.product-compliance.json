@@ -1,0 +1,196 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "image_banner_f69bxf": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_t4MqGw": {
+          "type": "heading",
+          "settings": {
+            "heading": "About Us",
+            "heading_size": "h1"
+          }
+        },
+        "text_xgzWRg": {
+          "type": "text",
+          "settings": {
+            "text": "",
+            "text_style": "body"
+          }
+        },
+        "buttons_nf4i7k": {
+          "type": "buttons",
+          "disabled": true,
+          "settings": {
+            "button_label_1": "Button label",
+            "button_link_1": "",
+            "button_style_secondary_1": false,
+            "button_label_2": "Button label",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_t4MqGw",
+        "text_xgzWRg",
+        "buttons_nf4i7k"
+      ],
+      "disabled": true,
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/about-us.webp",
+        "image_overlay_opacity": 0,
+        "image_height": "medium",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": true,
+        "color_scheme": "scheme-1",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true
+      }
+    },
+    "image_with_text_xin8tq": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_WVD9Xt": {
+          "type": "heading",
+          "settings": {
+            "heading": "Safe Together",
+            "heading_size": "h1"
+          }
+        },
+        "text_GcQBtq": {
+          "type": "text",
+          "settings": {
+            "text": "<p>At Petloc8, as pet parents ourselves (with some furry escape artists in the mix), we wanted to create a safe space where every pet parent feels connected and secure. <br/><br/>Knowing where your pet is - whether they’re on a walk, with a sitter, or at daycare - brings peace of mind, and that’s something they and we deserve.<br/><br/>With 15 years’ experience in developing GPS trackers, we’ve built advanced technologies like precise location tracking, smart alerts, and Wi-Fi geofences to ensure your pet is always just a tap away.<br/><br/>From one pet parent to another, this tracker has changed our lives - it’s become part of our everyday routine, and we hope it becomes part of yours too.<br/><br/><strong>Welcome to the Petloc8 family!</strong></p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_WVD9Xt",
+        "text_GcQBtq"
+      ],
+      "disabled": true,
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/abount-01.webp",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "rich_text_yMzUdJ": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_YewyPG": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "heading": "Product Compliance Documents",
+            "heading_size": "h1"
+          }
+        },
+        "text_METe3i": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Petloc8 trackers work worldwide using 4G, 3G, and 2G networks - automatically connecting to the strongest signal available.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_YewyPG",
+        "text_METe3i"
+      ],
+      "disabled": true,
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "product_compliance_documents_h47z8B": {
+      "type": "product-compliance-documents",
+      "blocks": {
+        "product_card_q4yERK": {
+          "type": "product_card",
+          "settings": {
+            "product_image": "shopify://shop_images/petloc8-doc-1.png",
+            "product_name": "Petloc8 GPS Tracker",
+            "doc1_title": "Declaration of Conformity",
+            "doc1_type": "PDF",
+            "doc1_size": "155 kb",
+            "doc1_url": "https://cdn.shopify.com/s/files/1/0676/5923/5492/files/DoC_Petloc8.pdf?v=1772111009",
+            "doc2_title": "Material Safety Data Sheet",
+            "doc2_type": "PDF",
+            "doc2_size": "400 kb",
+            "doc2_url": "https://cdn.shopify.com/s/files/1/0676/5923/5492/files/Material_Safety_Data_Sheet_Petloc8.pdf?v=1772111009"
+          }
+        },
+        "product_card_KQt43b": {
+          "type": "product_card",
+          "settings": {
+            "product_image": "shopify://shop_images/petloc8-mini-do-02.png",
+            "product_name": "Petloc8 Mini GPS Tracker",
+            "doc1_title": "Declaration of Conformity",
+            "doc1_type": "PDF",
+            "doc1_size": "155 kb",
+            "doc1_url": "https://cdn.shopify.com/s/files/1/0676/5923/5492/files/DoC_Petloc8_mini.pdf?v=1772111009",
+            "doc2_title": "Material Safety Data Sheet",
+            "doc2_type": "PDF",
+            "doc2_size": "400 kb",
+            "doc2_url": "https://cdn.shopify.com/s/files/1/0676/5923/5492/files/Material_Safety_Data_Sheet_Petloc8_mini.pdf?v=1772111010"
+          }
+        }
+      },
+      "block_order": [
+        "product_card_q4yERK",
+        "product_card_KQt43b"
+      ],
+      "name": "Compliance Documents",
+      "settings": {
+        "heading": "Product Compliance Documents"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_banner_f69bxf",
+    "image_with_text_xin8tq",
+    "rich_text_yMzUdJ",
+    "product_compliance_documents_h47z8B"
+  ]
+}

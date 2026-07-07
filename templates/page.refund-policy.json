@@ -1,0 +1,101 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "overview_zDMyw8": {
+      "type": "overview",
+      "name": "Overview",
+      "settings": {
+        "main_title": "Refund policy",
+        "section_subtitle": "Our Promise",
+        "date_amendment": "",
+        "overview_text": "<p>We will always go the extra mile to ensure that you are completely satisfied with the purchase. If you are not satisfied with your purchase and would like to request an exchange or return, please read below.<br/><br/>Our Goal is to ensure that customers are completely satisfied with their purchases. If you are not satisfied with your purchase and would like to request an exchange or return, please note the following.</p>"
+      }
+    },
+    "main": {
+      "type": "privacy-policy",
+      "blocks": {
+        "section_item_q8aybp": {
+          "type": "section_item",
+          "settings": {
+            "heading": "Returns Policy",
+            "content": "<p>If you changed your mind you may return your Petloc8 within 30 days from receiving your order for full refund less associated shipping and handling fees. This is subject to the terms and conditions below.<br/>Merchandise must be returned in its original condition and packaging with all components included. If you fail to return all items, Petloc8 may charge you up to the equivalent of $25 additional restocking fee as necessary, since we have to pay for the missing components and repackaging. You are required to include the original receipt as proof of purchase.<br/><br/>Should your item be determined to be defective after contacting our customer care department, Petloc8 Inc, will ship out a replacement Petloc8 device within 48 hours and assist you with the activation.<br/>Request an RMA# (Return Merchandise Authorization) number from Petloc8 Customer Support here. Customer support will provide you with return information. <br/><br/>Package products and write your name, email, the RMA number + your order number on a note in your package placed outside of the box and send to the provided address. Please do not mark anything on the box itself.<br/><br/>Please allow 14 days for RMA and refund to be processed.<br/>Any unit damaged by misapplication or abuse will not be accepted for return. Our products are factory tested prior to shipping, so please ensure you have followed activation instructions and contacted customer care before requesting a return authorization.</p>"
+          }
+        },
+        "section_item_DXmDMf": {
+          "type": "section_item",
+          "settings": {
+            "heading": "Subscription (Data Plans) Refund Policy",
+            "content": "<p>Please understand that we PREPAY our cellular partners to provide the data connection to your device at the beginning of each term. Cellular providers will not refund us for these fees. This is similar to when you sign up for a cellular plan, even if the cellular phone isn't used you will still be charged. This then is the basis for the company's REFUND POLICY. <br/><br/>This refund policy outlines the conditions and procedures for requesting a refund for your subscription. Please read this policy carefully before initiating any refund requests.</p>"
+          }
+        },
+        "section_item_jnhipR": {
+          "type": "section_item",
+          "settings": {
+            "heading": "Eligibility for Refund",
+            "content": "<p>3.1. Subscription (Data Plans) are refundable within 30 days of purchase as stipulated in the return policy.<br/>3.2. Only payments made within six (6) months from the call date are eligible for a refund.<br/>3.3. The services associated with the subscription must be unused within a specified timeframe for a refund to be considered.<br/>4.4. Refunds are limited to a maximum of one (1) month's worth of services per subscription.<br/>5.5. Long-term plans of 6 months and above are only refundable within the 30 days of purchase.</p>"
+          }
+        },
+        "section_item_E7THBV": {
+          "type": "section_item",
+          "settings": {
+            "heading": "Discretionary Refunds",
+            "content": "<p>4.1. Refund requests falling outside the criteria mentioned in section 1 are subject to company discretion.<br/>4.2. The company will assess such refund requests on a case-by-case basis, considering factors such as exceptional circumstances and the length of the subscription.</p>"
+          }
+        },
+        "section_item_kdmeBt": {
+          "type": "section_item",
+          "settings": {
+            "heading": "Refund Process",
+            "content": "<p>5.1. To request a refund, you must contact our customer support team via the provided communication channels.<br/>5.2. Please provide the necessary information, including your account details, reason for the refund, and supporting documentation. <br/>5.3. Refund requests will be processed within a reasonable timeframe, usually within 3-5  business days from the date of the request.<br/>5.4. Refunds may take a certain period of time to be reflected in your account, depending on the payment method and financial institution.</p>"
+          }
+        },
+        "section_item_kppqRF": {
+          "type": "section_item",
+          "settings": {
+            "heading": "Refund Methods",
+            "content": "<p>6.1. Refunds, if approved, will be issued using the original payment method used ONLY.</p>"
+          }
+        },
+        "section_item_XtEDyK": {
+          "type": "section_item",
+          "settings": {
+            "heading": "Non-Refundable Items",
+            "content": "<p>7.1 The following items are non-refundable under any circumstances:</p><ul><li>Shipping and handling fees.</li><li>Taxes assessed on purchase, if any</li></ul>"
+          }
+        },
+        "section_item_YQgpFj": {
+          "type": "section_item",
+          "settings": {
+            "heading": "Changes to the Refund Policy",
+            "content": "<p>8.1 The company reserves the right to modify or amend this refund policy at any time without prior notice.<br/>Please note that this refund policy is an integral part of the terms and conditions governing your subscription. By using our GPS tracker subscription, you acknowledge and agree to abide by the terms of this refund policy.<br/>If you have any questions or require further assistance, please contact our customer support team. We are here to help.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "section_item_q8aybp",
+        "section_item_DXmDMf",
+        "section_item_jnhipR",
+        "section_item_E7THBV",
+        "section_item_kdmeBt",
+        "section_item_kppqRF",
+        "section_item_XtEDyK",
+        "section_item_YQgpFj"
+      ],
+      "settings": {
+        "toc_title": "Table of Content"
+      }
+    }
+  },
+  "order": [
+    "overview_zDMyw8",
+    "main"
+  ]
+}

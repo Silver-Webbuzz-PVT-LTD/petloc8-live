@@ -1,0 +1,32 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-register",
+      "settings": {
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "register_image": "shopify://shop_images/register-img.webp",
+        "heading": "Full protection.<br>Pure love.",
+        "sub_heading": "Create your account",
+        "first_name_label": "first name",
+        "last_name_label": "last name",
+        "email_label": "email",
+        "password_label": "password",
+        "terms_of_service_link": "shopify://pages/terms-conditions",
+        "privacy_policy_link": "shopify://pages/privacy-policy"
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

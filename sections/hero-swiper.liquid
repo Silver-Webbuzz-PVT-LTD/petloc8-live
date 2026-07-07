@@ -1,0 +1,273 @@
+{% comment %}
+  Hero Swiper Section
+  - Image, Self-hosted Video, and YouTube slides
+  - Video cover image (for self-hosted)
+  - Swiper JS
+{% endcomment %}
+<section class="hero-swiper">
+  <div class="swiper heroSwiper">
+    <div class="swiper-wrapper">
+      {% for block in section.blocks %}
+        {% case block.type %}
+          {% when 'image_slide' %}
+            <div class="swiper-slide">
+              {% if block.settings.image %}
+                <img
+                  src="{{ block.settings.image | image_url: width: 2000 }}"
+                  alt="{{ block.settings.heading | escape }}"
+                  loading="lazy"
+                >
+              {% endif %}
+              <div class="hero-overlay">
+                <div class="page-width">
+                <div class="hero-content">
+                  {% if block.settings.heading != blank %}
+                    <h1>{{ block.settings.heading }}</h1>
+                  {% endif %}
+                  {% if block.settings.text != blank %}
+                    <p>{{ block.settings.text }}</p>
+                  {% endif %}
+                  <div class="hero-buttons">
+                    {% if block.settings.btn_label_1 != blank %}
+                      <a href="{{ block.settings.btn_link_1 }}" class="btn-primary">
+                        <span class="btn-text">{{ block.settings.btn_label_1 }}</span>
+
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <rect width="40" height="40" rx="20" fill="#1C243C"/>
+                          <path fill-rule="evenodd" clip-rule="evenodd" d="M28 20C28 20.2303 27.9162 20.4557 27.7617 20.625L22.1924 26.7295C21.8631 27.0902 21.3184 27.0903 20.9893 26.7295C20.6728 26.3822 20.6729 25.8279 20.9893 25.4805L25.1709 20.8955L12.8398 20.8955C12.3551 20.8954 12 20.4721 12 20C12.0001 19.5279 12.3552 19.1046 12.8398 19.1045L25.1719 19.1045L20.9893 14.5196C20.6729 14.1721 20.6727 13.6178 20.9893 13.2705C21.3184 12.9097 21.8631 12.9099 22.1924 13.2705L27.7617 19.375C27.9163 19.5443 28 19.7697 28 20Z" fill="#F2F1EF"/>
+                        </svg>
+                      </a>
+                    {% endif %}
+                    {% if block.settings.btn_label_2 != blank %}
+                      <a href="{{ block.settings.btn_link_2 }}" class="btn-primary">
+                        <span class="btn-text">{{ block.settings.btn_label_2 }}</span>
+
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <rect width="40" height="40" rx="20" fill="#1C243C"/>
+                          <path fill-rule="evenodd" clip-rule="evenodd" d="M28 20C28 20.2303 27.9162 20.4557 27.7617 20.625L22.1924 26.7295C21.8631 27.0902 21.3184 27.0903 20.9893 26.7295C20.6728 26.3822 20.6729 25.8279 20.9893 25.4805L25.1709 20.8955L12.8398 20.8955C12.3551 20.8954 12 20.4721 12 20C12.0001 19.5279 12.3552 19.1046 12.8398 19.1045L25.1719 19.1045L20.9893 14.5196C20.6729 14.1721 20.6727 13.6178 20.9893 13.2705C21.3184 12.9097 21.8631 12.9099 22.1924 13.2705L27.7617 19.375C27.9163 19.5443 28 19.7697 28 20Z" fill="#F2F1EF"/>
+                        </svg>
+                      </a>
+                    {% endif %}
+                  </div>
+                </div>
+              </div>
+              </div>
+            </div>
+
+          {% when 'video_slide' %}
+            <div class="swiper-slide">
+              <video
+                class="hero-video"
+                autoplay
+                muted
+                loop
+                playsinline
+                poster="{{ block.settings.video_poster | image_url: width: 2000 }}"
+              >
+                <source src="{{ block.settings.video | file_url }}" type="video/mp4">
+              </video>
+              <div class="hero-overlay">
+                <div class="page-width">
+                  <div class="hero-content">
+                    {% if block.settings.heading != blank %}
+                      <h1>{{ block.settings.heading }}</h1>
+                    {% endif %}
+                    {% if block.settings.text != blank %}
+                      <p>{{ block.settings.text }}</p>
+                    {% endif %}
+                    <div class="hero-buttons">
+                      {% if block.settings.btn_label_1 != blank %}
+                        <a href="{{ block.settings.btn_link_1 }}" class="btn-primary">
+                          <span class="btn-text">{{ block.settings.btn_label_1 }}</span>
+
+                          <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="40" height="40" rx="20" fill="#1C243C"/>
+                            <path fill-rule="evenodd" clip-rule="evenodd" d="M28 20C28 20.2303 27.9162 20.4557 27.7617 20.625L22.1924 26.7295C21.8631 27.0902 21.3184 27.0903 20.9893 26.7295C20.6728 26.3822 20.6729 25.8279 20.9893 25.4805L25.1709 20.8955L12.8398 20.8955C12.3551 20.8954 12 20.4721 12 20C12.0001 19.5279 12.3552 19.1046 12.8398 19.1045L25.1719 19.1045L20.9893 14.5196C20.6729 14.1721 20.6727 13.6178 20.9893 13.2705C21.3184 12.9097 21.8631 12.9099 22.1924 13.2705L27.7617 19.375C27.9163 19.5443 28 19.7697 28 20Z" fill="#F2F1EF"/>
+                          </svg>
+                        </a>
+                      {% endif %}
+                      {% if block.settings.btn_label_2 != blank %}
+                        <a href="{{ block.settings.btn_link_2 }}" class="btn-primary">
+                          <span class="btn-text">{{ block.settings.btn_label_2 }}</span>
+
+                          <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="40" height="40" rx="20" fill="#1C243C"/>
+                            <path fill-rule="evenodd" clip-rule="evenodd" d="M28 20C28 20.2303 27.9162 20.4557 27.7617 20.625L22.1924 26.7295C21.8631 27.0902 21.3184 27.0903 20.9893 26.7295C20.6728 26.3822 20.6729 25.8279 20.9893 25.4805L25.1709 20.8955L12.8398 20.8955C12.3551 20.8954 12 20.4721 12 20C12.0001 19.5279 12.3552 19.1046 12.8398 19.1045L25.1719 19.1045L20.9893 14.5196C20.6729 14.1721 20.6727 13.6178 20.9893 13.2705C21.3184 12.9097 21.8631 12.9099 22.1924 13.2705L27.7617 19.375C27.9163 19.5443 28 19.7697 28 20Z" fill="#F2F1EF"/>
+                          </svg>
+                        </a>
+                      {% endif %}
+                      {% comment %} Optional second button can be added here if desired {% endcomment %}
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          {% when 'youtube_slide' %}
+            <div class="swiper-slide">
+              {% if block.settings.petloc_new_video != blank %}
+  <div class="youtube-wrapper">
+    <video autoplay muted loop playsinline class="hero-video">
+      <source src="{{ block.settings.petloc_new_video }}" type="video/mp4">
+    </video>
+  </div>
+{% elsif block.settings.video_embed_url != blank %}
+  <div class="youtube-wrapper">
+    <iframe
+      class="hero-youtube"
+      src="{{ block.settings.video_embed_url }}"
+      frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen
+    ></iframe>
+  </div>
+{% endif %}
+
+              <div class="hero-overlay">
+                <div class="page-width">
+                  <div class="hero-content">
+                    {% if block.settings.heading != blank %}
+                      <h1>{{ block.settings.heading }}</h1>
+                    {% endif %}
+                    {% if block.settings.text != blank %}
+                      <p>{{ block.settings.text }}</p>
+                    {% endif %}
+                    <div class="hero-buttons">
+                      {% if block.settings.btn_label_1 != blank %}
+                        <a href="{{ block.settings.btn_link_1 }}" class="btn-primary">
+                          <span class="btn-text">{{ block.settings.btn_label_1 }}</span>
+
+                          <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="40" height="40" rx="20" fill="#1C243C"/>
+                            <path fill-rule="evenodd" clip-rule="evenodd" d="M28 20C28 20.2303 27.9162 20.4557 27.7617 20.625L22.1924 26.7295C21.8631 27.0902 21.3184 27.0903 20.9893 26.7295C20.6728 26.3822 20.6729 25.8279 20.9893 25.4805L25.1709 20.8955L12.8398 20.8955C12.3551 20.8954 12 20.4721 12 20C12.0001 19.5279 12.3552 19.1046 12.8398 19.1045L25.1719 19.1045L20.9893 14.5196C20.6729 14.1721 20.6727 13.6178 20.9893 13.2705C21.3184 12.9097 21.8631 12.9099 22.1924 13.2705L27.7617 19.375C27.9163 19.5443 28 19.7697 28 20Z" fill="#F2F1EF"/>
+                          </svg>
+                        </a>
+                      {% endif %}
+                      {% if block.settings.btn_label_2 != blank %}
+                        <a href="{{ block.settings.btn_link_2 }}" class="btn-primary">
+                          <span class="btn-text">{{ block.settings.btn_label_2 }}</span>
+
+                          <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="40" height="40" rx="20" fill="#1C243C"/>
+                            <path fill-rule="evenodd" clip-rule="evenodd" d="M28 20C28 20.2303 27.9162 20.4557 27.7617 20.625L22.1924 26.7295C21.8631 27.0902 21.3184 27.0903 20.9893 26.7295C20.6728 26.3822 20.6729 25.8279 20.9893 25.4805L25.1709 20.8955L12.8398 20.8955C12.3551 20.8954 12 20.4721 12 20C12.0001 19.5279 12.3552 19.1046 12.8398 19.1045L25.1719 19.1045L20.9893 14.5196C20.6729 14.1721 20.6727 13.6178 20.9893 13.2705C21.3184 12.9097 21.8631 12.9099 22.1924 13.2705L27.7617 19.375C27.9163 19.5443 28 19.7697 28 20Z" fill="#F2F1EF"/>
+                          </svg>
+                        </a>
+                      {% endif %}
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+        {% endcase %}
+      {% endfor %}
+    </div>
+    {% if section.settings.show_arrows %}
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+    {% endif %}
+    {% if section.settings.show_dots %}
+      <div class="swiper-pagination"></div>
+    {% endif %}
+  </div>
+</section>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const heroSwiper = new Swiper('.heroSwiper', {
+      loop: true,
+      autoplay: {
+        delay: {{ section.settings.autoplay_delay }},
+        disableOnInteraction: false
+      },
+      pagination: {
+        el: '.swiper-pagination',
+        clickable: true
+      },
+      navigation: {
+        nextEl: '.swiper-button-next',
+        prevEl: '.swiper-button-prev'
+      }
+    });
+  });
+</script>
+
+{% schema %}
+{
+  "name": "Hero Swiper",
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "show_arrows",
+      "label": "Show arrows",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "show_dots",
+      "label": "Show dots",
+      "default": true
+    },
+    {
+      "type": "range",
+      "id": "autoplay_delay",
+      "label": "Autoplay delay (ms)",
+      "min": 2000,
+      "max": 9000,
+      "step": 500,
+      "default": 5000
+    }
+  ],
+  "blocks": [
+    {
+      "type": "image_slide",
+      "name": "Image Slide",
+      "settings": [
+        { "type": "image_picker", "id": "image", "label": "Slide image" },
+        { "type": "text", "id": "heading", "label": "Heading" },
+        { "type": "textarea", "id": "text", "label": "Text" },
+        { "type": "text", "id": "btn_label_1", "label": "Button 1 label" },
+        { "type": "url", "id": "btn_link_1", "label": "Button 1 link" },
+        { "type": "text", "id": "btn_label_2", "label": "Button 2 label" },
+        { "type": "url", "id": "btn_link_2", "label": "Button 2 link" }
+      ]
+    },
+    {
+      "type": "video_slide",
+      "name": "Self-hosted Video Slide",
+      "settings": [
+        { "type": "video", "id": "video", "label": "Video file (MP4)" },
+        { "type": "image_picker", "id": "video_poster", "label": "Video cover image (poster)" },
+        { "type": "text", "id": "heading", "label": "Heading" },
+        { "type": "textarea", "id": "text", "label": "Text" },
+        { "type": "text", "id": "btn_label_1", "label": "Button label" },
+        { "type": "url", "id": "btn_link_1", "label": "Button link" }
+      ]
+    },
+    {
+      "type": "youtube_slide",
+      "name": "YouTube Slide",
+      "settings": [
+        {
+          "type": "url",
+          "id": "video_embed_url",
+          "label": "YouTube embed URL",
+          "info": "Use format: https://www.youtube.com/embed/VIDEO_ID?autoplay=1&mute=1&loop=1&playlist=VIDEO_ID&controls=0&modestbranding=1&rel=0&playsinline=1 (copy from YouTube 'Embed' → add parameters for background style)"
+        },
+        {
+          "type": "url",
+          "id": "petloc_new_video",
+          "label": "Petloc New Video",
+          
+        },
+        { "type": "text", "id": "heading", "label": "Heading" },
+        { "type": "textarea", "id": "text", "label": "Text" },
+        { "type": "text", "id": "btn_label_1", "label": "Button 1 label" },
+        { "type": "url", "id": "btn_link_1", "label": "Button 1 link" },
+        { "type": "text", "id": "btn_label_2", "label": "Button 2 label" },
+        { "type": "url", "id": "btn_link_2", "label": "Button 2 link" }
+      ]
+    }
+  ],
+  "presets": [{ "name": "Hero Swiper" }]
+}
+{% endschema %}

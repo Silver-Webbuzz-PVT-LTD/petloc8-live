@@ -1,0 +1,61 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "overview_zDMyw8": {
+      "type": "overview",
+      "name": "Overview",
+      "settings": {
+        "main_title": "Lifetime Warranty",
+        "section_subtitle": "Overview",
+        "date_amendment": "",
+        "overview_text": "<p>The <strong>Petloc8</strong> Lifetime Warranty gives you extra peace of mind. If your device is lost, stolen, or accidentally damaged, we’ll replace it for free, with no expiration or extra fees. These guarantee terms apply exclusively to customers who have an active subscription and purchased their device through official channels such as Amazon and valid worldwide sellers.<br/><br/>It's our way of thanking you for choosing Petloc8 and staying connected.</p>"
+      }
+    },
+    "main": {
+      "type": "privacy-policy",
+      "blocks": {
+        "section_item_q8aybp": {
+          "type": "section_item",
+          "settings": {
+            "heading": "Who can receive Petloc8 Lifetime Warranty?",
+            "content": "<p>To qualify for the Lifetime Warranty, all of the following must apply:<br/><br/><strong>1.  Purchased your device from Amazon<br/><br/></strong>You’ll need to provide one of the:</p><ul><li>Valid Amazon order ID (ex. 123-1234567-1234567)</li><li>Amazon invoice number (ex. ABC1-2345678)<br/><br/></li></ul><p>2.  <strong>Active subscription<br/><br/></strong>Your device must have an active paid subscription when you request the warranty.<br/><br/><strong>Not qualified if:</strong><em>1. The product wasn’t bought through Amazon.<br/>2. The subscription is cancelled or inactive.<br/>3. The device was intentionally damaged or misused.</em></p>"
+          }
+        },
+        "section_item_E7THBV": {
+          "type": "section_item",
+          "settings": {
+            "heading": "How to claim your Lifetime Warranty?",
+            "content": "<p><strong>1.  Contact support<br/><br/></strong>Get in touch with our team by phone or email (see support contacts below).<br/><br/><strong>2.  Complete troubleshooting<br/><br/></strong>Before we process your claim, we’ll:</p><ul><li>Check the device status (battery, GSM errors, last update, timestamp)</li><li>Try a manual or remote reboot</li><li>Help adjust notifications and contact settings<br/><br/></li></ul><p><strong>3.  Confirm eligibility<br/><br/></strong>Our team will ask for:<br/></p><ul><li>A valid Amazon order ID or Amazon invoice number</li><li>Subscription status<br/><br/></li></ul><p><strong>4.  Warranty activation<br/><br/></strong>If everything checks out, your warranty will be activated.</p>"
+          }
+        },
+        "section_item_kdmeBt": {
+          "type": "section_item",
+          "settings": {
+            "heading": "What’s covered by Lifetime Warranty?",
+            "content": "<p>If you qualify, your device will be replaced for free in the following cases:<br/><br/></p><ul><li><strong>Lost device</strong></li><li><strong>Theft</strong></li><li><strong>Accidental physical damage (not caused by misuse)</strong></li></ul><p><br/>We may ask for proof of the issue before replacement. The old device will be deactivated once it is replaced with a new one.<br/><br/><strong>Note:</strong></p><ul><li><em>For users with Monthly subscription plan - maximum 1 free device replacement allowed by Lifetime warranty.</em></li><li><em>For users with Annual subscription plan - maximum 2 free device replacements allowed by Lifetime warranty.</em></li><li><em>For users with Clubloc8 Membership subscription plan - maximum 3 free device replacements allowed by Lifetime warranty.<br/><br/></em></li></ul><p><strong>Not covered if:</strong></p><ul><li><em>The subscription is cancelled or inactive</em></li><li><em>You requested a refund or cancelled your subscription</em></li><li><em>The damage was intentional or due to misuse</em></li></ul>"
+          }
+        }
+      },
+      "block_order": [
+        "section_item_q8aybp",
+        "section_item_E7THBV",
+        "section_item_kdmeBt"
+      ],
+      "settings": {
+        "toc_title": "Table of Content"
+      }
+    }
+  },
+  "order": [
+    "overview_zDMyw8",
+    "main"
+  ]
+}

@@ -1,0 +1,31 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "contact-details",
+      "settings": {
+        "heading": "Contact Us",
+        "description": "We are committed to providing an initial response within <br> 4 business hours of receiving your request. Urgent <br> inquiries will be prioritized based on the urgency level <br> selected in the contact form.",
+        "help_heading": "Help",
+        "help_text": "Got a question or need help with your <br>device? Reach out to our support team for <br> clear instructions, answers, and helpful tips.",
+        "email": "support@petloc8.com",
+        "amazon_heading": "Bought on Amazon?",
+        "amazon_text": "Call us — we’re here to support you every <br> step of the way.",
+        "phone_1": "+1 (407) 326-6903 US (10AM-7PM EST)",
+        "phone_2": "",
+        "button_text": "Send Message"
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

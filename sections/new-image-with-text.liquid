@@ -1,0 +1,129 @@
+<section class="image-text-section">
+   <div class="page-width">
+    {% if section.settings.heading != '' %}
+        <h2 class="info-heading">{{ section.settings.heading }}</h2>
+    {% endif %}
+    {% if section.settings.text != '' %}
+        <p class="info-text">{{ section.settings.text }}</p>
+    {% endif %}
+
+ <div class="image-text-container">
+  <div class="image-with-text-wrap columns-{{ section.settings.columns_desktop }}">
+  {% for block in section.blocks %}
+  <div class="image-text-item">
+    {% if block.settings.image != blank %}
+        <img src="{{ block.settings.image | img_url: 'master' }}" class="item-image">
+    {% endif %}
+    {% if block.settings.image_heading != '' %}
+        <p class="item-text">{{ block.settings.image_heading }}</p>
+    {% endif %}
+    {% if block.settings.image_description != '' %}
+    <p class="item-description">{{ block.settings.image_description }}</p>
+{% endif %}
+
+  </div>
+    {% endfor %}
+
+  {% comment %}
+  <div class="image-text-item">
+    <img src="{{ 'Pain_Charlie_1.webp' | file_url }}" class="item-image">
+    <p class="item-text">Do you wish you always <br> knew their location, even
+      <br> when you're apart?</p>
+  </div>
+
+  <div class="image-text-item">
+    <img src="{{ 'Pain_cat_1.webp' | file_url }}" class="item-image">
+    <p class="item-text">Is your adventurous cat <br> prone to backyard <br>
+      escapes?</p>
+  </div>
+
+  <div class="image-text-item">
+    <img src="{{ 'Pain_Mobile_1.webp' | file_url }}" class="item-image">
+    <p class="item-text">Do you wish you always <br> knew their location, even
+      <br> when you're apart?</p>
+  </div>
+  {% endcomment %}
+   </div>
+</div>
+
+</div>
+</section>
+
+{% schema %}
+{
+   "name":"New-image with-text",
+   "settings":[
+      {
+         "type":"textarea",
+         "id":"heading",
+         "label":"Heading"
+      },
+      {
+         "type":"textarea",
+         "id":"text",
+         "label":"Text"
+      },
+   {
+  "type": "select",
+  "id": "columns_desktop",
+  "label": "Columns per row (Desktop)",
+  "default": "3",
+  "options": [
+    { "value": "2", "label": "2 Columns" },
+    { "value": "3", "label": "3 Columns" },
+    { "value": "4", "label": "4 Columns" }
+  ]
+}
+   ],
+   "blocks":[
+      {
+         "name":"Image With Text",
+         "type":"image-with-text",
+         "settings":[
+            {
+               "type":"image_picker",
+               "id":"image",
+               "label":"Image"
+            },
+            {
+               "type":"textarea",
+               "id":"image_heading",
+               "label":"Image Heading"
+            },
+            {
+            "type":"textarea",
+            "id":"image_description",
+            "label":"Image Description"
+         }
+         ]
+      }
+   ],
+   "presets":[
+      {
+         "name":"New-image with-text"
+      }
+   ]
+}
+{% endschema %}
+
+<style>
+
+.columns-2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.columns-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.columns-4 {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .image-with-text-wrap {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
+</style>

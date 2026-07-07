@@ -1,0 +1,131 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "rich_text_pT7HbH": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_aAcLmK": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "heading": "QR Code Didn't Work? No Problem!",
+            "heading_size": "h1"
+          }
+        },
+        "text_jDierP": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Let’s get your device connected. Please enter your Petloc8 Device ID and the last 4 digits of the IMEI.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_aAcLmK",
+        "text_jDierP"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 100,
+        "padding_bottom": 0
+      }
+    },
+    "main": {
+      "type": "qr-code",
+      "settings": {
+        "card1_title": "Where to find this information",
+        "card1_subtitle_1": "On the device:",
+        "card1_text_1": "Find your Petloc8 Device ID and the last four digits of the IMEI number on the sticker located on the back of your device.",
+        "card1_image_1": "shopify://shop_images/qr-code-alternative-img2.png",
+        "card1_subtitle_2": "On the package:",
+        "card1_text_2": "You can also find these numbers on the original Petloc8 device box label.",
+        "card1_image_2": "shopify://shop_images/qr-code-alternative-img1.png",
+        "card2_title": "Where to enter it",
+        "card2_subtitle": "In the Petloc8 app on your mobile phone:",
+        "card2_text": "Enter your Petloc8 Device ID and the last 4 digits of the IMEI number into the designated fields in the app, as shown below.",
+        "card2_image": "shopify://shop_images/qr-code-alternative-img3.webp"
+      }
+    },
+    "faq_TF8ihK": {
+      "type": "faq",
+      "blocks": {
+        "faq_ejnHqF": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": true,
+            "question": "Do I need to buy a subscription?",
+            "answer": "<p>Yes, a subscription is required to activate and use the Petloc8 device. It covers the cellular data costs needed for GPS tracking features such as real-time location updates, geofencing, and location history, ensuring you stay connected to your pet at all times.</p>"
+          }
+        },
+        "faq_M3jNYx": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "How do I charge my Petloc8 ?",
+            "answer": "<p>To charge your Petloc8 device, use the 2-pin magnetic charging cable included in the box. Attach the magnetic end to the gold pins on the back of the tracker—if it doesn’t snap on easily, try flipping the cable. Then plug it into a USB port or power adapter. For optimal battery performance, charge the device for about 4–5 hours; the light will stop blinking and turn solid once it is fully charged.</p>"
+          }
+        },
+        "faq_4UtJ9U": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "Why do I need the Petloc8 App?",
+            "answer": "<p>You need the Petloc8 app as the control center for your device. It allows you to activate the tracker, purchase a subscription, and manage settings. Through the app (or by logging in on a PC via https://app.petloc8.com/), you can view your pet’s location, receive notifications, customize tracking modes, and monitor activity.</p>"
+          }
+        },
+        "faq_iUPYhh": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "Do I need to buy a SIM card for my Petloc8?",
+            "answer": "<p>No, you do not need to buy a SIM card. Petloc8 comes with a built-in international SIM card that works with GSM cellular data. It is ready to use once activated—simply choose a subscription plan in the app to get started.</p>"
+          }
+        },
+        "faq_ee3yYm": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "What are the battery life expectations?",
+            "answer": "<p>Petloc8's battery lasts up to 7 days depending on your settings: Performance Mode (3 days), Everyday Mode (5 days), or Power Save Mode (7 days). You can check your current battery level anytime in the Petloc8 app. Please note that weather conditions can also affect battery life, extreme hot or cold temperatures may cause the battery to drain faster than usual.</p>"
+          }
+        },
+        "faq_QNaGj6": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "How many Petloc8 devices can I add to my Petloc8 App account?",
+            "answer": "<p>You can add as many Petloc8 devices as you want to your account. However, each device requires its own separate active subscription to function properly.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "faq_ejnHqF",
+        "faq_M3jNYx",
+        "faq_4UtJ9U",
+        "faq_iUPYhh",
+        "faq_ee3yYm",
+        "faq_QNaGj6"
+      ],
+      "name": "FAQ",
+      "settings": {
+        "heading": "Frequently Asked Questions"
+      }
+    }
+  },
+  "order": [
+    "rich_text_pT7HbH",
+    "main",
+    "faq_TF8ihK"
+  ]
+}

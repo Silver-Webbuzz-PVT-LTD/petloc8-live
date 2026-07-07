@@ -1,0 +1,31 @@
+<script>
+window.submitToHubspot = function (formType, data) {
+
+  console.log("🚀 submitToHubspot CALLED");
+
+  if (formType !== "petloc8-contact") return;
+
+  const payload = {
+    firstname: data["contact[name]"] || "",
+    email: data["contact[email]"] || "",
+    phone: data["contact[phone]"] || "",
+    message: data["contact[comment]"] || ""
+  };
+
+  console.log("🚀 FINAL HUBSPOT PAYLOAD:");
+  console.table(payload);
+
+  fetch("https://api.hubapi.com/crm/v3/objects/contacts", {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+      "Authorization": "Bearer YOUR_PRIVATE_APP_TOKEN"
+    },
+    body: JSON.stringify({ properties: payload })
+  })
+  .then(res => res.json())
+  .then(res => console.log("✅ HubSpot Response:", res))
+  .catch(err => console.error("❌ HubSpot Error:", err));
+
+};
+</script>

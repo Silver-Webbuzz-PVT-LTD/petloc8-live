@@ -1,0 +1,540 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "hero_swiper_LHX3BA": {
+      "type": "hero-swiper",
+      "blocks": {
+        "youtube_slide_jKGtUW": {
+          "type": "youtube_slide",
+          "settings": {
+            "video_embed_url": "",
+            "petloc_new_video": "https://cdn.shopify.com/videos/c/o/v/bbe50e935bfd4a55b8237f5ef06dbf85.mp4",
+            "heading": "Smart GPS Tracker for Pets",
+            "text": "",
+            "btn_label_1": "Buy Petloc8",
+            "btn_link_1": "/products/petloc8-gps-tracker",
+            "btn_label_2": "Buy Petloc8 Mini",
+            "btn_link_2": "shopify://products/petloc8-gps-tracker-mini"
+          }
+        },
+        "youtube_slide_mVjkPC": {
+          "type": "youtube_slide",
+          "disabled": true,
+          "settings": {
+            "video_embed_url": "",
+            "petloc_new_video": "https://cdn.shopify.com/videos/c/o/v/5baa26b87e164dd0b2602e9614818e54.mp4",
+            "heading": "Smart GPS Tracker for Pets",
+            "text": "Designed for pets who explore — and owners who care. Durable build, real - time tracking, effortless control.",
+            "btn_label_1": "Petloc8",
+            "btn_link_1": "shopify://products/petloc8-gps-tracker",
+            "btn_label_2": "Petloc8 Mini",
+            "btn_link_2": "shopify://products/petloc8-gps-tracker-mini"
+          }
+        },
+        "image_slide_6ct3iQ": {
+          "type": "image_slide",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/hero_main.png",
+            "heading": "Smart GPS Tracker for Pets",
+            "text": "Designed for pets who explore — and owners who care. Durable build, real - time tracking, effortless control.",
+            "btn_label_1": "Petloc8",
+            "btn_link_1": "#",
+            "btn_label_2": "Petloc8 Mini",
+            "btn_link_2": ""
+          }
+        }
+      },
+      "block_order": [
+        "youtube_slide_jKGtUW",
+        "youtube_slide_mVjkPC",
+        "image_slide_6ct3iQ"
+      ],
+      "name": "Hero Swiper",
+      "settings": {
+        "show_arrows": false,
+        "show_dots": false,
+        "autoplay_delay": 9000
+      }
+    },
+    "featured_collection": {
+      "type": "featured-collection",
+      "disabled": true,
+      "settings": {
+        "collection": "all",
+        "products_to_show": 8,
+        "title": "Featured products",
+        "heading_size": "h2",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "columns_desktop": 4,
+        "enable_desktop_slider": false,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "color_scheme": "scheme-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 44,
+        "padding_bottom": 36
+      }
+    },
+    "new_image_with_text_dCBJfb": {
+      "type": "new-image-with-text",
+      "blocks": {
+        "image_with_text_zXxhiy": {
+          "type": "image-with-text",
+          "settings": {
+            "image": "shopify://shop_images/Pain_Dog_brown_1.webp",
+            "image_heading": "Do you feel anxious letting <br>your dog off-leash at the <br> park?",
+            "image_description": ""
+          }
+        },
+        "image_with_text_YqgdXf": {
+          "type": "image-with-text",
+          "settings": {
+            "image": "shopify://shop_images/Pain_Charlie_1.webp",
+            "image_heading": "Do you wish you always <br> knew their location, even <br> when you're apart?",
+            "image_description": ""
+          }
+        },
+        "image_with_text_cgpWri": {
+          "type": "image-with-text",
+          "settings": {
+            "image": "shopify://shop_images/Pain_cat_1.webp",
+            "image_heading": "Is your adventurous cat <br> prone to backyard <br> escapes?",
+            "image_description": ""
+          }
+        },
+        "image_with_text_eEEHaJ": {
+          "type": "image-with-text",
+          "settings": {
+            "image": "shopify://shop_images/Pain_Mobile_1.webp",
+            "image_heading": "Do you wish you always <br> knew their location, even <br> when you're apart?",
+            "image_description": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_with_text_zXxhiy",
+        "image_with_text_YqgdXf",
+        "image_with_text_cgpWri",
+        "image_with_text_eEEHaJ"
+      ],
+      "name": "New-image with-text",
+      "settings": {
+        "heading": "Can’t stop checking on your pet? You’re not alone",
+        "text": "We get it. You love your pet like family, and their safety is your top priority. But life gets busy, and <br>pets can be unpredictable.",
+        "columns_desktop": "4"
+      }
+    },
+    "warranty_slider_BPhj6A": {
+      "type": "warranty-slider",
+      "blocks": {
+        "warranty_slider_KU9xTY": {
+          "type": "warranty-slider",
+          "settings": {
+            "warranty_image": "shopify://shop_images/image.webp",
+            "warranty_icon": "shopify://shop_images/Topic-icon-2.svg",
+            "warranty_title": "Secure Backyard Adventures",
+            "warranty_text": "<p>Set geo-fence zones and get instant alerts if your pet wanders too far. Perfect for safe, independent outdoor play.</p>",
+            "btn_link": "shopify://products/petloc8-gps-tracker",
+            "button": "Buy Now"
+          }
+        },
+        "warranty_slider_rwwAb3": {
+          "type": "warranty-slider",
+          "settings": {
+            "warranty_image": "shopify://shop_images/Live-tracking-1.webp",
+            "warranty_icon": "shopify://shop_images/Topic-icon-5.svg",
+            "warranty_title": "Off-Leash Freedom",
+            "warranty_text": "<p>Confidently let your dog explore the park with real-time GPS tracking. Always know their exact location, even when they’re out of sight.</p>",
+            "btn_link": "shopify://products/petloc8-gps-tracker",
+            "button": "Buy Now"
+          }
+        },
+        "warranty_slider_PWn8z6": {
+          "type": "warranty-slider",
+          "settings": {
+            "warranty_image": "shopify://shop_images/image_2.webp",
+            "warranty_icon": "shopify://shop_images/Topic_icons.svg",
+            "warranty_title": "Lost Pet Recovery",
+            "warranty_text": "<p>Join the Petloc8 community: local users get alerts to help find your pet faster.</p>",
+            "btn_link": "shopify://products/petloc8-gps-tracker",
+            "button": "Buy Now"
+          }
+        },
+        "warranty_slider_a4mmqc": {
+          "type": "warranty-slider",
+          "settings": {
+            "warranty_image": "shopify://shop_images/image_3.webp",
+            "warranty_icon": "shopify://shop_images/topic-icons-7.svg",
+            "warranty_title": "Waterproof Tracking",
+            "warranty_text": "<p>Let your pet enjoy water, rain, or mud without worry. Petloc8 keeps tracking reliably, no matter the weather.</p>",
+            "btn_link": "shopify://products/petloc8-gps-tracker",
+            "button": "Buy Now"
+          }
+        },
+        "warranty_slider_QwtNfx": {
+          "type": "warranty-slider",
+          "settings": {
+            "warranty_image": "shopify://shop_images/image_4.webp",
+            "warranty_icon": "shopify://shop_images/topic-icons-8.svg",
+            "warranty_title": "Safe Travels",
+            "warranty_text": "<p>Leaving your pet with a sitter or on a trip? Monitor their activity and location from anywhere in the world with worldwide coverage.</p>",
+            "btn_link": "shopify://products/petloc8-gps-tracker",
+            "button": "Buy Now"
+          }
+        },
+        "warranty_slider_8yQH8U": {
+          "type": "warranty-slider",
+          "settings": {
+            "warranty_image": "shopify://shop_images/image_5.webp",
+            "warranty_icon": "shopify://shop_images/Topic-icon-3.svg",
+            "warranty_title": "Precision GPS Tracking",
+            "warranty_text": "<p>Track your pet anywhere with pinpoint GPS—even in the forest, on trails, or at the park.</p>",
+            "btn_link": "shopify://products/petloc8-gps-tracker",
+            "button": "Buy Now"
+          }
+        },
+        "warranty_slider_tqzJE7": {
+          "type": "warranty-slider",
+          "settings": {
+            "warranty_image": "shopify://shop_images/image_6.webp",
+            "warranty_icon": "shopify://shop_images/topic-icons-9.svg",
+            "warranty_title": "Multi-Pet Tracking",
+            "warranty_text": "<p>Manage all your pets in one app. Add multiple devices, check locations, and set alerts for each pet separately.</p>",
+            "btn_link": "shopify://products/petloc8-gps-tracker",
+            "button": "Buy Now"
+          }
+        }
+      },
+      "block_order": [
+        "warranty_slider_KU9xTY",
+        "warranty_slider_rwwAb3",
+        "warranty_slider_PWn8z6",
+        "warranty_slider_a4mmqc",
+        "warranty_slider_QwtNfx",
+        "warranty_slider_8yQH8U",
+        "warranty_slider_tqzJE7"
+      ],
+      "name": "Warranty Slider",
+      "settings": {
+        "heading": "Big adventures, zero stress - that’s Petloc8"
+      }
+    },
+    "features_nb9QPR": {
+      "type": "features",
+      "blocks": {
+        "icon_with_text_Ca4LAd": {
+          "type": "icon-with-text",
+          "settings": {
+            "image": "shopify://shop_images/Topic-icon-1.svg",
+            "image_heading": "Global Coverage",
+            "image_text": "Works worldwide with affordable <br> monthly plans for global connectivity."
+          }
+        },
+        "icon_with_text_WUnLVG": {
+          "type": "icon-with-text",
+          "settings": {
+            "image": "shopify://shop_images/Topic-icon-2.svg",
+            "image_heading": "Geo-Fencing",
+            "image_text": "Create virtual boundaries. Get instant <br> alerts if they leave their safe zones."
+          }
+        },
+        "icon_with_text_cDjiGy": {
+          "type": "icon-with-text",
+          "settings": {
+            "image": "shopify://shop_images/Topic-icon-3.svg",
+            "image_heading": "Real-Time GPS Tracking",
+            "image_text": "Pinpoint accuracy, 24/7. See their <br> location on your phone, anytime."
+          }
+        },
+        "icon_with_text_d6z94e": {
+          "type": "icon-with-text",
+          "settings": {
+            "image": "shopify://shop_images/Topic-icon-4.svg",
+            "image_heading": "Wi-Fi Safe Zones",
+            "image_text": "Connect to your home Wi-Fi for smart <br> alerts if your pet leaves or enters your <br> designated safe zone."
+          }
+        },
+        "icon_with_text_DYGdy9": {
+          "type": "icon-with-text",
+          "settings": {
+            "image": "shopify://shop_images/Topic-icon-5.svg",
+            "image_heading": "Unlimited Location History",
+            "image_text": "See where they've been and retrace <br> their steps."
+          }
+        },
+        "icon_with_text_FJ6FjG": {
+          "type": "icon-with-text",
+          "settings": {
+            "image": "shopify://shop_images/community-icon.svg",
+            "image_heading": "Petloc8 Community",
+            "image_text": "Join a network of pet lovers. Get help <br> from nearby users if your pet goes <br> missing, or help others!"
+          }
+        }
+      },
+      "block_order": [
+        "icon_with_text_Ca4LAd",
+        "icon_with_text_WUnLVG",
+        "icon_with_text_cDjiGy",
+        "icon_with_text_d6z94e",
+        "icon_with_text_DYGdy9",
+        "icon_with_text_FJ6FjG"
+      ],
+      "name": "Features",
+      "settings": {
+        "heading": "Smarter Features, Safer Adventures"
+      }
+    },
+    "tiny_trails_product_Weij6b": {
+      "type": "tiny-trails-product",
+      "blocks": {
+        "product_4wTbdA": {
+          "type": "product",
+          "settings": {
+            "product": "petloc8-gps-tracker",
+            "product_image_1": "shopify://shop_images/Image-dog.png",
+            "product_title_1": "Petloc8",
+            "product_content_1": "Ideal for medium to large-sized dogs.",
+            "product_buy_1": "Buy Now",
+            "product_buylink_1": "shopify://products/petloc8-gps-tracker"
+          }
+        },
+        "product_VeXhjn": {
+          "type": "product",
+          "settings": {
+            "product": "petloc8-gps-tracker-mini",
+            "product_image_1": "shopify://shop_images/Petloc8-mini-Image.png",
+            "product_title_1": "Petloc8 Mini",
+            "product_content_1": "Perfect for cats and small breed dogs.",
+            "product_buy_1": "Buy Now",
+            "product_buylink_1": "shopify://products/petloc8-gps-tracker-mini"
+          }
+        },
+        "campairison_9gEb6t": {
+          "type": "campairison",
+          "settings": {
+            "productIn_comapair_1": "",
+            "product_image_compair_1": "shopify://shop_images/Petloc8.png",
+            "product_compair_title_1": "Petloc8",
+            "productIn_comapair_2": "",
+            "product_image_compair_2": "shopify://shop_images/Petloc8.png",
+            "product_compair_title_2": "Petloc8 Mini",
+            "featured_icon_1": "shopify://shop_images/pet-size.svg",
+            "featured_title_1": "Pet size",
+            "featured_subheading_1": "above 25 kg / 55 Ibs",
+            "featured_caption_1": "Big and medium dogs",
+            "featured_subheading_2": "above 4 kg / 8.8 Ibs",
+            "featured_caption_2": "Small dogs and cats",
+            "featured_icon_2": "shopify://shop_images/Topic_icons_2eabde2f-6fb8-4155-b7fc-f445e9bb1604.svg",
+            "featured_title_2": "Battery life",
+            "featured_subheading_3": "up to 14 days",
+            "featured_caption_3": "Depending on mode of operation and cellular network conditions",
+            "featured_subheading_4": "up to 7 days",
+            "featured_caption_4": "Depending on mode of operation and cellular network conditions",
+            "featured_icon_3": "shopify://shop_images/size.svg",
+            "featured_title_3": "Size",
+            "featured_subheading_5": "57 x 30 x 14.8 (mm) <br> 2.24 × 1.18 × 0.58 (in)",
+            "featured_caption_5": "",
+            "featured_subheading_6": "49 x 26 x 14.5 (mm) <br> 1.93 × 1.02 × 0.57 (in)",
+            "featured_caption_6": "",
+            "featured_icon_4": "shopify://shop_images/Tracker_weight.svg",
+            "featured_title_4": "Tracker weight",
+            "featured_subheading_7": "32 g / 1.1 oz",
+            "featured_caption_7": "Including silicone attachment",
+            "featured_subheading_8": "25 g / 0.8 oz",
+            "featured_caption_8": "Including silicone attachment"
+          }
+        }
+      },
+      "block_order": [
+        "product_4wTbdA",
+        "product_VeXhjn",
+        "campairison_9gEb6t"
+      ],
+      "name": "Tiny Trails Product",
+      "settings": {
+        "tiny_titles": "Tiny tails or gentle giants - we track them all"
+      }
+    },
+    "reviews_Ke4RqU": {
+      "type": "reviews",
+      "blocks": {
+        "testimonials_btTAQz": {
+          "type": "testimonials",
+          "settings": {
+            "testimonial_image": "shopify://shop_images/Review_brown_dog_1.webp",
+            "testimonial_text": "<p>Perfect for international trips! Bruno’s location is always visible no matter where we are.</p>",
+            "testimonial_user_image": "shopify://shop_images/user-image-1.webp",
+            "testimonial_user_name": "Lisa M."
+          }
+        },
+        "testimonials_9z8fKz": {
+          "type": "testimonials",
+          "settings": {
+            "testimonial_image": "shopify://shop_images/Review_Charlie_1.webp",
+            "testimonial_text": "<p>Even when I’m at work, I can check Charlie’s location in seconds. Such a simple app, but it really works.</p>",
+            "testimonial_user_image": "shopify://shop_images/testtimonial-image5.webp",
+            "testimonial_user_name": "Carlos H."
+          }
+        },
+        "testimonials_qYc6Df": {
+          "type": "testimonials",
+          "settings": {
+            "testimonial_image": "shopify://shop_images/Review_Cat_1.webp",
+            "testimonial_text": "<p>Petloc8 saved my cat! She bolted out the door, and thanks to the Petloc8 community, I got her back in 30 minutes!</p>",
+            "testimonial_user_image": "shopify://shop_images/testtimonial-image6.webp",
+            "testimonial_user_name": "Lisa M."
+          }
+        },
+        "testimonials_ftV7cr": {
+          "type": "testimonials",
+          "settings": {
+            "testimonial_image": "shopify://shop_images/Review_german_1.webp",
+            "testimonial_text": "<p>Our Shepherd wears the regular Petloc8, and our kitten has the Mini. Both fit snugly and don’t bother them at all.</p>",
+            "testimonial_user_image": "shopify://shop_images/testtimonial-image7.webp",
+            "testimonial_user_name": "Tom S."
+          }
+        },
+        "testimonials_BwUtgf": {
+          "type": "testimonials",
+          "settings": {
+            "testimonial_image": "shopify://shop_images/Review_Kolly_1.webp",
+            "testimonial_text": "<p>Bella loves water, and I love that her tracker is completely waterproof. No stress at all!</p>",
+            "testimonial_user_image": "shopify://shop_images/testtimonial-image8.webp",
+            "testimonial_user_name": "Sarah J."
+          }
+        },
+        "testimonials_teCMQy": {
+          "type": "testimonials",
+          "settings": {
+            "testimonial_image": "shopify://shop_images/Review_white_dog_1.webp",
+            "testimonial_text": "<p>I love setting safe zones around our backyard. Now I know Max can explore without me stressing every second!</p>",
+            "testimonial_user_image": "shopify://shop_images/testtimonial-image9.webp",
+            "testimonial_user_name": "Raj P."
+          }
+        }
+      },
+      "block_order": [
+        "testimonials_btTAQz",
+        "testimonials_9z8fKz",
+        "testimonials_qYc6Df",
+        "testimonials_ftV7cr",
+        "testimonials_BwUtgf",
+        "testimonials_teCMQy"
+      ],
+      "name": "Reviews",
+      "settings": {
+        "heading": "Loved by Pet Parents Everywhere",
+        "review_message": "4.1/5 (250 customer rating)"
+      }
+    },
+    "lifetime_warranty_6kzpKp": {
+      "type": "lifetime-warranty",
+      "name": "Lifetime Warranty",
+      "settings": {
+        "heading": "Lifetime Warranty",
+        "text": "If your tracker is lost, stolen, or damaged, we’ll <br> replace it for free – no fees, no expiration. It’s <br> our way of saying thanks for being part of the <br> Petloc8 community.",
+        "image": "shopify://shop_images/Petloc8_Warranty_1.webp",
+        "image_text": "* Available for customers with an active subscription who purchased through official sellers.",
+        "link": "#",
+        "button": "Learn More",
+        "buy_tracker_link": "shopify://products/petloc8-gps-tracker",
+        "buy_tracker_btn": "Buy Now"
+      }
+    },
+    "faq_UkNfP8": {
+      "type": "faq",
+      "blocks": {
+        "faq_iFNGf3": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": true,
+            "question": "Do I need to buy a subscription?",
+            "answer": "<p>Yes, a subscription is required to activate and use the Petloc8 device. It covers the cellular data costs needed for GPS tracking features such as real-time location updates, geofencing, and location history, ensuring you stay connected to your pet at all times.</p>"
+          }
+        },
+        "faq_pTLeK6": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "Do I need to buy a SIM card for my Petloc8?",
+            "answer": "<p>No, you do not need to buy a SIM card. Petloc8 comes with a built-in international SIM card that works with GSM cellular data. It is ready to use once activated—simply choose a subscription plan in the app to get started.</p>"
+          }
+        },
+        "faq_PtHYVj": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "Why do I need the Petloc8 App?",
+            "answer": "<p>You need the Petloc8 app as the control center for your device. It allows you to activate the tracker, purchase a subscription, and manage settings. Through the app (or by logging in on a PC via https://app.petloc8.com/), you can view your pet’s location, receive notifications, customize tracking modes, and monitor activity.</p>"
+          }
+        },
+        "faq_kWXKag": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "What are the battery life expectations?",
+            "answer": "<p>Petloc8's battery lasts up to 7 days depending on your settings: Performance Mode (3 days), Everyday Mode (5 days), or Power Save Mode (7 days). You can check your current battery level anytime in the Petloc8 app. Please note that weather conditions can also affect battery life, extreme hot or cold temperatures may cause the battery to drain faster than usual.</p>"
+          }
+        },
+        "faq_wD6pA6": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "Is my pet safe with Petloc8?",
+            "answer": "<p>Yes, your pet is safe with Petloc8. The device is designed to give you peace of mind by providing real-time GPS tracking, allowing you to view your pet’s location anytime on your mobile device or PC. With reliable coverage and smart alerts, you can find your pet instantly, wherever they are.</p>"
+          }
+        },
+        "faq_PRWcQx": {
+          "type": "faq",
+          "settings": {
+            "active_by_default": false,
+            "question": "How many Petloc8 devices can I add to my Petloc8 App account?",
+            "answer": "<p>You can add as many Petloc8 devices as you want to your account. However, each device requires its own separate active subscription to function properly.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "faq_iFNGf3",
+        "faq_pTLeK6",
+        "faq_PtHYVj",
+        "faq_kWXKag",
+        "faq_wD6pA6",
+        "faq_PRWcQx"
+      ],
+      "name": "FAQ",
+      "settings": {
+        "heading": "Frequently Asked <br> Questions"
+      }
+    }
+  },
+  "order": [
+    "hero_swiper_LHX3BA",
+    "featured_collection",
+    "new_image_with_text_dCBJfb",
+    "warranty_slider_BPhj6A",
+    "features_nb9QPR",
+    "tiny_trails_product_Weij6b",
+    "reviews_Ke4RqU",
+    "lifetime_warranty_6kzpKp",
+    "faq_UkNfP8"
+  ]
+}

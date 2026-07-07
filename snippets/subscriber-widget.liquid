@@ -1,0 +1,224 @@
+{% comment %}
+Render snippet
+{% endcomment %}
+{% if request.page_type != 'cart' and request.page_type != 'checkout' %}
+<div id="popupWidgetIcon">
+  <img
+    src="https://cdn.shopify.com/s/files/1/0676/5923/5492/files/widget_option3.gif?v=1750163134"
+    alt="Subscribe" width="150" height="150" />
+</div>
+
+{{ 'subscriber-widget.css' | asset_url | stylesheet_tag }}
+
+<div id="initialPopModal" class="subscription_model">
+  <div class="popupOverlay">
+    <div class="popupWidget">
+      <div class="closeButton">
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+          <path
+            d="M4.27404 24.07C2.93689 22.7786 1.87034 21.2338 1.13662 19.5257C0.402889 17.8176 0.016682 15.9806 0.000528595 14.1217C-0.0156248 12.2627 0.338599 10.4192 1.04253 8.69868C1.74646 6.97813 2.78601 5.415 4.10051 4.10051C5.415 2.78601 6.97813 1.74646 8.69868 1.04253C10.4192 0.338599 12.2627 -0.0156248 14.1217 0.000528595C15.9806 0.016682 17.8176 0.402889 19.5257 1.13662C21.2338 1.87034 22.7786 2.93689 24.07 4.27404C26.6202 6.91447 28.0314 10.4509 27.9995 14.1217C27.9676 17.7924 26.4952 21.3038 23.8995 23.8995C21.3038 26.4952 17.7924 27.9676 14.1217 27.9995C10.4509 28.0314 6.91447 26.6202 4.27404 24.07ZM16.132 14.172L20.094 10.21L18.12 8.23603L14.172 12.198L10.21 8.23603L8.23603 10.21L12.198 14.172L8.23603 18.134L10.21 20.108L14.172 16.146L18.134 20.108L20.108 18.134L16.146 14.172H16.132Z"
+            fill="#F8F8F866" />
+        </svg>
+      </div>
+
+      <div class="popLeft">
+        <div class="popContent">
+          <div class="discountHeading">
+            <!-- UPDATED -->
+            <h2>Get <span>5%</span> Off Your Next Purchase</h2>
+          </div>
+
+          <div class="discountCaption">
+            <p>Sign up to unlock your discount and get tips, tricks, and
+              exclusive offers for keeping your pets safe and happy.</p>
+          </div>
+
+          <div class="emailFields">
+            <input type="email" id="subscriptionEmail"
+              placeholder="Your email address" />
+            <div id="emailError" class="error-message"
+              style="display: none"></div>
+          </div>
+
+          <div class="subscribeBtn">
+            <!-- UPDATED -->
+            <input id="subscriptionButton" type="submit"
+              value="Get My 5% Off" />
+          </div>
+
+          <label class="popTerms" id="popTerms">
+            <input type="checkbox" />
+            I agree to the processing of my personal data and to receive emails
+            from Petloc8
+          </label>
+
+          <div id="termsError" class="error-message"
+            style="display: none"></div>
+        </div>
+      </div>
+
+      <div class="popSideimage">
+        <img
+          src="https://cdn.shopify.com/s/files/1/0676/5923/5492/files/img.png?v=1747388995"
+          class="desk_img" />
+        <img
+          src="https://cdn.shopify.com/s/files/1/0676/5923/5492/files/img_1.png?v=1747388994"
+          class="mob_img" />
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- confirmation modal -->
+<div id="confirmationPopModal" class="subscription_model">
+  <div class="popupOverlay">
+    <div class="popupWidget">
+
+      <div class="closeButton">
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+          <path
+            d="M4.27404 24.07C2.93689 22.7786 1.87034 21.2338 1.13662 19.5257C0.402889 17.8176 0.016682 15.9806 0.000528595 14.1217C-0.0156248 12.2627 0.338599 10.4192 1.04253 8.69868C1.74646 6.97813 2.78601 5.415 4.10051 4.10051C5.415 2.78601 6.97813 1.74646 8.69868 1.04253C10.4192 0.338599 12.2627 -0.0156248 14.1217 0.000528595C15.9806 0.016682 17.8176 0.402889 19.5257 1.13662C21.2338 1.87034 22.7786 2.93689 24.07 4.27404C26.6202 6.91447 28.0314 10.4509 27.9995 14.1217C27.9676 17.7924 26.4952 21.3038 23.8995 23.8995C21.3038 26.4952 17.7924 27.9676 14.1217 27.9995C10.4509 28.0314 6.91447 26.6202 4.27404 24.07Z"
+            fill="#F8F8F866" />
+        </svg>
+      </div>
+
+      <div class="popLeft">
+        <div class="popContent">
+          <div class="discountHeading">
+            <h2><span>Almost There!</span></h2>
+          </div>
+          <div class="discountCaption">
+            <p>We’ve sent a confirmation email. Please check your inbox and
+              confirm to start receiving updates!</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="popSideimage">
+        <img
+          src="https://cdn.shopify.com/s/files/1/0676/5923/5492/files/Group_18.png?v=1747388993"
+          class="desk_img" />
+        <img
+          src="https://cdn.shopify.com/s/files/1/0676/5923/5492/files/img_2.png?v=1747388993"
+          class="mob_img" />
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+const widgetIcon = document.getElementById("popupWidgetIcon");
+const initialModal = document.getElementById("initialPopModal");
+const confirmationModal = document.getElementById("confirmationPopModal");
+
+const closeButtons = document.querySelectorAll(".closeButton");
+const subscribeButton = document.getElementById("subscriptionButton");
+const emailInput = document.getElementById("subscriptionEmail");
+const termsCheckbox = document.querySelector("#popTerms input");
+
+const emailError = document.getElementById("emailError");
+const termsError = document.getElementById("termsError");
+
+let popupSource = "popup";
+
+const showModal = (id) => {
+initialModal.style.display="none";
+confirmationModal.style.display="none";
+document.getElementById(id).style.display="block";
+};
+
+const hideAllModals = () => {
+initialModal.style.display="none";
+confirmationModal.style.display="none";
+};
+
+const isEmailValid = (email)=>/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+
+function base64EncodeUnicode(str){
+return btoa(unescape(encodeURIComponent(str)));
+}
+
+widgetIcon.addEventListener("click",()=>{
+popupSource="footer";
+showModal("initialPopModal");
+});
+
+closeButtons.forEach(btn=>btn.addEventListener("click",()=>hideAllModals()));
+
+subscribeButton.addEventListener("click",async()=>{
+
+const email=emailInput.value.trim();
+
+emailError.style.display="none";
+termsError.style.display="none";
+
+let hasError=false;
+
+if(!isEmailValid(email)){
+emailError.textContent="Please enter a valid email address.";
+emailError.style.display="block";
+hasError=true;
+}
+
+if(!termsCheckbox.checked){
+termsError.textContent="You must agree to the Privacy Policy.";
+termsError.style.display="block";
+hasError=true;
+}
+
+if(hasError) return;
+
+try{
+
+const emailPart="support@petloc8.com";
+const apiKey="E55712F2060EED3BAC6484F4AF3CA634";
+
+const authHeader="Basic "+base64EncodeUnicode(`${emailPart}:${apiKey}`);
+
+const payload={
+contact:{
+firstName:"Shopify User",
+channels:[{type:"email",value:email}]
+},
+groups:[popupSource==="footer"?"footer":"pop-up"],
+formType:popupSource==="footer"?"footer":"pop-up"
+};
+
+const response=await fetch("https://esputnik.com/api/v1/contact/subscribe",{
+method:"POST",
+headers:{
+"Authorization":authHeader,
+"Content-Type":"application/json"
+},
+body:JSON.stringify(payload)
+});
+
+showModal("confirmationPopModal");
+sessionStorage.setItem("esputnik_subscribed_session","true");
+widgetIcon.style.display="none";
+
+}catch(error){
+
+console.error("Subscription failed:",error);
+showModal("confirmationPopModal");
+
+}
+
+});
+
+setTimeout(()=>{
+const alreadySubscribed=sessionStorage.getItem("esputnik_subscribed_session")==="true";
+if(!alreadySubscribed){
+popupSource="popup";
+showModal("initialPopModal");
+}
+},115000);
+
+});
+</script>
+
+{% endif %}
